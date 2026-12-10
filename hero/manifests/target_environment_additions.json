@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "source_manifest": "environment_rebuild_manifest.json",
+  "policy": "Keep all 141 original package pins unchanged; record target-only missing dependencies separately.",
+  "packages": [
+    {
+      "name": "nvidia-ml-py",
+      "version": "13.580.82",
+      "reason": "DeepSpeed 0.17.6 Requires-Dist metadata requires nvidia-ml-py, but the migration package list omitted it. Pin a 580-series binding; validate with pip check and NVML initialization.",
+      "source": "https://pypi.org/simple/nvidia-ml-py/"
+    }
+  ]
+}

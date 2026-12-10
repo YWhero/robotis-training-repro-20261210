@@ -1,0 +1,38 @@
+{
+  "robot_type": "ffw_sg2_rev1",
+  "state_keys": [
+    "arm_right"
+  ],
+  "right_joint_order": [
+    "arm_r_joint1",
+    "arm_r_joint2",
+    "arm_r_joint3",
+    "arm_r_joint4",
+    "arm_r_joint5",
+    "arm_r_joint6",
+    "arm_r_joint7",
+    "gripper_r_joint1"
+  ],
+  "state_dim": 8,
+  "action_keys": [
+    "arm_right"
+  ],
+  "action_dim": 8,
+  "action_representation": "absolute joint7+gripper",
+  "ordered_cameras": [
+    "cam_left_head",
+    "cam_left_wrist",
+    "cam_right_wrist"
+  ],
+  "action_fps": 15,
+  "model_action_horizon": 24,
+  "action_chunk": 24,
+  "left_arm": "Fixed by robot controller; not predicted or observed",
+  "termination_behavior": "Runtime must supply task completion, max runtime and post-completion hold; no autonomous stop classifier is trained.",
+  "camera_transform": "Training reads the shared MP4s in stored orientation with no explicit rotation.",
+  "units": "arm joints radians; gripper joint raw robot configuration units, no conversion",
+  "head_lift_base": "excluded from model state and action; held by controller",
+  "chunk_duration_seconds": 1.6,
+  "language_key": "task",
+  "task_instruction": "Pick up a paper towel roll from the basket using the right gripper, then retreat while holding the roll."
+}

@@ -1,0 +1,238 @@
+{
+  "checkpoint_allocated_bytes": 32941690880,
+  "checkpoint_bytes": 32941627236,
+  "checkpoint_roots": [
+    "stage1_action/checkpoint-8000",
+    "stage2_vlm/best"
+  ],
+  "created_at_utc": "2026-11-25T11:55:22.312768+00:00",
+  "files": {
+    "README.md": {
+      "git_blob": "a27f5b8ff6e27cc2a7a5167104ea31116344db9d",
+      "sha256": "feb76b4e6e7e57b3404e673b777f989807bdcd68d989d6dc545c82281acba920",
+      "size": 2698
+    },
+    "data/mask_records.json": {
+      "git_blob": "df96ce1af45793cae8513f4024f85866a35e9c02",
+      "sha256": "d12224a6d6cfd15574c276df74c1979a270167762494896dcb3fa0cd6cbce321",
+      "size": 102298
+    },
+    "data/receipt.json": {
+      "git_blob": "f880fc6fb1a8c2826015bf7e1b3044c4c5155694",
+      "sha256": "14601959ed77cb2bb26fc1bccb0e3432c70e162aa4332d80c3319fbd59d235a4",
+      "size": 950
+    },
+    "data/validation.json": {
+      "git_blob": "abdbf1f6dd4b605d6bb9d508299fb3f464cab9c2",
+      "sha256": "2d4e420619ea389290d7abb0b915261c113bb97884041aa7db18fe617e4aabf2",
+      "size": 277
+    },
+    "preflight.json": {
+      "git_blob": "1a8bd60239c236961f7c5b979d9a10b8aeeade49",
+      "sha256": "b0179dbca8645121faf11da53fd331a009440b376935008073b0131b9d0b29d5",
+      "size": 1165
+    },
+    "source_manifest.json": {
+      "git_blob": "627cd5296311909a680426f1fdfc1a1b56b4fdde",
+      "sha256": "0c9765eef1ea73bb28c77d3a9101f93f9f50532e03f9ce06a728a3c010d3f251",
+      "size": 9085
+    },
+    "stage1_action/best.json": {
+      "git_blob": "a171849c180302964366fc79f0c7069b94a48bb4",
+      "sha256": "3e1fc325c7f19aff0bc656b918dc4500f147bea3f186150b55b9436944b7a44a",
+      "size": 243
+    },
+    "stage1_action/checkpoint-8000/complete.json": {
+      "git_blob": "a171849c180302964366fc79f0c7069b94a48bb4",
+      "sha256": "3e1fc325c7f19aff0bc656b918dc4500f147bea3f186150b55b9436944b7a44a",
+      "size": 243
+    },
+    "stage1_action/checkpoint-8000/config.json": {
+      "git_blob": "8cadbf51f91492ada7a0d934d3d8fda2d75e29c3",
+      "sha256": "d86b7f5c5fe13674876c014973395ca714c5711a9e0dc58f2a4dd7ef2737b1af",
+      "size": 2447
+    },
+    "stage1_action/checkpoint-8000/embodiment_id.json": {
+      "git_blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86",
+      "sha256": "e0ee9ef7abc2c324318363d2d809631df5524245698021a6477e48f0b2e52f7f",
+      "size": 2226
+    },
+    "stage1_action/checkpoint-8000/experiment_cfg/conf.yaml": {
+      "git_blob": "66a10a037d12928b14d73e1864414b2b05244ea9",
+      "sha256": "dafdebb9ce76c07c880bab57d870f2d724a024dacb8b766bf6ccc11118104b6e",
+      "size": 6129
+    },
+    "stage1_action/checkpoint-8000/experiment_cfg/config.yaml": {
+      "git_blob": "acf00e38d754682e2dec713d6cafe82f785dfb52",
+      "sha256": "2536167eac6db7a8f50e2d2a3f137b26857baf1e83fdb1d9680077506c73e914",
+      "size": 7615
+    },
+    "stage1_action/checkpoint-8000/experiment_cfg/dataset_statistics.json": {
+      "git_blob": "d19c66f145c7ec2cc599cf5172561dfa8ff2ef95",
+      "sha256": "f3e368708a8a199b663970964b2e2ca8b6a5b675ee973aee860bdc1287984b76",
+      "size": 31960
+    },
+    "stage1_action/checkpoint-8000/experiment_cfg/final_model_config.json": {
+      "git_blob": "97e2eadc49ae4b99e1292b6cc1da995d7b140b43",
+      "sha256": "f02b72f544db43116e40ed7e342fb1e868244868043d465b8fe34392226a5258",
+      "size": 1780
+    },
+    "stage1_action/checkpoint-8000/experiment_cfg/final_processor_config.json": {
+      "git_blob": "ab17e615517f311b1f7103cec0fa4575de667adb",
+      "sha256": "edf77ed3664104538b8d41fee3ecd057d85cbc52c4041c3eec759ac240440df1",
+      "size": 2548934
+    },
+    "stage1_action/checkpoint-8000/model-00001-of-00003.safetensors": {
+      "git_blob": "c26a320d118da82e46be6136f39bd683e1e6e30c",
+      "sha256": "cbcaea5ee88f1e0f1465043920a2647c67e7de17d24adfd1c477742a6168edec",
+      "size": 4986649584
+    },
+    "stage1_action/checkpoint-8000/model-00002-of-00003.safetensors": {
+      "git_blob": "5349b3d806860db1e545fc0b9fdbc12e5d865356",
+      "sha256": "cc487162cadc1f11d91873aa72342fbec7a5ddd8ee3017f82291ebf80d3fd10f",
+      "size": 4970798856
+    },
+    "stage1_action/checkpoint-8000/model-00003-of-00003.safetensors": {
+      "git_blob": "fb9fd35a4ce0e84f165dde234bac46d496363a67",
+      "sha256": "f2131f09afdb540efbbcff9b6e6e52ed42bd9bf3620e7c5979b1246ab82e1071",
+      "size": 2618796588
+    },
+    "stage1_action/checkpoint-8000/model.safetensors.index.json": {
+      "git_blob": "6940cc4bb8cecdf1c028160ea00be7afcde7d0f9",
+      "sha256": "b1d08dbf5aa67862499b7830e13ee83e6d37eda29c6dadcb33526ca0f311b479",
+      "size": 105982
+    },
+    "stage1_action/checkpoint-8000/optimizer.pt": {
+      "git_blob": "55081aaede1758463f9982c76c1fbb66bbb208e8",
+      "sha256": "f383f40612f2627a8e866132c1f43730dfff490dce5cfc4b6ce1999866059561",
+      "size": 12964691437
+    },
+    "stage1_action/checkpoint-8000/processor_config.json": {
+      "git_blob": "73a45895316df129fa4ea0cf0b8624e00987f5ba",
+      "sha256": "c2fb34a22c27c9ff21c0ced939bd9874f6886536b04f89d51fabae8fe559d7eb",
+      "size": 27516
+    },
+    "stage1_action/checkpoint-8000/rng_state.pth": {
+      "git_blob": "dc9027af144555d306a895bda6087fb82b818fb4",
+      "sha256": "0cba456af0cdd63a38fb226084adc905edec85b0f430e2086d963b4dde737058",
+      "size": 14645
+    },
+    "stage1_action/checkpoint-8000/scheduler.pt": {
+      "git_blob": "3afeb79f40eb490d41e759c7d9c7da4bed0aa084",
+      "sha256": "f6ba982c51a5e367f5b5b4493a312464bc343de4fba66925753e0d7e1a3e3d14",
+      "size": 1465
+    },
+    "stage1_action/checkpoint-8000/statistics.json": {
+      "git_blob": "8ce5db6dde6d7517de454d070925983850fbf474",
+      "sha256": "d306545a020d24c4eb4a5b29946168be248831fc37fa4def7694f539438191b2",
+      "size": 4325053
+    },
+    "stage1_action/checkpoint-8000/trainer_state.json": {
+      "git_blob": "a30be1b588e04cacd2058aa9a2a9fcf0d1dbf99c",
+      "sha256": "c82ffaaddb2a0298b7b2d2f83909d2b6fbf0c954628b0bc39743df8dca0bde40",
+      "size": 184152
+    },
+    "stage1_action/checkpoint-8000/training_args.bin": {
+      "git_blob": "40531cb1b185c118c0f0faca42c0d83b0533104f",
+      "sha256": "495e497bc914fc97ec3e968c6a93bebdb897472624b779db3f1759307406b2b7",
+      "size": 5969
+    },
+    "stage1_action/checkpoint-8000/wandb_config.json": {
+      "git_blob": "efabe175c901e5736cfa5f0226ed856c814e98b3",
+      "sha256": "facc5d38b6c7a4eaa9057cdf167a652cf790fac32a3a6a8e6fc8ad6a42eca520",
+      "size": 66
+    },
+    "stage1_action/completion.json": {
+      "git_blob": "ced7bf476d32ece90612c28b9216867b47ab474c",
+      "sha256": "4fe31d5a6910fdad2600d749280f9b12262760cc51518016d7f447eb87f6bde5",
+      "size": 311
+    },
+    "stage1_action/freeze.json": {
+      "git_blob": "a1f2b7f4953359df46441a27c162e4a24eee8bcf",
+      "sha256": "8a863d55bb089dcad91967f70985950ed761d8c18d9d517b706a5c101b5b3f58",
+      "size": 143
+    },
+    "stage1_action/gradient_verification.json": {
+      "git_blob": "6e2a6c84f45f761f319c3714dc189117f3d35438",
+      "sha256": "6497abf252e5efd37c212f5104fe369c49a9b7369b619b4271686cbe9591621d",
+      "size": 89
+    },
+    "stage1_action/progress.json": {
+      "git_blob": "9d7de1655064b89d2c51420cc1896bea0697a509",
+      "sha256": "929b91831fda1ac42e1fb719208978a736dfa19a75b45f304a580e9a1ef2d4b0",
+      "size": 219
+    },
+    "stage1_action/wandb.json": {
+      "git_blob": "f4bbd52aefef1af22dcc95ccdc78f44a9aa3bdcd",
+      "sha256": "43200018968fedbea4a9598c5f24af82de210598e9b2dc6b28b556cf6daf738e",
+      "size": 123
+    },
+    "stage1_action/wandb_config.json": {
+      "git_blob": "efabe175c901e5736cfa5f0226ed856c814e98b3",
+      "sha256": "facc5d38b6c7a4eaa9057cdf167a652cf790fac32a3a6a8e6fc8ad6a42eca520",
+      "size": 66
+    },
+    "stage2_vlm/best.json": {
+      "git_blob": "224d299e3228a4a3747208b256f9b2f1b362d2e8",
+      "sha256": "bcd5a4bd1ea745afd442e9696d14f8d497ec2cf3535cd83ecdff2a0bf27509e2",
+      "size": 181
+    },
+    "stage2_vlm/best/complete.json": {
+      "git_blob": "f25baf3745a4b929e44d381a2c433295f5c15f20",
+      "sha256": "f19b4b402049573e9cd8bcde29f9a8f251aca0aade2b69fce60b48f7e238e17e",
+      "size": 549
+    },
+    "stage2_vlm/best/processor/embodiment_id.json": {
+      "git_blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86",
+      "sha256": "e0ee9ef7abc2c324318363d2d809631df5524245698021a6477e48f0b2e52f7f",
+      "size": 2226
+    },
+    "stage2_vlm/best/processor/processor_config.json": {
+      "git_blob": "73a45895316df129fa4ea0cf0b8624e00987f5ba",
+      "sha256": "c2fb34a22c27c9ff21c0ced939bd9874f6886536b04f89d51fabae8fe559d7eb",
+      "size": 27516
+    },
+    "stage2_vlm/best/processor/statistics.json": {
+      "git_blob": "8ce5db6dde6d7517de454d070925983850fbf474",
+      "sha256": "d306545a020d24c4eb4a5b29946168be248831fc37fa4def7694f539438191b2",
+      "size": 4325053
+    },
+    "stage2_vlm/best/training.pt": {
+      "git_blob": "e7e686ccf61cced61c1851ff5605e7667e80f571",
+      "sha256": "bf0a8fb4474b3367b9d7c964be4e684aab8986d79641a9aceea84c229eb56269",
+      "size": 50347789
+    },
+    "stage2_vlm/best/vlm.safetensors": {
+      "git_blob": "85ba8d1f80eaeb7ff6bf82b7d4b242036f4b5cf0",
+      "sha256": "aadd3a77a184a7bef00cc3bafe2a12121b12f599c5b58264ff6a9a37c12c7953",
+      "size": 7338721456
+    },
+    "stage2_vlm/progress.json": {
+      "git_blob": "7ac26219a5add0a4204f2776ec15325aefe90eef",
+      "sha256": "2ba7def6da6850c2bca037cb2790f60885cb88921a0fe663014b3b7cebd700e3",
+      "size": 219
+    },
+    "stage2_vlm/scope.json": {
+      "git_blob": "d29eb1b705a3a1d4eeddab3cb349afaab9905838",
+      "sha256": "6adc9a809ecd1fb994e373a08a704a23d0fe8c2248b98dc469dcb19f8c827f01",
+      "size": 749
+    },
+    "stage2_vlm/wandb.json": {
+      "git_blob": "e4ababe6c39ede260d5d266135cc21fce506c8fa",
+      "sha256": "bdca708b3d0e3a5edfe6a6abc89bf902c84942e05b26d2eb5fbcc2faf34731a9",
+      "size": 123
+    },
+    "status.json": {
+      "git_blob": "104394e5b9862437b73a486a0728d339f47d79c5",
+      "sha256": "ccb4362a9e2dadb7059a1ca70c1eda3a967e9f7854a37654d9bcf493450eabbe",
+      "size": 308
+    },
+    "training_source.tar.gz": {
+      "git_blob": "e961faa9c88eb407def144bb00b4a3ee8df0f670",
+      "sha256": "40e820df8cd7fc1dcaf4fb3693b024eecf9c464cb86cbe40109a81cae89ae68f",
+      "size": 168235
+    }
+  },
+  "repo_id": "RobotisSW/Task905-943-GR00T-TTG-Masked-20261120",
+  "source_run": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/Isaac-GR00T-ttg/outputs/masked_sequence_20261120"
+}

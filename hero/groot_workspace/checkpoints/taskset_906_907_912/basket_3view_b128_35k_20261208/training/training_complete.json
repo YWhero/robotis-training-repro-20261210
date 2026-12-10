@@ -1,0 +1,10 @@
+{
+  "final": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/groot_workspace/checkpoints/taskset_906_907_912/basket_3view_b128_35k_20261208/training/checkpoint-35000",
+  "best": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/groot_workspace/checkpoints/taskset_906_907_912/basket_3view_b128_35k_20261208/training/checkpoint-16000",
+  "best_validation_loss": 0.05599024739996013,
+  "steps": 35000,
+  "elapsed_seconds": 80639.33558348939,
+  "peak_allocated_gib": 51.2077374458313,
+  "peak_reserved_gib": 54.015625,
+  "smoke": false
+}

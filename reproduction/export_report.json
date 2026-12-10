@@ -1,0 +1,52 @@
+{
+  "primary_scopes": [
+    "hero",
+    "hand_intern/sw_tuning"
+  ],
+  "source_only_dependencies": [
+    "Isaac-GR00T-robotis",
+    "hand_intern/workspaces/task905_943_whitepad_direct_1203",
+    "hand_intern/sw_tuning/cache/segmentation/sam2-source"
+  ],
+  "scope_files": {
+    "hero": 1099,
+    "hand_intern/sw_tuning": 611,
+    "Isaac-GR00T-robotis": 427,
+    "hand_intern/workspaces/task905_943_whitepad_direct_1203": 35,
+    "hand_intern/sw_tuning/cache/segmentation/sam2-source": 205,
+    "hero/groot_workspace/checkpoints/taskset_784_786_789_875_876": 30,
+    "hero/groot_workspace/checkpoints/taskset_906_907_912": 34,
+    "hero/groot_workspace/checkpoints/taskset_803_820_825_826": 33
+  },
+  "counts": {
+    "exported_files": 2474,
+    "unselected_files": 11393,
+    "excluded_symlinks": 12
+  },
+  "redacted_files": {
+    "hero/downloads/taskset_784_809/784_response_body.txt": {
+      "signed_url_value": 4
+    },
+    "hero/downloads/taskset_784_809/recheck_809/manifest.json": {
+      "signed_url_value": 4
+    }
+  },
+  "excluded_candidate_paths": [
+    [
+      "hand_intern/sw_tuning/cache/segmentation/sam2-source/notebooks/image_predictor_example.ipynb",
+      "over 8 MiB text threshold"
+    ],
+    [
+      "hand_intern/sw_tuning/cache/segmentation/sam2-source/notebooks/video_predictor_example.ipynb",
+      "over 8 MiB text threshold"
+    ]
+  ],
+  "post_filter": {
+    "dataset_loader_source_files_restored": 151,
+    "excluded_expired_download_responses": [
+      "hero/downloads/taskset_784_809/784_response_body.txt",
+      "hero/downloads/taskset_784_809/recheck_809/manifest.json"
+    ],
+    "notebook_outputs_cleared": 10
+  }
+}

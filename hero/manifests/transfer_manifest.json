@@ -1,0 +1,565 @@
+{
+  "schema_version": 1,
+  "created_at_kst": "2026-10-02T16:50:53.446894+09:00",
+  "scope": "GR00T source, training setup, local patches, logs and analysis; no datasets, model weights or checkpoint payloads.",
+  "target_root": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero",
+  "status": "Local hero migration bundle prepared and verified. Destination creation/transfer must run on the user's local PC; destination installation/download/GPU training have not been performed.",
+  "public_source_local_overrides": [
+    {
+      "source": "/root/Isaac-GR00T/gr00t/configs/finetune_config.py",
+      "target_relative_path": "Isaac-GR00T/gr00t/configs/finetune_config.py",
+      "size": 6462,
+      "sha256": "a0671531bc03c78e9688d8ec54f3e431601d7158817665aafef8ecd55fb2b27b",
+      "upstream_git_blob": "306264b5e2361889f21daf6f479518b7fc442458",
+      "payload_relative_path": "patches/source/gr00t/configs/finetune_config.py"
+    },
+    {
+      "source": "/root/Isaac-GR00T/gr00t/configs/training/training_config.py",
+      "target_relative_path": "Isaac-GR00T/gr00t/configs/training/training_config.py",
+      "size": 4189,
+      "sha256": "e9d4941cefea804170263a362e0833a2faca8e6021cb3a459b61faabe8a30671",
+      "upstream_git_blob": "703a09c69060288270675fac81354008713078da",
+      "payload_relative_path": "patches/source/gr00t/configs/training/training_config.py"
+    },
+    {
+      "source": "/root/Isaac-GR00T/gr00t/experiment/experiment.py",
+      "target_relative_path": "Isaac-GR00T/gr00t/experiment/experiment.py",
+      "size": 12569,
+      "sha256": "85fd88d3a0b7e3b10bc3110300a9e4f2e670b0ba80859e1e7876e4b6bf92f4e0",
+      "upstream_git_blob": "990d915c2a09cf09c07204a1d582405d3c7148f0",
+      "payload_relative_path": "patches/source/gr00t/experiment/experiment.py"
+    },
+    {
+      "source": "/root/Isaac-GR00T/gr00t/experiment/launch_finetune.py",
+      "target_relative_path": "Isaac-GR00T/gr00t/experiment/launch_finetune.py",
+      "size": 5184,
+      "sha256": "31768749bab39c2dbeffbc1fa821ed3e53b0766cf5ae2260a3bc3b466c05f421",
+      "upstream_git_blob": "e4ea372d0bd069f133bea457953158db1500bc9b",
+      "payload_relative_path": "patches/source/gr00t/experiment/launch_finetune.py"
+    },
+    {
+      "source": "/root/Isaac-GR00T/gr00t/model/gr00t_n1d7/setup.py",
+      "target_relative_path": "Isaac-GR00T/gr00t/model/gr00t_n1d7/setup.py",
+      "size": 14325,
+      "sha256": "b989057d0527404d8b293d55ccc07e30f8747690ee6c441fb63c9d97d09c7241",
+      "upstream_git_blob": "a5ce2c995125dc215970a9b62f768eab84b9e45c",
+      "payload_relative_path": "patches/source/gr00t/model/gr00t_n1d7/setup.py"
+    }
+  ],
+  "local_package_overrides_manifest": "environment_rebuild_manifest.json",
+  "directory_groups": [
+    {
+      "source": "/root/groot_workspace",
+      "target_relative_directory": "groot_workspace",
+      "exclude_top_level": [
+        "datasets",
+        "checkpoints",
+        "groot_726_729_filtered_dataset.tar"
+      ],
+      "exclude_patterns": [
+        "**/__pycache__/**",
+        "**/*.pyc",
+        "**/.git/**",
+        "**/.venv/**",
+        "**/*.safetensors",
+        "**/*.pt",
+        "**/*.pth",
+        "**/*.ckpt",
+        "**/*.bin",
+        "**/*.onnx",
+        "**/*.parquet",
+        "**/*.arrow",
+        "**/*.npy",
+        "**/*.npz",
+        "**/*.h5",
+        "**/*.hdf5",
+        "**/checkpoint-*/**",
+        "**/checkpoints/**",
+        "**/datasets/**",
+        "**/smoke_dataset/**",
+        "resume_4000/gr00t_training_source.tar.gz"
+      ],
+      "reason": "Preserve local training launchers, modality/configuration, preparation/filter/merge code, patch helpers, resume recipes, logs and analysis; exclude training datasets, archives, model weights and checkpoint payloads."
+    },
+    {
+      "source": "/root/grootn1.7_tune",
+      "target_relative_directory": "grootn1.7_tune",
+      "exclude_top_level": [
+        "checkpoints",
+        "smoke_dataset",
+        "stage1_blocks_12_24_epoch1_step_013962.pt",
+        "Isaac-GR00T"
+      ],
+      "exclude_patterns": [
+        "**/__pycache__/**",
+        "**/*.pyc",
+        "**/.git/**",
+        "**/.venv/**",
+        "**/*.safetensors",
+        "**/*.pt",
+        "**/*.pth",
+        "**/*.ckpt",
+        "**/*.bin",
+        "**/*.onnx",
+        "**/*.parquet",
+        "**/*.arrow",
+        "**/*.npy",
+        "**/*.npz",
+        "**/*.h5",
+        "**/*.hdf5",
+        "**/checkpoint-*/**",
+        "**/checkpoints/**",
+        "**/datasets/**",
+        "**/smoke_dataset/**"
+      ],
+      "reason": "Preserve modified source, training configs, experiment launchers, Stage1 loader/validation code, logs and evaluation reports/media. Exclude checkpoints, Stage1 initializer weights, smoke data and binary feature arrays."
+    },
+    {
+      "source": "/root/Isaac-GR00T/outputs",
+      "target_relative_directory": "Isaac-GR00T/outputs",
+      "reason": "Preserve previously included locally generated evaluation video; this is an analysis output, not a training dataset.",
+      "exclude_patterns": [
+        "**/__pycache__/**",
+        "**/*.pyc",
+        "**/.git/**",
+        "**/.venv/**",
+        "**/*.safetensors",
+        "**/*.pt",
+        "**/*.pth",
+        "**/*.ckpt",
+        "**/*.bin",
+        "**/*.onnx",
+        "**/*.parquet",
+        "**/*.arrow",
+        "**/*.npy",
+        "**/*.npz",
+        "**/*.h5",
+        "**/*.hdf5",
+        "**/checkpoint-*/**",
+        "**/checkpoints/**",
+        "**/datasets/**",
+        "**/smoke_dataset/**"
+      ]
+    }
+  ],
+  "exclude_from_transfer": [
+    "All training datasets, including groot_workspace/datasets, dataset archives, tune smoke_dataset and binary feature arrays.",
+    "All trained/final/base/Stage1 model weights, checkpoint directories and optimizer/scheduler/RNG/trainer state payloads.",
+    "Stage1 initializer outside checkpoints: grootn1.7_tune/stage1_blocks_12_24_epoch1_step_013962.pt.",
+    "Original .venv and full Conda directories; reinstall recorded pinned artifacts and separately apply listed local patches.",
+    "Public main GR00T source baseline and original .git/LFS caches; obtain the pinned source commit separately.",
+    "Regenerable installation/GPU caches and duplicate dataset/model archives."
+  ],
+  "download_manifest": "download_manifest.json",
+  "approximate_budget_gib": {
+    "direct_transfer": 0.824594,
+    "direct_transfer_logical_bytes": 885400876,
+    "active_model_downloads": 2,
+    "destination_reported_shared_free": 72,
+    "destination_space_note": "Previous observation only; shared space must be rechecked. Environment/package/source downloads and install/cache/tmp overhead are additional and not measured here.",
+    "separate_pretrained_download_gib": 10.99,
+    "estimate_basis": "Exact sum of delivered files before payload_inventory.json; environment/model/source downloads and install/cache overhead are additional."
+  },
+  "unresolved_dependencies": [
+    "Original SAM2 editable source is missing; retained optional SAM2/masking workflows are not reproduced by core training setup.",
+    "B200 MIG memory/process/batch settings need target validation. Portable launchers expose overrides and dry-run; no target training has been executed.",
+    "Target path is not mounted locally and no destination SSH connection details have been provided; the reviewable local bundle can be prepared, but remote folder creation/transfer remain pending."
+  ],
+  "pre_transfer_checks": [
+    "Verify every required training setup file and all source/package patch hashes against the recorded inventory.",
+    "Apply dataset/checkpoint/weight exclusions recursively; do not exclude source-code directories such as gr00t/data or configs/data.",
+    "Check all retained symlink targets and source-only archives; never dereference links into excluded payloads.",
+    "Recheck target shared free space and installation/cache/tmp peak; previous 72 GiB was a point-in-time shared-space observation.",
+    "Rewrite destination execution copies using the most specific prefix first, then validate that all writes stay inside target_root.",
+    "Install and validate the recorded environment plus local patches. Supply data/models separately before any training validation; retain the source."
+  ],
+  "path_mapping": {
+    "/root/Isaac-GR00T/.venv": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/Isaac-GR00T/.venv",
+    "/root/Isaac-GR00T": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/Isaac-GR00T",
+    "/root/miniconda3/envs/groot-n17": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/runtimes/python310",
+    "/root/groot_workspace": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/groot_workspace",
+    "/root/grootn1.7_tune/Isaac-GR00T": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/grootn1.7_tune/Isaac-GR00T",
+    "/root/grootn1.7_tune": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/grootn1.7_tune",
+    "/root/.cache/huggingface": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/.cache/huggingface",
+    "/root/.cache/uv": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/.cache/uv"
+  },
+  "path_mapping_rule": "Apply the most specific matching original prefix first. Source config snapshots remain preserved; rewrite execution copies and verify all symlinks, editable paths and runtime writes.",
+  "updated_at_kst": "2026-10-02T17:23:19.275563+09:00",
+  "migration_policy": {
+    "transfer_training_source_and_configuration": true,
+    "transfer_datasets": false,
+    "transfer_model_weights_and_checkpoints": false,
+    "automatic_model_downloads": false,
+    "preserve_logs_and_analysis_outputs": true,
+    "source_scripts_preserved_without_rewriting": false,
+    "request": "데이터와 체크포인트는 이전하지 않고 학습에 사용한 설정, 스크립트, 수정 소스와 환경 패치를 보존한다.",
+    "source_archive_exception": "Omit resume_4000/gr00t_training_source.tar.gz: every member reconstructs from pinned GitHub source plus the five retained main source overrides; audit records the exact member list.",
+    "checkpoint_configuration_only_exception": "Preserve exactly 10 allowlisted experiment_cfg/conf.yaml and config.yaml files as training_config_snapshots outside checkpoint directories; all model and training-state payloads remain excluded.",
+    "source_script_policy": "Preserve exact local originals under originals/ and patches/. Install separate execution copies with HERO_ROOT-relative paths and explicit dataset/GPU overrides; keep archived recipes distinct.",
+    "pretrained_model_restore": "Use the separately invoked models component to download pinned official base/Cosmos models into hero; no model weights are directly transferred."
+  },
+  "previous_plan_summary": {
+    "superseded_at_kst": "2026-10-02T17:04:38.838629+09:00",
+    "previous_direct_transfer_gib": 32,
+    "previous_all_groot_restored_gib": 99,
+    "removed_direct_transfer_sources": [
+      "/root/groot_workspace/datasets",
+      "/root/grootn1.7_tune/checkpoints/Groot-n17-pickup-trash-3cam-arms16-h20-basevision",
+      "/root/grootn1.7_tune/checkpoints/Groot-n17-pickup-trash-3cam-arms16-h20-stage1vision"
+    ],
+    "change": "Previously included local datasets, two Trash final models and Stage1 initializer are excluded. Trained-model/full-resume downloads are now reference-only and disabled."
+  },
+  "excluded_runtime_dependencies": [
+    {
+      "kind": "training_data",
+      "source": "/root/groot_workspace/datasets",
+      "status": "Excluded. Supply a dataset separately and set its path before training."
+    },
+    {
+      "kind": "trash_training_data",
+      "status": "Original merged Trash data is missing locally and not part of this migration."
+    },
+    {
+      "kind": "stage1_initializer",
+      "source": "/root/grootn1.7_tune/stage1_blocks_12_24_epoch1_step_013962.pt",
+      "status": "Excluded. Stage1vision runs need a separately supplied initializer; preserve loader and configuration code."
+    },
+    {
+      "kind": "base_models",
+      "status": "No model cache or weights are transferred/downloaded in this scope. Pinned base/Cosmos references remain in deferred_model_downloads for separate setup."
+    },
+    {
+      "kind": "full_resume_checkpoint",
+      "status": "Excluded. Resume scripts are retained as recipes; 2-rank to 1-MIG optimizer adaptation remains unvalidated and is outside this migration scope."
+    }
+  ],
+  "external_input_path_policy": "Dataset/checkpoint/initializer inputs are excluded; choose separately supplied input paths inside target_root explicitly in destination execution copies. A path mapping does not create or transfer an input.",
+  "training_setup_inventory": "training_setup_inventory.json",
+  "directory_payload_estimate": [],
+  "explicitly_requested_training_setup_files": [
+    {
+      "source": "/root/groot_workspace/groot_n17_modality_config_3cam_right_arm_only.py",
+      "target_relative_path": "groot_workspace/groot_n17_modality_config_3cam_right_arm_only.py",
+      "size": 1164,
+      "sha256": "f550ebb5c4062a011d1ed00aaf6d351ed01e7b8c1273896de8297885704753e7"
+    },
+    {
+      "source": "/root/groot_workspace/modality_3cam_right_arm_only.json",
+      "target_relative_path": "groot_workspace/modality_3cam_right_arm_only.json",
+      "size": 746,
+      "sha256": "2b2718548abe059c9d641c682f5b0993c20407d7b7ddfc9cfd01788de4338f84"
+    },
+    {
+      "source": "/root/groot_workspace/modality_3cam.json",
+      "target_relative_path": "groot_workspace/modality_3cam.json",
+      "size": 824,
+      "sha256": "629ef91b2af00a1fa7559cef50e27fd32887d939dc78097aa46b39d7f742350e"
+    },
+    {
+      "source": "/root/groot_workspace/groot_n17_modality_config_3cam.py",
+      "target_relative_path": "groot_workspace/groot_n17_modality_config_3cam.py",
+      "size": 1366,
+      "sha256": "6d6bda4fd063acb91e32749c24dcf0aeaef3b082f3bb6aa7d908441adc95f39c"
+    },
+    {
+      "source": "/root/groot_workspace/train_groot_n17_3cam_mask_vlm.sh",
+      "target_relative_path": "groot_workspace/train_groot_n17_3cam_mask_vlm.sh",
+      "size": 9487,
+      "sha256": "cb912bce40318f4a86d6e3f19623b5cbd486365805a310f8509b01f036622226"
+    }
+  ],
+  "local_training_setup_files": [
+    {
+      "source": "/root/groot_workspace/datasets/download_manifest.py",
+      "target_relative_path": "groot_workspace/data_tools/download_manifest.py",
+      "size": 8584,
+      "sha256": "4bca2c42c9181399bba4bc6f69e8c70d70c28c4ad1693722312fe59e3a661e6c",
+      "reason": "Keep the unique ROBOTIS R2 dataset-download helper as source code only. Its enclosing dataset directory remains excluded; do not run downloads during migration."
+    },
+    {
+      "source": "/root/groot_workspace/checkpoints/Groot-n17-PaperTowelRoll-Tasks726-729-RightArmOnly-Filtered/experiment_cfg/conf.yaml",
+      "target_relative_path": "groot_workspace/training_config_snapshots/Groot-n17-PaperTowelRoll-Tasks726-729-RightArmOnly-Filtered/conf.yaml",
+      "size": 5178,
+      "sha256": "6c9973d84bf2566b85380789211a883bfd41d97f48ad493900851cc156f3a964",
+      "reason": "Preserve serialized training settings only, including launch/model/default/freeze/scheduler parameters. Do not transfer the containing checkpoint directory, weights, trainer/optimizer states or dataset statistics."
+    },
+    {
+      "source": "/root/groot_workspace/checkpoints/Groot-n17-PaperTowelRoll-Tasks726-729-RightArmOnly-Filtered/experiment_cfg/config.yaml",
+      "target_relative_path": "groot_workspace/training_config_snapshots/Groot-n17-PaperTowelRoll-Tasks726-729-RightArmOnly-Filtered/config.yaml",
+      "size": 6372,
+      "sha256": "bfff813aacf71c2b171f9fbbfebbd5d695e6fcaa8f45d17c5d85031d1db05541",
+      "reason": "Preserve serialized training settings only, including launch/model/default/freeze/scheduler parameters. Do not transfer the containing checkpoint directory, weights, trainer/optimizer states or dataset statistics."
+    },
+    {
+      "source": "/root/groot_workspace/checkpoints/Groot-n17-PaperTowelRoll-Tasks726-729-RightArmOnly-Filtered-Step4000-Recovery/experiment_cfg/conf.yaml",
+      "target_relative_path": "groot_workspace/training_config_snapshots/Groot-n17-PaperTowelRoll-Tasks726-729-RightArmOnly-Filtered-Step4000-Recovery/conf.yaml",
+      "size": 5194,
+      "sha256": "46062d2860818539a160ec3a50eb2dc09c8f79c9e5bd2a9436e0027f4faf3fa0",
+      "reason": "Preserve serialized training settings only, including launch/model/default/freeze/scheduler parameters. Do not transfer the containing checkpoint directory, weights, trainer/optimizer states or dataset statistics."
+    },
+    {
+      "source": "/root/groot_workspace/checkpoints/Groot-n17-PaperTowelRoll-Tasks726-729-RightArmOnly-Filtered-Step4000-Recovery/experiment_cfg/config.yaml",
+      "target_relative_path": "groot_workspace/training_config_snapshots/Groot-n17-PaperTowelRoll-Tasks726-729-RightArmOnly-Filtered-Step4000-Recovery/config.yaml",
+      "size": 6389,
+      "sha256": "8bf6a1140276876252b628e3aabd1fe2f12b62b3a17e50cfdd282f9bc6aaab27",
+      "reason": "Preserve serialized training settings only, including launch/model/default/freeze/scheduler parameters. Do not transfer the containing checkpoint directory, weights, trainer/optimizer states or dataset statistics."
+    },
+    {
+      "source": "/root/groot_workspace/checkpoints/Groot-n17-PaperTowelRoll-Tasks730-732-733-RightArmOnly/experiment_cfg/conf.yaml",
+      "target_relative_path": "groot_workspace/training_config_snapshots/Groot-n17-PaperTowelRoll-Tasks730-732-733-RightArmOnly/conf.yaml",
+      "size": 5117,
+      "sha256": "7abcc940dcb36db06e1fb90f4c89473f6cc49424ae13f636041d033bf6915539",
+      "reason": "Preserve serialized training settings only, including launch/model/default/freeze/scheduler parameters. Do not transfer the containing checkpoint directory, weights, trainer/optimizer states or dataset statistics."
+    },
+    {
+      "source": "/root/groot_workspace/checkpoints/Groot-n17-PaperTowelRoll-Tasks730-732-733-RightArmOnly/experiment_cfg/config.yaml",
+      "target_relative_path": "groot_workspace/training_config_snapshots/Groot-n17-PaperTowelRoll-Tasks730-732-733-RightArmOnly/config.yaml",
+      "size": 6311,
+      "sha256": "56e410db08831293d6a86b92903b8ee6cd25f0e64918f881d8d5be7fe0d93b44",
+      "reason": "Preserve serialized training settings only, including launch/model/default/freeze/scheduler parameters. Do not transfer the containing checkpoint directory, weights, trainer/optimizer states or dataset statistics."
+    },
+    {
+      "source": "/root/grootn1.7_tune/checkpoints/Groot-n17-pickup-trash-3cam-arms16-h20-basevision/experiment_cfg/conf.yaml",
+      "target_relative_path": "grootn1.7_tune/training_config_snapshots/Groot-n17-pickup-trash-3cam-arms16-h20-basevision/conf.yaml",
+      "size": 5196,
+      "sha256": "204ff9b1c49b048c73da4d01be75b7fb226e494f791f9c9f8db3865a3f1a84be",
+      "reason": "Preserve serialized training settings only, including launch/model/default/freeze/scheduler parameters. Do not transfer the containing checkpoint directory, weights, trainer/optimizer states or dataset statistics."
+    },
+    {
+      "source": "/root/grootn1.7_tune/checkpoints/Groot-n17-pickup-trash-3cam-arms16-h20-basevision/experiment_cfg/config.yaml",
+      "target_relative_path": "grootn1.7_tune/training_config_snapshots/Groot-n17-pickup-trash-3cam-arms16-h20-basevision/config.yaml",
+      "size": 6437,
+      "sha256": "4c627787e9f5665d5e793e04fbc1f3d02914dd7e172ecde7578a902b2a294728",
+      "reason": "Preserve serialized training settings only, including launch/model/default/freeze/scheduler parameters. Do not transfer the containing checkpoint directory, weights, trainer/optimizer states or dataset statistics."
+    },
+    {
+      "source": "/root/grootn1.7_tune/checkpoints/Groot-n17-pickup-trash-3cam-arms16-h20-stage1vision/experiment_cfg/conf.yaml",
+      "target_relative_path": "grootn1.7_tune/training_config_snapshots/Groot-n17-pickup-trash-3cam-arms16-h20-stage1vision/conf.yaml",
+      "size": 5256,
+      "sha256": "5b98c8545c9bfc502f12ea2608afd73be16ab298e442d31c35efe9d1ae35be26",
+      "reason": "Preserve serialized training settings only, including launch/model/default/freeze/scheduler parameters. Do not transfer the containing checkpoint directory, weights, trainer/optimizer states or dataset statistics."
+    },
+    {
+      "source": "/root/grootn1.7_tune/checkpoints/Groot-n17-pickup-trash-3cam-arms16-h20-stage1vision/experiment_cfg/config.yaml",
+      "target_relative_path": "grootn1.7_tune/training_config_snapshots/Groot-n17-pickup-trash-3cam-arms16-h20-stage1vision/config.yaml",
+      "size": 6497,
+      "sha256": "e4a5e3d48b634d5b8a6f0eb383b564048a51a7528d750214cce0d57b5f6061b4",
+      "reason": "Preserve serialized training settings only, including launch/model/default/freeze/scheduler parameters. Do not transfer the containing checkpoint directory, weights, trainer/optimizer states or dataset statistics."
+    }
+  ],
+  "standalone_training_setup_file_rule": "Transfer only explicitly listed source-code/configuration files to their listed targets; this allowlist never re-enables an excluded dataset/checkpoint parent directory.",
+  "tune_source_local_overrides": [
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/gr00t/configs/finetune_config.py",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/gr00t/configs/finetune_config.py",
+      "size": 6740,
+      "sha256": "33d539154447bca5b707725fea040525ae1418f789d7505b815c8fb6757977be",
+      "payload_relative_path": "patches/tune-source/gr00t/configs/finetune_config.py",
+      "upstream_git_blob": "306264b5e2361889f21daf6f479518b7fc442458"
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/gr00t/configs/training/training_config.py",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/gr00t/configs/training/training_config.py",
+      "size": 4088,
+      "sha256": "d42d4427e55160f276f22c22ce11802108bca5fda52003876b53dca3d6730f9c",
+      "payload_relative_path": "patches/tune-source/gr00t/configs/training/training_config.py",
+      "upstream_git_blob": "703a09c69060288270675fac81354008713078da"
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/gr00t/experiment/experiment.py",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/gr00t/experiment/experiment.py",
+      "size": 12938,
+      "sha256": "77764db8bfe67a0ca9c0b113efc228c08a2c0a628821005eae3bf39ae8450b45",
+      "payload_relative_path": "patches/tune-source/gr00t/experiment/experiment.py",
+      "upstream_git_blob": "990d915c2a09cf09c07204a1d582405d3c7148f0"
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/gr00t/experiment/launch_finetune.py",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/gr00t/experiment/launch_finetune.py",
+      "size": 5021,
+      "sha256": "5e16440e35ccecc4f0167a8d231269fec6290fdc6dcf2d6afed331d4113951cf",
+      "payload_relative_path": "patches/tune-source/gr00t/experiment/launch_finetune.py",
+      "upstream_git_blob": "e4ea372d0bd069f133bea457953158db1500bc9b"
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/gr00t/experiment/trainer.py",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/gr00t/experiment/trainer.py",
+      "size": 20702,
+      "sha256": "db2c3377ea7b5f83e29b72e2ea2d4a2b6dc6b37427a85cc9a8f21cacb7bf1d4c",
+      "payload_relative_path": "patches/tune-source/gr00t/experiment/trainer.py",
+      "upstream_git_blob": "84a439f4ee1f833b8c7a40b932dbf7e876cbde16"
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/gr00t/model/gr00t_n1d7/setup.py",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/gr00t/model/gr00t_n1d7/setup.py",
+      "size": 15106,
+      "sha256": "f207cdc7f70e60c629a0459adb3aa056b20fd7e9f5a7d5eb5463db3bd93e99f9",
+      "payload_relative_path": "patches/tune-source/gr00t/model/gr00t_n1d7/setup.py",
+      "upstream_git_blob": "a5ce2c995125dc215970a9b62f768eab84b9e45c"
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/scripts/lerobot_conversion/convert_v3_to_v2.py",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/scripts/lerobot_conversion/convert_v3_to_v2.py",
+      "size": 21743,
+      "sha256": "ff87662e55c83591f0c397b8ad01c833e762b418aa3f7fb6f17963932424f4f0",
+      "payload_relative_path": "patches/tune-source/scripts/lerobot_conversion/convert_v3_to_v2.py",
+      "upstream_git_blob": "a13bd16dd954f9e8e3cf36b029790b6a4d78a67a"
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/examples/CYCLO/ffw_sg2_rev1/README.md",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/examples/CYCLO/ffw_sg2_rev1/README.md",
+      "size": 1373,
+      "sha256": "7747da60bb8c96c8ee8d67f8b67aa01665f044fae816e861d6bfcb51409704d4",
+      "payload_relative_path": "patches/tune-source/examples/CYCLO/ffw_sg2_rev1/README.md",
+      "upstream_git_blob": null
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/examples/CYCLO/ffw_sg2_rev1/ffw_sg2_rev1_config.py",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/examples/CYCLO/ffw_sg2_rev1/ffw_sg2_rev1_config.py",
+      "size": 1466,
+      "sha256": "a64cc55f36bd228988eda0824e65587ca8935aa3628ef422646ae3064ee5f78d",
+      "payload_relative_path": "patches/tune-source/examples/CYCLO/ffw_sg2_rev1/ffw_sg2_rev1_config.py",
+      "upstream_git_blob": null
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/examples/CYCLO/ffw_sg2_rev1/modality.json",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/examples/CYCLO/ffw_sg2_rev1/modality.json",
+      "size": 1287,
+      "sha256": "839e195d44c82c5560f41b127e5c573b23479d1b945ee92a9af13e085461770e",
+      "payload_relative_path": "patches/tune-source/examples/CYCLO/ffw_sg2_rev1/modality.json",
+      "upstream_git_blob": null
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/examples/CYCLO/ffw_sg2_rev1_arms16/README.md",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/examples/CYCLO/ffw_sg2_rev1_arms16/README.md",
+      "size": 1717,
+      "sha256": "e80c16dd448e8278fc2ee8811228de8635f32c99339c8b925c0a7f3be8ecdf56",
+      "payload_relative_path": "patches/tune-source/examples/CYCLO/ffw_sg2_rev1_arms16/README.md",
+      "upstream_git_blob": null
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/examples/CYCLO/ffw_sg2_rev1_arms16/ffw_sg2_rev1_arms16_config.py",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/examples/CYCLO/ffw_sg2_rev1_arms16/ffw_sg2_rev1_arms16_config.py",
+      "size": 1544,
+      "sha256": "9d95ba78bf1eede2b0f65ab0f8b0d0bc0d78cdede858c2ade66bd9f018151124",
+      "payload_relative_path": "patches/tune-source/examples/CYCLO/ffw_sg2_rev1_arms16/ffw_sg2_rev1_arms16_config.py",
+      "upstream_git_blob": null
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/examples/CYCLO/ffw_sg2_rev1_arms16/modality.json",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/examples/CYCLO/ffw_sg2_rev1_arms16/modality.json",
+      "size": 823,
+      "sha256": "1a8051dd066ebed982be97e51b49c0e4faf8ab1f85443f78a6512fa35da6a99a",
+      "payload_relative_path": "patches/tune-source/examples/CYCLO/ffw_sg2_rev1_arms16/modality.json",
+      "upstream_git_blob": null
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/examples/CYCLO/ffw_sg2_rev1_arms16/train_stage2_frozen_vision.sh",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/examples/CYCLO/ffw_sg2_rev1_arms16/train_stage2_frozen_vision.sh",
+      "size": 2781,
+      "sha256": "06b1cd455f8e542d13ad6d65ad0f6daafef20e836200d11bc9fc50f25dd7babb",
+      "payload_relative_path": "patches/tune-source/examples/CYCLO/ffw_sg2_rev1_arms16/train_stage2_frozen_vision.sh",
+      "upstream_git_blob": null
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/examples/CYCLO/grounding_stage1/README.md",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/examples/CYCLO/grounding_stage1/README.md",
+      "size": 1112,
+      "sha256": "006dc383633151d5c4e88cccc7d6b51c9ab19a600749be54a9ebe9c5e4e251dc",
+      "payload_relative_path": "patches/tune-source/examples/CYCLO/grounding_stage1/README.md",
+      "upstream_git_blob": null
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/examples/CYCLO/grounding_stage1/__init__.py",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/examples/CYCLO/grounding_stage1/__init__.py",
+      "size": 54,
+      "sha256": "03d696b005ec2a2d62b293ed703fd6a3da8ee8298f4b68571bce3f95309c9f73",
+      "payload_relative_path": "patches/tune-source/examples/CYCLO/grounding_stage1/__init__.py",
+      "upstream_git_blob": null
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/examples/CYCLO/grounding_stage1/apply_dinov2_bbox_video.py",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/examples/CYCLO/grounding_stage1/apply_dinov2_bbox_video.py",
+      "size": 10137,
+      "sha256": "e7a6e7bd79c28c632bd283913045ac50990534d671b991edafe6db52be359e45",
+      "payload_relative_path": "patches/tune-source/examples/CYCLO/grounding_stage1/apply_dinov2_bbox_video.py",
+      "upstream_git_blob": null
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/examples/CYCLO/grounding_stage1/apply_sam2_bbox_video.py",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/examples/CYCLO/grounding_stage1/apply_sam2_bbox_video.py",
+      "size": 18652,
+      "sha256": "e8f1260031f87987abbccd36a62050c805ce31c8ff50afac9ea65c6ff685bccd",
+      "payload_relative_path": "patches/tune-source/examples/CYCLO/grounding_stage1/apply_sam2_bbox_video.py",
+      "upstream_git_blob": null
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/examples/CYCLO/grounding_stage1/eval_dinov2_bbox.py",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/examples/CYCLO/grounding_stage1/eval_dinov2_bbox.py",
+      "size": 15768,
+      "sha256": "4a045cd312e0bc83f18173aad8b5ffe96838bb176ddcbc32d533a707e1cd63eb",
+      "payload_relative_path": "patches/tune-source/examples/CYCLO/grounding_stage1/eval_dinov2_bbox.py",
+      "upstream_git_blob": null
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/examples/CYCLO/grounding_stage1/inspect_sam2_multimask.py",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/examples/CYCLO/grounding_stage1/inspect_sam2_multimask.py",
+      "size": 5507,
+      "sha256": "5cd8e7a9f5e94c7ad9f5cf97ea9b5607e5e18f54fd7f6264e40f4a4971319ff5",
+      "payload_relative_path": "patches/tune-source/examples/CYCLO/grounding_stage1/inspect_sam2_multimask.py",
+      "upstream_git_blob": null
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/examples/CYCLO/grounding_stage1/prepare_grounding_data.py",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/examples/CYCLO/grounding_stage1/prepare_grounding_data.py",
+      "size": 10685,
+      "sha256": "251e79c44a60c34b2bef583f7d09312479ccf1fd7f6f22934f502cd79fb34359",
+      "payload_relative_path": "patches/tune-source/examples/CYCLO/grounding_stage1/prepare_grounding_data.py",
+      "upstream_git_blob": null
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/examples/CYCLO/grounding_stage1/train_stage1.py",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/examples/CYCLO/grounding_stage1/train_stage1.py",
+      "size": 21618,
+      "sha256": "6dd05b58e7d1b19c19047b0b33784b3427d548a0dcf87d04f2f2d3715f8dfac2",
+      "payload_relative_path": "patches/tune-source/examples/CYCLO/grounding_stage1/train_stage1.py",
+      "upstream_git_blob": null
+    },
+    {
+      "source": "/root/grootn1.7_tune/Isaac-GR00T/examples/CYCLO/grounding_stage1/visualize_attention.py",
+      "target_relative_path": "grootn1.7_tune/Isaac-GR00T/examples/CYCLO/grounding_stage1/visualize_attention.py",
+      "size": 8120,
+      "sha256": "f188b1aec47f2ffb42bf30af0c9770f67c3618fa64c6a9b278e57340a9f58872",
+      "payload_relative_path": "patches/tune-source/examples/CYCLO/grounding_stage1/visualize_attention.py",
+      "upstream_git_blob": null
+    }
+  ],
+  "public_source_audit": "public_source_audit.json",
+  "bundle_layout": {
+    "main_source": "Isaac-GR00T",
+    "tune_source": "grootn1.7_tune/Isaac-GR00T",
+    "workspace": "groot_workspace",
+    "python_environment": "Isaac-GR00T/.venv",
+    "python_runtime": "runtimes/python310",
+    "model_base": "models/GR00T-N1.7-3B",
+    "huggingface_cache": ".cache/huggingface",
+    "manifests": "manifests",
+    "source_patch_payload": "patches/source",
+    "tune_patch_payload": "patches/tune-source",
+    "package_patch_payload": "patches/site-packages",
+    "original_source_snapshots": "originals",
+    "restore_tools": "restore_tools",
+    "guide": "RESTORE_GUIDE.txt",
+    "payload_verifier": "verify_hero.py",
+    "training_launcher": "groot_workspace/hero_train.sh"
+  },
+  "bundle_delivery": {
+    "method": "local PC relay",
+    "host": "59.150.32.1",
+    "user": "k_humanoid_3",
+    "port": 34302,
+    "local_key_path": "/home/hero/projects/Robotis_key",
+    "local_transfer_script": "upload_hero_from_local.sh",
+    "private_key_transferred": false
+  }
+}

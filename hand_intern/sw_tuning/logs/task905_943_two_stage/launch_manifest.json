@@ -1,0 +1,115 @@
+{
+  "created_at_kst": "2026-11-15T18:28:46.782835+09:00",
+  "tmux_session": "task905_943_two_stage",
+  "hf_repo": "RobotisSW/Task905-943-GR00T-VisionKL-Tactile",
+  "common_environment": {
+    "TUNING_RUNTIME": "conda",
+    "GPU": "0",
+    "USE_WANDB": "1",
+    "WANDB_MODE": "online",
+    "WANDB_PROJECT": "sw-tuning-sh5-905-943",
+    "WANDB_ENTITY": "donggunkim-kyung-hee-university",
+    "WANDB_LOG_MODEL": "false",
+    "WANDB_DIR": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hand_intern/sw_tuning/logs/task905_943_two_stage",
+    "HF_CHECKPOINT_REPO": "RobotisSW/Task905-943-GR00T-VisionKL-Tactile",
+    "HF_CHECKPOINT_TOKEN_NAME": "sw",
+    "PYTHONUNBUFFERED": "1",
+    "OMP_NUM_THREADS": "4",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "4",
+    "TOKENIZERS_PARALLELISM": "false",
+    "NO_ALBUMENTATIONS_UPDATE": "1",
+    "HF_HOME": "/home/k_humanoid_3/.cache/huggingface"
+  },
+  "clear_environment": [
+    "DATASET",
+    "EXP_NAME",
+    "MAX_STEPS",
+    "GLOBAL_BATCH_SIZE",
+    "GRADIENT_ACCUMULATION_STEPS",
+    "SAVE_STEPS",
+    "SAVE_TOTAL_LIMIT",
+    "LEARNING_RATE",
+    "RESUME",
+    "OUTPUT_DIR",
+    "VLM_WEIGHTS",
+    "VISION_WEIGHTS",
+    "BASE_MODEL_PATH",
+    "DATALOADER_NUM_WORKERS",
+    "STATE_DROPOUT_PROB",
+    "ACTION_HORIZON",
+    "UPPER_BACKGROUND_ATTENTION_WEIGHT",
+    "ALLOW_LEGACY_MASKS",
+    "SHORTEST_IMAGE_EDGE",
+    "CROP_FRACTION",
+    "OPTIM",
+    "HF_HUB_OFFLINE",
+    "TRANSFORMERS_OFFLINE",
+    "WANDB_RUN_ID",
+    "WANDB_RESUME",
+    "WANDB_DISABLED"
+  ],
+  "phases": {
+    "vision": {
+      "environment": {
+        "EXP_NAME": "task905_943_vision_kl",
+        "MAX_STEPS": "1000",
+        "SAVE_STEPS": "500",
+        "GLOBAL_BATCH_SIZE": "8",
+        "GRADIENT_ACCUMULATION_STEPS": "8",
+        "LEARNING_RATE": "1e-5",
+        "DATALOADER_NUM_WORKERS": "0",
+        "WANDB_RUN_ID": "adf39ca4",
+        "WANDB_RESUME": "allow"
+      }
+    },
+    "action": {
+      "environment": {
+        "EXP_NAME": "task905_943_vlm_action",
+        "MAX_STEPS": "100000",
+        "SAVE_STEPS": "20000",
+        "GLOBAL_BATCH_SIZE": "64",
+        "GRADIENT_ACCUMULATION_STEPS": "1",
+        "LEARNING_RATE": "1e-4",
+        "DATALOADER_NUM_WORKERS": "8",
+        "VLM_WEIGHTS": "checkpoints/vision/task905_943_vision_kl-vlm.safetensors",
+        "WANDB_RUN_ID": "a510d8da",
+        "WANDB_RESUME": "allow"
+      }
+    }
+  },
+  "wandb": {
+    "vision": {
+      "id": "adf39ca4",
+      "url": "https://wandb.ai/donggunkim-kyung-hee-university/sw-tuning-sh5-905-943/runs/adf39ca4"
+    },
+    "action": {
+      "id": "a510d8da",
+      "url": "https://wandb.ai/donggunkim-kyung-hee-university/sw-tuning-sh5-905-943/runs/a510d8da"
+    }
+  },
+  "source_head": "9805ddf72bce5318ad2c4b5e71fcea933431ac1c",
+  "source_sha256": {
+    "vision-kl.sh": "fe4c5cefb74926f2488f3023cd85f4799de603b981e7ea33924e9753ac8f0802",
+    "action-train.sh": "b60844ffa2eb6e98da89c50ea1491acb5423f0d7e643c04c9ec5f3dcee1f8d43",
+    "scripts/activate-conda.sh": "f4b557bf4c90724f09347f3e9bd665a0508df673bc328f36ccf068b1535d7cd5",
+    "tools/pipeline.py": "c6b7ede8011dc946567e52ab1efae38d759a603468d00864ad6b71e2f0ce619c",
+    "tools/check_training_inputs.py": "b06a3f219a6b3e7288d7bc4b4c0d7d1f45d48580715c3503940e7774868069ce",
+    "tools/prepare_dataset.py": "0a0e2298782fbba3a181565706d7140c328d3f136c97844ed27e6577b73fa7f4",
+    "configs/groot_n17_sh5_config.py": "8c6a59212a979262235b9a7287270602f24091c69df8f621751ab12ef08daa24",
+    "Isaac-GR00T/gr00t/configs/finetune_config.py": "acfc0a6fc330deab165caaae7bead1dd6bd1835c06f36bd68f1786e89374c5fd",
+    "Isaac-GR00T/gr00t/configs/model/gr00t_n1d7.py": "78067df3bc9e70f085b1b1649652ce3c1d5c523f531237c2460c867d0e906dc8",
+    "Isaac-GR00T/gr00t/experiment/launch_finetune.py": "710eca7f1b69746ef68c72dbae8b907fbe9894d27f4ca6793717893d48df9afc",
+    "Isaac-GR00T/gr00t/experiment/experiment.py": "932362d2b56b170b5200dd3a3bd70bf90116a4c87fbf1cc813758f586086e972",
+    "Isaac-GR00T/gr00t/experiment/utils.py": "c042808a44e1fb1794b0da7a50eb53f7b09e63e55de5ea4d81cf2aced75f5432",
+    "Isaac-GR00T/gr00t/experiment/checkpoint_archive.py": "ee1338f86a2817fd1fee6494ce70b840bb6f946a8a7ffabb5a9632d6ccb68917",
+    "Isaac-GR00T/gr00t/model/gr00t_n1d7/gr00t_n1d7.py": "93cfaa3d2fafa327af6e39aa7d42d985a0aa06cbaf15ac674af6f1609b360bbb",
+    "Isaac-GR00T/gr00t/model/gr00t_n1d7/processing_gr00t_n1d7.py": "6b46e87308389befbea5f1ca98de5464f6761a20adff30c3a334135ccbef3e2e",
+    "Isaac-GR00T/gr00t/model/gr00t_n1d7/setup.py": "ae6f30c99a59e042424fa00d8699027c88b89121f3009d62d01d4f4393cde3dc",
+    "Isaac-GR00T/gr00t/model/modules/tactile_encoders.py": "da1c27f1c7abaad1ae05d8498d794de33156283a33cc53ad66eb4a28e3ae8de6",
+    "logs/task905_943_two_stage/run.py": "346f4a40792a4e9c9160f0dc68089c3b6cc8f43699fdd336fb94b7374c472acb"
+  },
+  "input_receipt_sha256": "dd5f0707fdbea6fc38228523a7f4cb190047035074bc3d89722f4320b4ba50a7",
+  "tests_passed": 47,
+  "cleanup": "During training retain newest local checkpoint; after verified vision export remove vision checkpoint and duplicate root weights; after action completion remove duplicate root weights, retain final action checkpoint, VLM export, logs and receipts."
+}

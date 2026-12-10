@@ -1,0 +1,39 @@
+{
+  "queued_at": "2026-12-08T22:08:51.988568+09:00",
+  "previous_run": "groot_workspace/checkpoints/taskset_803_820_825_826/core_3view_b128_35k_20261208",
+  "queue_gate": "previous 35000-step completion receipt and GPU training process exit before publisher phase",
+  "source_tasks": [
+    906,
+    907,
+    912
+  ],
+  "train_episodes": 268,
+  "validation_episodes": 30,
+  "train_windows": 42962,
+  "validation_windows": 4846,
+  "base_model": "nvidia/GR00T-N1.7-3B",
+  "max_steps": 35000,
+  "eval_steps": 2000,
+  "micro_batch": 128,
+  "effective_batch": 128,
+  "learning_rate": 0.0001,
+  "ordered_cameras": [
+    "cam_left_head",
+    "cam_left_wrist",
+    "cam_right_wrist"
+  ],
+  "action_chunk": 24,
+  "action_fps": 15,
+  "wandb_email": "heroywkim@hanyang.ac.kr",
+  "publication_repo": "Dongkkka/GR00T-N1.7-PaperTowelBasket-906-907-912-35k-20261208",
+  "public": true,
+  "publish_during_training": [
+    10000,
+    20000
+  ],
+  "publish_after_training": [
+    "final",
+    "validation_best"
+  ],
+  "local_offload": "Only after complete remote size and hash verification"
+}

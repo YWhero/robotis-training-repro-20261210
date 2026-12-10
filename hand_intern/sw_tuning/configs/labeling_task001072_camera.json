@@ -1,0 +1,7 @@
+{
+  "dataset": "data/Task_001072_BGF_left_hand_peanut_SH5_head_tactile_lerobot_v21",
+  "camera": "observation.images.rgb.cam_left_head",
+  "gpu": 0,
+  "render_review_video": false,
+  "resident_socket": "logs/labeling_sam.sock"
+}

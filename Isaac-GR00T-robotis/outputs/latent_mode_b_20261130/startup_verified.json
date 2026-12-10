@@ -1,0 +1,49 @@
+{
+  "progress": {
+    "step": 30,
+    "target_steps": 200000,
+    "batch": 128,
+    "best_validation_loss": Infinity,
+    "save_steps": 5000,
+    "eval_steps": 5000,
+    "keep_best": false,
+    "resumed_from_step": 0,
+    "elapsed_seconds": 77.75667715352029,
+    "eta_seconds": 518300.0910129817,
+    "archive_seconds": 0.0,
+    "peak_reserved_gib": 53.732421875,
+    "free_gib": 32.41143798828125
+  },
+  "freeze": {
+    "vlm_sha256": "f2a117bc165a5fdfcb09f10b42b596196ade02c0d2ccabcf52b6947a2a94d44f",
+    "frozen": true,
+    "trainable_parameters": 1628378705,
+    "trainable_groups": [
+      "action_head"
+    ]
+  },
+  "gradients": {
+    "step": 3,
+    "ttg_": 0.7881664633750916,
+    "tactile_encoder": 2.1038564227637835e-05,
+    "action_head.model": 0.5818890333175659,
+    "mode_encoder": 0.007942434400320053,
+    "mode_recovery": 0.0020327495876699686
+  },
+  "wandb": {
+    "state": "running",
+    "url": "https://wandb.ai/donggunkim-kyung-hee-university/sh5-latent-flow-matching/runs/latent-mode-b-20261130-v1",
+    "summary": {
+      "train/loss": 1.5419,
+      "train/action_loss_scalar": 1.5053621530532837,
+      "train/ttg_loss": 0.25137099623680115,
+      "train/latent_mi_loss": 0.5416127443313599,
+      "train/validation/loss": 1.547521432240804,
+      "train/validation/vlm_swap_action_rms": 0.0006640612939704105,
+      "train/validation/mode_change_action_rms": 0.0009778251392277841,
+      "train/global_step": 10
+    }
+  },
+  "source_hashes_match": true,
+  "retired_repo_absent": true
+}

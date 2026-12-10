@@ -1,0 +1,25 @@
+{
+  "moving_average_window": 50,
+  "runs": [
+    {
+      "name": "low_table",
+      "path": "/root/groot_workspace/checkpoints/Groot-n17-dispose_general_waste_low_table_1_groot",
+      "state_file_count": 5,
+      "point_count": 6000,
+      "first_step": 10,
+      "last_step": 60000,
+      "first_loss": 1.5122,
+      "latest_loss": 0.0076,
+      "minimum_loss": 0.0056,
+      "minimum_loss_step": 58870,
+      "recent_mean_loss": 0.007668,
+      "recent_median_loss": 0.0075,
+      "recent_smoothed_loss": 0.007667999999999989,
+      "overall_improvement_percent": 99.22205516225445,
+      "loss_p95": 0.061905000000000016,
+      "latest_learning_rate": 3.7727328523752215e-05,
+      "maximum_grad_norm": 2.7455027103424072,
+      "non_finite_points": 0
+    }
+  ]
+}

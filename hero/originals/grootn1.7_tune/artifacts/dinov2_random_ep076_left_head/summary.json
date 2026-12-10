@@ -1,0 +1,3477 @@
+{
+  "dataset": "/root/groot_workspace/datasets/Task_000462_dispose_all_waste_Intern_lerobot",
+  "episode": 76,
+  "camera": "cam_left_head",
+  "video": "/root/groot_workspace/datasets/Task_000462_dispose_all_waste_Intern_lerobot/videos/chunk-000/observation.images.rgb.cam_left_head/episode_000076.mp4",
+  "label_member": "labels/chunk-000/episode_000076/sub_task_00_plastic_bottle_keyframe_linear_000000_000246/cam_left_head.json",
+  "model": "facebook/dinov2-small",
+  "method": "DINOv2 last-four-layer patches; outside-bbox background prototypes; Otsu threshold inside bbox; no SAM",
+  "input_size": 280,
+  "crop_margin": 0.25,
+  "frames": 247,
+  "means": {
+    "mask_fill_ratio": 0.4639298261297859,
+    "foreground_separation": 0.26655161815133654
+  },
+  "elapsed_seconds": 328.8868772983551,
+  "records": [
+    {
+      "frame": 0,
+      "bbox_xyxy": [
+        708.607,
+        389.929,
+        789.001,
+        537.907
+      ],
+      "source": "keyframe",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.7602040767669678,
+      "foreground_separation": 0.5213815569877625,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 1,
+      "bbox_xyxy": [
+        708.6,
+        389.93,
+        788.992,
+        537.906
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.7602040767669678,
+      "foreground_separation": 0.5204911828041077,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 2,
+      "bbox_xyxy": [
+        708.593,
+        389.931,
+        788.984,
+        537.905
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.7653061151504517,
+      "foreground_separation": 0.5199704170227051,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 3,
+      "bbox_xyxy": [
+        708.586,
+        389.932,
+        788.975,
+        537.905
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.7653061151504517,
+      "foreground_separation": 0.5205927491188049,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 4,
+      "bbox_xyxy": [
+        708.579,
+        389.933,
+        788.966,
+        537.904
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.7602040767669678,
+      "foreground_separation": 0.5151941776275635,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 5,
+      "bbox_xyxy": [
+        708.572,
+        389.934,
+        788.957,
+        537.903
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.7602040767669678,
+      "foreground_separation": 0.5197468996047974,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 6,
+      "bbox_xyxy": [
+        708.565,
+        389.935,
+        788.949,
+        537.902
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.7653061151504517,
+      "foreground_separation": 0.5188406109809875,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 7,
+      "bbox_xyxy": [
+        708.558,
+        389.936,
+        788.94,
+        537.901
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.7602040767669678,
+      "foreground_separation": 0.5205146670341492,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 8,
+      "bbox_xyxy": [
+        708.551,
+        389.937,
+        788.931,
+        537.901
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.7653061151504517,
+      "foreground_separation": 0.519127368927002,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 9,
+      "bbox_xyxy": [
+        708.544,
+        389.938,
+        788.923,
+        537.9
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.7653061151504517,
+      "foreground_separation": 0.5207968354225159,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 10,
+      "bbox_xyxy": [
+        708.537,
+        389.939,
+        788.914,
+        537.899
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.7704081535339355,
+      "foreground_separation": 0.5227208733558655,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 11,
+      "bbox_xyxy": [
+        708.53,
+        389.94,
+        788.905,
+        537.898
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.7806122303009033,
+      "foreground_separation": 0.521350622177124,
+      "foreground_threshold": 0.4453125
+    },
+    {
+      "frame": 12,
+      "bbox_xyxy": [
+        708.523,
+        389.941,
+        788.896,
+        537.898
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.7653061151504517,
+      "foreground_separation": 0.5215678811073303,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 13,
+      "bbox_xyxy": [
+        708.516,
+        389.942,
+        788.888,
+        537.897
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.7806122303009033,
+      "foreground_separation": 0.5204349756240845,
+      "foreground_threshold": 0.4453125
+    },
+    {
+      "frame": 14,
+      "bbox_xyxy": [
+        708.509,
+        389.943,
+        788.879,
+        537.896
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.7755101919174194,
+      "foreground_separation": 0.5236382484436035,
+      "foreground_threshold": 0.4609375
+    },
+    {
+      "frame": 15,
+      "bbox_xyxy": [
+        708.502,
+        389.944,
+        788.87,
+        537.895
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.7704081535339355,
+      "foreground_separation": 0.5281093716621399,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 16,
+      "bbox_xyxy": [
+        708.495,
+        389.945,
+        788.861,
+        537.895
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.7704081535339355,
+      "foreground_separation": 0.5281220078468323,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 17,
+      "bbox_xyxy": [
+        708.489,
+        389.946,
+        788.853,
+        537.894
+      ],
+      "source": "keyframe",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.7704081535339355,
+      "foreground_separation": 0.5282260775566101,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 18,
+      "bbox_xyxy": [
+        708.449,
+        389.216,
+        799.22,
+        541.7
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.6989796161651611,
+      "foreground_separation": 0.4618014991283417,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 19,
+      "bbox_xyxy": [
+        708.41,
+        388.487,
+        809.587,
+        545.506
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.6071428656578064,
+      "foreground_separation": 0.41420644521713257,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 20,
+      "bbox_xyxy": [
+        708.371,
+        387.757,
+        819.955,
+        549.312
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5714285969734192,
+      "foreground_separation": 0.403856098651886,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 21,
+      "bbox_xyxy": [
+        708.332,
+        387.028,
+        830.322,
+        553.118
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5357142686843872,
+      "foreground_separation": 0.3370940089225769,
+      "foreground_threshold": 0.4453125
+    },
+    {
+      "frame": 22,
+      "bbox_xyxy": [
+        708.293,
+        386.298,
+        840.689,
+        556.924
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.47448980808258057,
+      "foreground_separation": 0.32768917083740234,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 23,
+      "bbox_xyxy": [
+        708.254,
+        385.569,
+        851.057,
+        560.73
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.41326531767845154,
+      "foreground_separation": 0.29052579402923584,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 24,
+      "bbox_xyxy": [
+        708.215,
+        384.839,
+        861.424,
+        564.536
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.38265305757522583,
+      "foreground_separation": 0.2614368200302124,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 25,
+      "bbox_xyxy": [
+        708.176,
+        384.11,
+        871.792,
+        568.341
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.38265305757522583,
+      "foreground_separation": 0.251595139503479,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 26,
+      "bbox_xyxy": [
+        708.137,
+        383.38,
+        882.159,
+        572.147
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.37244898080825806,
+      "foreground_separation": 0.2363685518503189,
+      "foreground_threshold": 0.4296875
+    },
+    {
+      "frame": 27,
+      "bbox_xyxy": [
+        708.098,
+        382.651,
+        892.526,
+        575.953
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.3214285671710968,
+      "foreground_separation": 0.22454458475112915,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 28,
+      "bbox_xyxy": [
+        708.059,
+        381.921,
+        902.894,
+        579.759
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.30612245202064514,
+      "foreground_separation": 0.21712344884872437,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 29,
+      "bbox_xyxy": [
+        708.02,
+        381.192,
+        913.261,
+        583.565
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.2857142984867096,
+      "foreground_separation": 0.20961806178092957,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 30,
+      "bbox_xyxy": [
+        707.981,
+        380.463,
+        923.628,
+        587.371
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.2602040767669678,
+      "foreground_separation": 0.18672215938568115,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 31,
+      "bbox_xyxy": [
+        707.942,
+        379.733,
+        933.996,
+        591.177
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.22448979318141937,
+      "foreground_separation": 0.1884964406490326,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 32,
+      "bbox_xyxy": [
+        707.903,
+        379.004,
+        944.363,
+        594.983
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.20408163964748383,
+      "foreground_separation": 0.20511209964752197,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 33,
+      "bbox_xyxy": [
+        707.864,
+        378.274,
+        954.73,
+        598.789
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.2142857164144516,
+      "foreground_separation": 0.16807709634304047,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 34,
+      "bbox_xyxy": [
+        707.825,
+        377.545,
+        965.098,
+        602.595
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.1785714328289032,
+      "foreground_separation": 0.12978291511535645,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 35,
+      "bbox_xyxy": [
+        707.786,
+        376.815,
+        975.465,
+        606.401
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.2551020383834839,
+      "foreground_separation": 0.16998016834259033,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 36,
+      "bbox_xyxy": [
+        707.747,
+        376.086,
+        985.832,
+        610.207
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.1734693944454193,
+      "foreground_separation": 0.09588286280632019,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 37,
+      "bbox_xyxy": [
+        707.708,
+        375.356,
+        996.2,
+        614.013
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.15816326439380646,
+      "foreground_separation": 0.1685626357793808,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 38,
+      "bbox_xyxy": [
+        707.669,
+        374.627,
+        1006.567,
+        617.819
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.12755101919174194,
+      "foreground_separation": 0.12025785446166992,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 39,
+      "bbox_xyxy": [
+        707.63,
+        373.897,
+        1016.935,
+        621.625
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.19897958636283875,
+      "foreground_separation": 0.21092340350151062,
+      "foreground_threshold": 0.6171875
+    },
+    {
+      "frame": 40,
+      "bbox_xyxy": [
+        707.591,
+        373.168,
+        1027.302,
+        625.431
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.12244898080825806,
+      "foreground_separation": 0.18599078059196472,
+      "foreground_threshold": 0.6171875
+    },
+    {
+      "frame": 41,
+      "bbox_xyxy": [
+        707.552,
+        372.438,
+        1037.669,
+        629.237
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.21938775479793549,
+      "foreground_separation": 0.17499670386314392,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 42,
+      "bbox_xyxy": [
+        707.513,
+        371.709,
+        1048.037,
+        633.043
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.23979592323303223,
+      "foreground_separation": 0.1913585364818573,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 43,
+      "bbox_xyxy": [
+        707.474,
+        370.979,
+        1058.404,
+        636.849
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.22959183156490326,
+      "foreground_separation": 0.14459021389484406,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 44,
+      "bbox_xyxy": [
+        707.435,
+        370.25,
+        1068.771,
+        640.655
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.23469388484954834,
+      "foreground_separation": 0.10143038630485535,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 45,
+      "bbox_xyxy": [
+        707.395,
+        369.52,
+        1079.139,
+        644.461
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.37755101919174194,
+      "foreground_separation": 0.18502363562583923,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 46,
+      "bbox_xyxy": [
+        707.356,
+        368.791,
+        1089.506,
+        648.267
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.2448979616165161,
+      "foreground_separation": 0.15743818879127502,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 47,
+      "bbox_xyxy": [
+        707.317,
+        368.061,
+        1099.873,
+        652.073
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.1428571492433548,
+      "foreground_separation": 0.14957165718078613,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 48,
+      "bbox_xyxy": [
+        707.278,
+        367.332,
+        1110.241,
+        655.879
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.43877550959587097,
+      "foreground_separation": 0.19358965754508972,
+      "foreground_threshold": 0.4609375
+    },
+    {
+      "frame": 49,
+      "bbox_xyxy": [
+        707.239,
+        366.602,
+        1120.608,
+        659.685
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.4693877696990967,
+      "foreground_separation": 0.2442207932472229,
+      "foreground_threshold": 0.5859375
+    },
+    {
+      "frame": 50,
+      "bbox_xyxy": [
+        707.2,
+        365.873,
+        1130.976,
+        663.491
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.27551019191741943,
+      "foreground_separation": 0.18383440375328064,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 51,
+      "bbox_xyxy": [
+        707.161,
+        365.143,
+        1141.343,
+        667.297
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.30102041363716125,
+      "foreground_separation": 0.16964417695999146,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 52,
+      "bbox_xyxy": [
+        707.122,
+        364.414,
+        1151.71,
+        671.103
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.2908163368701935,
+      "foreground_separation": 0.15676459670066833,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 53,
+      "bbox_xyxy": [
+        707.083,
+        363.684,
+        1162.078,
+        674.909
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5306122303009033,
+      "foreground_separation": 0.22251978516578674,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 54,
+      "bbox_xyxy": [
+        707.044,
+        362.955,
+        1172.445,
+        678.715
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5867347121238708,
+      "foreground_separation": 0.20703434944152832,
+      "foreground_threshold": 0.4609375
+    },
+    {
+      "frame": 55,
+      "bbox_xyxy": [
+        707.005,
+        362.225,
+        1182.812,
+        682.52
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5255101919174194,
+      "foreground_separation": 0.22174274921417236,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 56,
+      "bbox_xyxy": [
+        706.966,
+        361.496,
+        1193.18,
+        686.326
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.47448980808258057,
+      "foreground_separation": 0.11841374635696411,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 57,
+      "bbox_xyxy": [
+        706.927,
+        360.766,
+        1203.547,
+        690.132
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.6523809432983398,
+      "foreground_separation": 0.3157446086406708,
+      "foreground_threshold": 0.6015625
+    },
+    {
+      "frame": 58,
+      "bbox_xyxy": [
+        706.888,
+        360.037,
+        1213.914,
+        693.938
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.738095223903656,
+      "foreground_separation": 0.2615536153316498,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 59,
+      "bbox_xyxy": [
+        706.849,
+        359.307,
+        1224.282,
+        697.744
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.6095238327980042,
+      "foreground_separation": 0.28697526454925537,
+      "foreground_threshold": 0.6171875
+    },
+    {
+      "frame": 60,
+      "bbox_xyxy": [
+        706.81,
+        358.578,
+        1234.649,
+        701.55
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5866666436195374,
+      "foreground_separation": 0.2859553396701813,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 61,
+      "bbox_xyxy": [
+        706.771,
+        357.848,
+        1245.017,
+        705.356
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.7777777910232544,
+      "foreground_separation": 0.2859145998954773,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 62,
+      "bbox_xyxy": [
+        706.732,
+        357.119,
+        1255.384,
+        709.162
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5416666865348816,
+      "foreground_separation": 0.3769368529319763,
+      "foreground_threshold": 0.6328125
+    },
+    {
+      "frame": 63,
+      "bbox_xyxy": [
+        706.693,
+        356.389,
+        1265.751,
+        712.968
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5234375,
+      "foreground_separation": 0.4056342840194702,
+      "foreground_threshold": 0.6015625
+    },
+    {
+      "frame": 64,
+      "bbox_xyxy": [
+        706.654,
+        355.66,
+        1276.119,
+        716.774
+      ],
+      "source": "keyframe",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.62109375,
+      "foreground_separation": 0.42017287015914917,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 65,
+      "bbox_xyxy": [
+        714.409,
+        357.871,
+        1276.148,
+        716.733
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.63671875,
+      "foreground_separation": 0.41828638315200806,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 66,
+      "bbox_xyxy": [
+        722.165,
+        360.083,
+        1276.177,
+        716.691
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.62109375,
+      "foreground_separation": 0.39934319257736206,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 67,
+      "bbox_xyxy": [
+        729.921,
+        362.295,
+        1276.207,
+        716.65
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.609375,
+      "foreground_separation": 0.39494675397872925,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 68,
+      "bbox_xyxy": [
+        737.677,
+        364.507,
+        1276.236,
+        716.609
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.60546875,
+      "foreground_separation": 0.3972133994102478,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 69,
+      "bbox_xyxy": [
+        745.432,
+        366.719,
+        1276.265,
+        716.567
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.64453125,
+      "foreground_separation": 0.3555546700954437,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 70,
+      "bbox_xyxy": [
+        753.188,
+        368.931,
+        1276.295,
+        716.526
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.58984375,
+      "foreground_separation": 0.36643415689468384,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 71,
+      "bbox_xyxy": [
+        760.944,
+        371.143,
+        1276.324,
+        716.484
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.640625,
+      "foreground_separation": 0.34105783700942993,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 72,
+      "bbox_xyxy": [
+        768.7,
+        373.354,
+        1276.354,
+        716.443
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.67578125,
+      "foreground_separation": 0.33907628059387207,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 73,
+      "bbox_xyxy": [
+        776.455,
+        375.566,
+        1276.383,
+        716.402
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.734375,
+      "foreground_separation": 0.3806489109992981,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 74,
+      "bbox_xyxy": [
+        784.211,
+        377.778,
+        1276.412,
+        716.36
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.734375,
+      "foreground_separation": 0.3703702688217163,
+      "foreground_threshold": 0.5859375
+    },
+    {
+      "frame": 75,
+      "bbox_xyxy": [
+        791.967,
+        379.99,
+        1276.442,
+        716.319
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.73046875,
+      "foreground_separation": 0.3851833641529083,
+      "foreground_threshold": 0.5859375
+    },
+    {
+      "frame": 76,
+      "bbox_xyxy": [
+        799.722,
+        382.202,
+        1276.471,
+        716.277
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.75,
+      "foreground_separation": 0.38904404640197754,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 77,
+      "bbox_xyxy": [
+        807.478,
+        384.414,
+        1276.5,
+        716.236
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.703125,
+      "foreground_separation": 0.4351730942726135,
+      "foreground_threshold": 0.6015625
+    },
+    {
+      "frame": 78,
+      "bbox_xyxy": [
+        815.234,
+        386.625,
+        1276.53,
+        716.195
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.70703125,
+      "foreground_separation": 0.33773255348205566,
+      "foreground_threshold": 0.6328125
+    },
+    {
+      "frame": 79,
+      "bbox_xyxy": [
+        822.99,
+        388.837,
+        1276.559,
+        716.153
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.70703125,
+      "foreground_separation": 0.37902724742889404,
+      "foreground_threshold": 0.6015625
+    },
+    {
+      "frame": 80,
+      "bbox_xyxy": [
+        830.745,
+        391.049,
+        1276.589,
+        716.112
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.70703125,
+      "foreground_separation": 0.386045902967453,
+      "foreground_threshold": 0.6015625
+    },
+    {
+      "frame": 81,
+      "bbox_xyxy": [
+        838.501,
+        393.261,
+        1276.618,
+        716.07
+      ],
+      "source": "keyframe",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.67578125,
+      "foreground_separation": 0.41376715898513794,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 82,
+      "bbox_xyxy": [
+        846.005,
+        399.051,
+        1269.335,
+        708.897
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.612500011920929,
+      "foreground_separation": 0.31238266825675964,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 83,
+      "bbox_xyxy": [
+        853.509,
+        404.841,
+        1262.052,
+        701.723
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.3288888931274414,
+      "foreground_separation": 0.22649648785591125,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 84,
+      "bbox_xyxy": [
+        861.012,
+        410.631,
+        1254.77,
+        694.549
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.644444465637207,
+      "foreground_separation": 0.24675309658050537,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 85,
+      "bbox_xyxy": [
+        868.516,
+        416.422,
+        1247.487,
+        687.376
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6476190686225891,
+      "foreground_separation": 0.20203548669815063,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 86,
+      "bbox_xyxy": [
+        876.02,
+        422.212,
+        1240.204,
+        680.202
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.47448980808258057,
+      "foreground_separation": 0.03612184524536133,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 87,
+      "bbox_xyxy": [
+        883.524,
+        428.002,
+        1232.922,
+        673.028
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.29120880365371704,
+      "foreground_separation": 0.08889922499656677,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 88,
+      "bbox_xyxy": [
+        891.028,
+        433.792,
+        1225.639,
+        665.855
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.30102041363716125,
+      "foreground_separation": 0.08770442008972168,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 89,
+      "bbox_xyxy": [
+        898.531,
+        439.582,
+        1218.356,
+        658.681
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.4948979616165161,
+      "foreground_separation": 0.13106539845466614,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 90,
+      "bbox_xyxy": [
+        906.035,
+        445.372,
+        1211.073,
+        651.508
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.5663265585899353,
+      "foreground_separation": 0.14658069610595703,
+      "foreground_threshold": 0.4453125
+    },
+    {
+      "frame": 91,
+      "bbox_xyxy": [
+        913.539,
+        451.163,
+        1203.791,
+        644.334
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.4234693944454193,
+      "foreground_separation": 0.17950400710105896,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 92,
+      "bbox_xyxy": [
+        921.043,
+        456.953,
+        1196.508,
+        637.16
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.4234693944454193,
+      "foreground_separation": 0.09066587686538696,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 93,
+      "bbox_xyxy": [
+        928.546,
+        462.743,
+        1189.225,
+        629.987
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.40816327929496765,
+      "foreground_separation": 0.13559767603874207,
+      "foreground_threshold": 0.6015625
+    },
+    {
+      "frame": 94,
+      "bbox_xyxy": [
+        936.05,
+        468.533,
+        1181.943,
+        622.813
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.45408162474632263,
+      "foreground_separation": 0.13796037435531616,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 95,
+      "bbox_xyxy": [
+        943.554,
+        474.323,
+        1174.66,
+        615.639
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.5,
+      "foreground_separation": 0.18662330508232117,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 96,
+      "bbox_xyxy": [
+        951.058,
+        480.113,
+        1167.377,
+        608.466
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.3214285671710968,
+      "foreground_separation": 0.14973127841949463,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 97,
+      "bbox_xyxy": [
+        958.561,
+        485.904,
+        1160.094,
+        601.292
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.4285714328289032,
+      "foreground_separation": 0.20654535293579102,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 98,
+      "bbox_xyxy": [
+        966.065,
+        491.694,
+        1152.812,
+        594.118
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.4030612111091614,
+      "foreground_separation": 0.1902066171169281,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 99,
+      "bbox_xyxy": [
+        973.569,
+        497.484,
+        1145.529,
+        586.945
+      ],
+      "source": "keyframe",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.4897959232330322,
+      "foreground_separation": 0.26506951451301575,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 100,
+      "bbox_xyxy": [
+        931.925,
+        482.621,
+        1097.332,
+        575.566
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.5102040767669678,
+      "foreground_separation": 0.20214807987213135,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 101,
+      "bbox_xyxy": [
+        890.281,
+        467.759,
+        1049.134,
+        564.187
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.4234693944454193,
+      "foreground_separation": 0.104421466588974,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 102,
+      "bbox_xyxy": [
+        848.637,
+        452.897,
+        1000.937,
+        552.808
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.47448980808258057,
+      "foreground_separation": 0.15072429180145264,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 103,
+      "bbox_xyxy": [
+        806.993,
+        438.035,
+        952.739,
+        541.43
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.4693877696990967,
+      "foreground_separation": 0.13415461778640747,
+      "foreground_threshold": 0.4453125
+    },
+    {
+      "frame": 104,
+      "bbox_xyxy": [
+        765.349,
+        423.172,
+        904.541,
+        530.051
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.3316326439380646,
+      "foreground_separation": 0.12619134783744812,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 105,
+      "bbox_xyxy": [
+        723.705,
+        408.31,
+        856.344,
+        518.672
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.45408162474632263,
+      "foreground_separation": 0.15041282773017883,
+      "foreground_threshold": 0.4453125
+    },
+    {
+      "frame": 106,
+      "bbox_xyxy": [
+        682.061,
+        393.448,
+        808.146,
+        507.293
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.3265306055545807,
+      "foreground_separation": 0.150809645652771,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 107,
+      "bbox_xyxy": [
+        640.417,
+        378.585,
+        759.949,
+        495.915
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.5102040767669678,
+      "foreground_separation": 0.14170917868614197,
+      "foreground_threshold": 0.4453125
+    },
+    {
+      "frame": 108,
+      "bbox_xyxy": [
+        598.773,
+        363.723,
+        711.751,
+        484.536
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.47448980808258057,
+      "foreground_separation": 0.08123666048049927,
+      "foreground_threshold": 0.4609375
+    },
+    {
+      "frame": 109,
+      "bbox_xyxy": [
+        557.129,
+        348.861,
+        663.554,
+        473.157
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.5102040767669678,
+      "foreground_separation": 0.12532445788383484,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 110,
+      "bbox_xyxy": [
+        515.485,
+        333.998,
+        615.356,
+        461.779
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.31122449040412903,
+      "foreground_separation": 0.1540801227092743,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 111,
+      "bbox_xyxy": [
+        473.841,
+        319.136,
+        567.159,
+        450.4
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.23979592323303223,
+      "foreground_separation": 0.09541618824005127,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 112,
+      "bbox_xyxy": [
+        432.197,
+        304.274,
+        518.961,
+        439.021
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.27040815353393555,
+      "foreground_separation": 0.14520105719566345,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 113,
+      "bbox_xyxy": [
+        390.553,
+        289.411,
+        470.764,
+        427.642
+      ],
+      "source": "keyframe",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6377550959587097,
+      "foreground_separation": 0.49017825722694397,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 114,
+      "bbox_xyxy": [
+        385.497,
+        289.274,
+        470.637,
+        431.606
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.581632673740387,
+      "foreground_separation": 0.4613235890865326,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 115,
+      "bbox_xyxy": [
+        380.442,
+        289.138,
+        470.509,
+        435.569
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5255101919174194,
+      "foreground_separation": 0.40945005416870117,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 116,
+      "bbox_xyxy": [
+        375.386,
+        289.001,
+        470.382,
+        439.532
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5051020383834839,
+      "foreground_separation": 0.38320639729499817,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 117,
+      "bbox_xyxy": [
+        370.331,
+        288.864,
+        470.255,
+        443.496
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.48469388484954834,
+      "foreground_separation": 0.37160205841064453,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 118,
+      "bbox_xyxy": [
+        365.275,
+        288.727,
+        470.128,
+        447.459
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.44897958636283875,
+      "foreground_separation": 0.3469119668006897,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 119,
+      "bbox_xyxy": [
+        360.22,
+        288.59,
+        470.001,
+        451.423
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.4183673560619354,
+      "foreground_separation": 0.31634223461151123,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 120,
+      "bbox_xyxy": [
+        355.164,
+        288.453,
+        469.874,
+        455.386
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.40816327929496765,
+      "foreground_separation": 0.30775368213653564,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 121,
+      "bbox_xyxy": [
+        350.109,
+        288.316,
+        469.746,
+        459.349
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.3622449040412903,
+      "foreground_separation": 0.29895222187042236,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 122,
+      "bbox_xyxy": [
+        345.053,
+        288.18,
+        469.619,
+        463.313
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.3469387888908386,
+      "foreground_separation": 0.29082179069519043,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 123,
+      "bbox_xyxy": [
+        339.998,
+        288.043,
+        469.492,
+        467.276
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.31122449040412903,
+      "foreground_separation": 0.283885657787323,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 124,
+      "bbox_xyxy": [
+        334.942,
+        287.906,
+        469.365,
+        471.239
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.30102041363716125,
+      "foreground_separation": 0.27424943447113037,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 125,
+      "bbox_xyxy": [
+        329.887,
+        287.769,
+        469.238,
+        475.203
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.2602040767669678,
+      "foreground_separation": 0.2243686020374298,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 126,
+      "bbox_xyxy": [
+        324.831,
+        287.632,
+        469.111,
+        479.166
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.27040815353393555,
+      "foreground_separation": 0.2876867949962616,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 127,
+      "bbox_xyxy": [
+        319.776,
+        287.495,
+        468.983,
+        483.129
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.2448979616165161,
+      "foreground_separation": 0.2480328381061554,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 128,
+      "bbox_xyxy": [
+        314.72,
+        287.358,
+        468.856,
+        487.093
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.23469388484954834,
+      "foreground_separation": 0.26947951316833496,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 129,
+      "bbox_xyxy": [
+        309.665,
+        287.222,
+        468.729,
+        491.056
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.23469388484954834,
+      "foreground_separation": 0.269214928150177,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 130,
+      "bbox_xyxy": [
+        304.609,
+        287.085,
+        468.602,
+        495.02
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.23469388484954834,
+      "foreground_separation": 0.26347166299819946,
+      "foreground_threshold": 0.5859375
+    },
+    {
+      "frame": 131,
+      "bbox_xyxy": [
+        299.554,
+        286.948,
+        468.475,
+        498.983
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.19387754797935486,
+      "foreground_separation": 0.2275056391954422,
+      "foreground_threshold": 0.5859375
+    },
+    {
+      "frame": 132,
+      "bbox_xyxy": [
+        294.498,
+        286.811,
+        468.348,
+        502.946
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.19387754797935486,
+      "foreground_separation": 0.23510867357254028,
+      "foreground_threshold": 0.5859375
+    },
+    {
+      "frame": 133,
+      "bbox_xyxy": [
+        289.443,
+        286.674,
+        468.22,
+        506.91
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.2091836780309677,
+      "foreground_separation": 0.22391298413276672,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 134,
+      "bbox_xyxy": [
+        284.387,
+        286.537,
+        468.093,
+        510.873
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.19387754797935486,
+      "foreground_separation": 0.21369516849517822,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 135,
+      "bbox_xyxy": [
+        279.332,
+        286.4,
+        467.966,
+        514.836
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.19897958636283875,
+      "foreground_separation": 0.20860709249973297,
+      "foreground_threshold": 0.6015625
+    },
+    {
+      "frame": 136,
+      "bbox_xyxy": [
+        274.276,
+        286.264,
+        467.839,
+        518.8
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.2448979616165161,
+      "foreground_separation": 0.18987737596035004,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 137,
+      "bbox_xyxy": [
+        269.221,
+        286.127,
+        467.712,
+        522.763
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.22959183156490326,
+      "foreground_separation": 0.1859453171491623,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 138,
+      "bbox_xyxy": [
+        264.165,
+        285.99,
+        467.585,
+        526.727
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.22959183156490326,
+      "foreground_separation": 0.18508045375347137,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 139,
+      "bbox_xyxy": [
+        259.11,
+        285.853,
+        467.457,
+        530.69
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.21938775479793549,
+      "foreground_separation": 0.19933603703975677,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 140,
+      "bbox_xyxy": [
+        254.054,
+        285.716,
+        467.33,
+        534.653
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.1734693944454193,
+      "foreground_separation": 0.1760348081588745,
+      "foreground_threshold": 0.5859375
+    },
+    {
+      "frame": 141,
+      "bbox_xyxy": [
+        248.999,
+        285.579,
+        467.203,
+        538.617
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.16836734116077423,
+      "foreground_separation": 0.1799505352973938,
+      "foreground_threshold": 0.5859375
+    },
+    {
+      "frame": 142,
+      "bbox_xyxy": [
+        243.943,
+        285.442,
+        467.076,
+        542.58
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.1428571492433548,
+      "foreground_separation": 0.22018857300281525,
+      "foreground_threshold": 0.6484375
+    },
+    {
+      "frame": 143,
+      "bbox_xyxy": [
+        238.888,
+        285.306,
+        466.949,
+        546.543
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.13265305757522583,
+      "foreground_separation": 0.15809214115142822,
+      "foreground_threshold": 0.6015625
+    },
+    {
+      "frame": 144,
+      "bbox_xyxy": [
+        233.832,
+        285.169,
+        466.821,
+        550.507
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.13775509595870972,
+      "foreground_separation": 0.11876076459884644,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 145,
+      "bbox_xyxy": [
+        228.777,
+        285.032,
+        466.694,
+        554.47
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.1428571492433548,
+      "foreground_separation": 0.14796815812587738,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 146,
+      "bbox_xyxy": [
+        223.721,
+        284.895,
+        466.567,
+        558.434
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.12755101919174194,
+      "foreground_separation": 0.15171755850315094,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 147,
+      "bbox_xyxy": [
+        218.666,
+        284.758,
+        466.44,
+        562.397
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.11224489659070969,
+      "foreground_separation": 0.13288408517837524,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 148,
+      "bbox_xyxy": [
+        213.61,
+        284.621,
+        466.313,
+        566.36
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.11734694242477417,
+      "foreground_separation": 0.1355075240135193,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 149,
+      "bbox_xyxy": [
+        208.555,
+        284.484,
+        466.186,
+        570.324
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.12244898080825806,
+      "foreground_separation": 0.17199400067329407,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 150,
+      "bbox_xyxy": [
+        203.499,
+        284.348,
+        466.058,
+        574.287
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.11224489659070969,
+      "foreground_separation": 0.1462346762418747,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 151,
+      "bbox_xyxy": [
+        198.444,
+        284.211,
+        465.931,
+        578.25
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.40816327929496765,
+      "foreground_separation": 0.19431626796722412,
+      "foreground_threshold": 0.4140625
+    },
+    {
+      "frame": 152,
+      "bbox_xyxy": [
+        193.388,
+        284.074,
+        465.804,
+        582.214
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.16326530277729034,
+      "foreground_separation": 0.16253706812858582,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 153,
+      "bbox_xyxy": [
+        188.333,
+        283.937,
+        465.677,
+        586.177
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.3622449040412903,
+      "foreground_separation": 0.15351296961307526,
+      "foreground_threshold": 0.4296875
+    },
+    {
+      "frame": 154,
+      "bbox_xyxy": [
+        183.277,
+        283.8,
+        465.55,
+        590.141
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.12755101919174194,
+      "foreground_separation": 0.1543378233909607,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 155,
+      "bbox_xyxy": [
+        178.222,
+        283.663,
+        465.423,
+        594.104
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.18367347121238708,
+      "foreground_separation": 0.19405752420425415,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 156,
+      "bbox_xyxy": [
+        173.166,
+        283.526,
+        465.295,
+        598.067
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.2908163368701935,
+      "foreground_separation": 0.15775862336158752,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 157,
+      "bbox_xyxy": [
+        168.111,
+        283.39,
+        465.168,
+        602.031
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.4234693944454193,
+      "foreground_separation": 0.1777101457118988,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 158,
+      "bbox_xyxy": [
+        163.055,
+        283.253,
+        465.041,
+        605.994
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.27551019191741943,
+      "foreground_separation": 0.14594370126724243,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 159,
+      "bbox_xyxy": [
+        158.0,
+        283.116,
+        464.914,
+        609.957
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.3622449040412903,
+      "foreground_separation": 0.13707458972930908,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 160,
+      "bbox_xyxy": [
+        152.944,
+        282.979,
+        464.787,
+        613.921
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.34183672070503235,
+      "foreground_separation": 0.15784889459609985,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 161,
+      "bbox_xyxy": [
+        147.889,
+        282.842,
+        464.66,
+        617.884
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.581632673740387,
+      "foreground_separation": 0.12484219670295715,
+      "foreground_threshold": 0.3984375
+    },
+    {
+      "frame": 162,
+      "bbox_xyxy": [
+        142.833,
+        282.705,
+        464.532,
+        621.848
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.48469388484954834,
+      "foreground_separation": 0.1389576941728592,
+      "foreground_threshold": 0.3828125
+    },
+    {
+      "frame": 163,
+      "bbox_xyxy": [
+        137.778,
+        282.568,
+        464.405,
+        625.811
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5102040767669678,
+      "foreground_separation": 0.1811351478099823,
+      "foreground_threshold": 0.4453125
+    },
+    {
+      "frame": 164,
+      "bbox_xyxy": [
+        132.722,
+        282.432,
+        464.278,
+        629.774
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.44387754797935486,
+      "foreground_separation": 0.18032294511795044,
+      "foreground_threshold": 0.4296875
+    },
+    {
+      "frame": 165,
+      "bbox_xyxy": [
+        127.667,
+        282.295,
+        464.151,
+        633.738
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5,
+      "foreground_separation": 0.19830727577209473,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 166,
+      "bbox_xyxy": [
+        122.611,
+        282.158,
+        464.024,
+        637.701
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5714285969734192,
+      "foreground_separation": 0.17808985710144043,
+      "foreground_threshold": 0.4140625
+    },
+    {
+      "frame": 167,
+      "bbox_xyxy": [
+        117.556,
+        282.021,
+        463.897,
+        641.664
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.48469388484954834,
+      "foreground_separation": 0.19043132662773132,
+      "foreground_threshold": 0.4453125
+    },
+    {
+      "frame": 168,
+      "bbox_xyxy": [
+        112.5,
+        281.884,
+        463.769,
+        645.628
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5408163070678711,
+      "foreground_separation": 0.1985124945640564,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 169,
+      "bbox_xyxy": [
+        107.445,
+        281.747,
+        463.642,
+        649.591
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5102040767669678,
+      "foreground_separation": 0.25689420104026794,
+      "foreground_threshold": 0.5859375
+    },
+    {
+      "frame": 170,
+      "bbox_xyxy": [
+        102.389,
+        281.61,
+        463.515,
+        653.554
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.4693877696990967,
+      "foreground_separation": 0.13625961542129517,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 171,
+      "bbox_xyxy": [
+        97.334,
+        281.474,
+        463.388,
+        657.518
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.3928571343421936,
+      "foreground_separation": 0.18275418877601624,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 172,
+      "bbox_xyxy": [
+        92.278,
+        281.337,
+        463.261,
+        661.481
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.4234693944454193,
+      "foreground_separation": 0.17459410429000854,
+      "foreground_threshold": 0.5859375
+    },
+    {
+      "frame": 173,
+      "bbox_xyxy": [
+        87.223,
+        281.2,
+        463.133,
+        665.445
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.6326530575752258,
+      "foreground_separation": 0.10273367166519165,
+      "foreground_threshold": 0.4453125
+    },
+    {
+      "frame": 174,
+      "bbox_xyxy": [
+        82.167,
+        281.063,
+        463.006,
+        669.408
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5102040767669678,
+      "foreground_separation": 0.3112882077693939,
+      "foreground_threshold": 0.6015625
+    },
+    {
+      "frame": 175,
+      "bbox_xyxy": [
+        77.112,
+        280.926,
+        462.879,
+        673.371
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.40816327929496765,
+      "foreground_separation": 0.1938507854938507,
+      "foreground_threshold": 0.5859375
+    },
+    {
+      "frame": 176,
+      "bbox_xyxy": [
+        72.056,
+        280.789,
+        462.752,
+        677.335
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5,
+      "foreground_separation": 0.1832095980644226,
+      "foreground_threshold": 0.6015625
+    },
+    {
+      "frame": 177,
+      "bbox_xyxy": [
+        67.0,
+        280.652,
+        462.625,
+        681.298
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5666666626930237,
+      "foreground_separation": 0.2872912585735321,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 178,
+      "bbox_xyxy": [
+        61.945,
+        280.516,
+        462.498,
+        685.261
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.6190476417541504,
+      "foreground_separation": 0.2801028788089752,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 179,
+      "bbox_xyxy": [
+        56.889,
+        280.379,
+        462.37,
+        689.225
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.41904762387275696,
+      "foreground_separation": 0.23156580328941345,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 180,
+      "bbox_xyxy": [
+        51.834,
+        280.242,
+        462.243,
+        693.188
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.3285714387893677,
+      "foreground_separation": 0.1536599099636078,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 181,
+      "bbox_xyxy": [
+        46.778,
+        280.105,
+        462.116,
+        697.152
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.561904788017273,
+      "foreground_separation": 0.32777002453804016,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 182,
+      "bbox_xyxy": [
+        41.723,
+        279.968,
+        461.989,
+        701.115
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.648888885974884,
+      "foreground_separation": 0.24002805352210999,
+      "foreground_threshold": 0.4609375
+    },
+    {
+      "frame": 183,
+      "bbox_xyxy": [
+        36.667,
+        279.831,
+        461.862,
+        705.078
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5422222018241882,
+      "foreground_separation": 0.18608546257019043,
+      "foreground_threshold": 0.4453125
+    },
+    {
+      "frame": 184,
+      "bbox_xyxy": [
+        31.612,
+        279.694,
+        461.735,
+        709.042
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5833333134651184,
+      "foreground_separation": 0.38278892636299133,
+      "foreground_threshold": 0.5859375
+    },
+    {
+      "frame": 185,
+      "bbox_xyxy": [
+        26.556,
+        279.558,
+        461.607,
+        713.005
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.5583333373069763,
+      "foreground_separation": 0.4052637219429016,
+      "foreground_threshold": 0.6171875
+    },
+    {
+      "frame": 186,
+      "bbox_xyxy": [
+        21.501,
+        279.421,
+        461.48,
+        716.968
+      ],
+      "source": "keyframe",
+      "prompt": "plastic bottle",
+      "mask_fill_ratio": 0.550000011920929,
+      "foreground_separation": 0.39262741804122925,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 187,
+      "bbox_xyxy": [
+        21.171,
+        283.071,
+        457.484,
+        716.385
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.5708333253860474,
+      "foreground_separation": 0.4066280424594879,
+      "foreground_threshold": 0.6171875
+    },
+    {
+      "frame": 188,
+      "bbox_xyxy": [
+        20.84,
+        286.721,
+        453.488,
+        715.802
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.5458333492279053,
+      "foreground_separation": 0.37758970260620117,
+      "foreground_threshold": 0.5859375
+    },
+    {
+      "frame": 189,
+      "bbox_xyxy": [
+        20.51,
+        290.371,
+        449.492,
+        715.218
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.4958333373069763,
+      "foreground_separation": 0.2740207612514496,
+      "foreground_threshold": 0.6015625
+    },
+    {
+      "frame": 190,
+      "bbox_xyxy": [
+        20.18,
+        294.021,
+        445.496,
+        714.635
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.48750001192092896,
+      "foreground_separation": 0.2689718008041382,
+      "foreground_threshold": 0.6015625
+    },
+    {
+      "frame": 191,
+      "bbox_xyxy": [
+        19.849,
+        297.67,
+        441.5,
+        714.052
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.46666666865348816,
+      "foreground_separation": 0.22244051098823547,
+      "foreground_threshold": 0.5859375
+    },
+    {
+      "frame": 192,
+      "bbox_xyxy": [
+        19.519,
+        301.32,
+        437.504,
+        713.468
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.4749999940395355,
+      "foreground_separation": 0.27111008763313293,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 193,
+      "bbox_xyxy": [
+        19.189,
+        304.97,
+        433.508,
+        712.885
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.36666667461395264,
+      "foreground_separation": 0.1930360198020935,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 194,
+      "bbox_xyxy": [
+        18.858,
+        308.62,
+        429.511,
+        712.302
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.512499988079071,
+      "foreground_separation": 0.23876476287841797,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 195,
+      "bbox_xyxy": [
+        18.528,
+        312.27,
+        425.515,
+        711.718
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.48750001192092896,
+      "foreground_separation": 0.23467403650283813,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 196,
+      "bbox_xyxy": [
+        18.198,
+        315.92,
+        421.519,
+        711.135
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.4749999940395355,
+      "foreground_separation": 0.22601652145385742,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 197,
+      "bbox_xyxy": [
+        17.867,
+        319.57,
+        417.523,
+        710.552
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.4833333194255829,
+      "foreground_separation": 0.2014179229736328,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 198,
+      "bbox_xyxy": [
+        17.537,
+        323.22,
+        413.527,
+        709.968
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.3499999940395355,
+      "foreground_separation": 0.19180956482887268,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 199,
+      "bbox_xyxy": [
+        17.207,
+        326.87,
+        409.531,
+        709.385
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6708333492279053,
+      "foreground_separation": 0.19211751222610474,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 200,
+      "bbox_xyxy": [
+        16.876,
+        330.52,
+        405.535,
+        708.802
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.5,
+      "foreground_separation": 0.2360876500606537,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 201,
+      "bbox_xyxy": [
+        16.546,
+        334.17,
+        401.539,
+        708.218
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.4791666567325592,
+      "foreground_separation": 0.2088189721107483,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 202,
+      "bbox_xyxy": [
+        16.216,
+        337.82,
+        397.543,
+        707.635
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.5422222018241882,
+      "foreground_separation": 0.17639324069023132,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 203,
+      "bbox_xyxy": [
+        15.885,
+        341.47,
+        393.547,
+        707.052
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.5377777814865112,
+      "foreground_separation": 0.18130528926849365,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 204,
+      "bbox_xyxy": [
+        15.555,
+        345.12,
+        389.551,
+        706.468
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.2266666740179062,
+      "foreground_separation": 0.10406121611595154,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 205,
+      "bbox_xyxy": [
+        15.225,
+        348.77,
+        385.554,
+        705.885
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.2266666740179062,
+      "foreground_separation": 0.09368270635604858,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 206,
+      "bbox_xyxy": [
+        14.894,
+        352.42,
+        381.558,
+        705.302
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.2222222238779068,
+      "foreground_separation": 0.16501635313034058,
+      "foreground_threshold": 0.6171875
+    },
+    {
+      "frame": 207,
+      "bbox_xyxy": [
+        14.564,
+        356.069,
+        377.562,
+        704.718
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.31555554270744324,
+      "foreground_separation": 0.07157456874847412,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 208,
+      "bbox_xyxy": [
+        14.234,
+        359.719,
+        373.566,
+        704.135
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.24444444477558136,
+      "foreground_separation": 0.11799401044845581,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 209,
+      "bbox_xyxy": [
+        13.903,
+        363.369,
+        369.57,
+        703.552
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.5955555438995361,
+      "foreground_separation": 0.2292971909046173,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 210,
+      "bbox_xyxy": [
+        13.573,
+        367.019,
+        365.574,
+        702.968
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.29777777194976807,
+      "foreground_separation": 0.10515335202217102,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 211,
+      "bbox_xyxy": [
+        13.243,
+        370.669,
+        361.578,
+        702.385
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.25777778029441833,
+      "foreground_separation": 0.1269415318965912,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 212,
+      "bbox_xyxy": [
+        12.912,
+        374.319,
+        357.582,
+        701.802
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.3333333432674408,
+      "foreground_separation": 0.12740957736968994,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 213,
+      "bbox_xyxy": [
+        12.582,
+        377.969,
+        353.586,
+        701.218
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.2755555510520935,
+      "foreground_separation": 0.1187736988067627,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 214,
+      "bbox_xyxy": [
+        12.252,
+        381.619,
+        349.59,
+        700.635
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.3777777850627899,
+      "foreground_separation": 0.15487712621688843,
+      "foreground_threshold": 0.5859375
+    },
+    {
+      "frame": 215,
+      "bbox_xyxy": [
+        11.921,
+        385.269,
+        345.593,
+        700.052
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.324444442987442,
+      "foreground_separation": 0.14597979187965393,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 216,
+      "bbox_xyxy": [
+        11.591,
+        388.919,
+        341.597,
+        699.468
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6844444274902344,
+      "foreground_separation": 0.28940948843955994,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 217,
+      "bbox_xyxy": [
+        11.261,
+        392.569,
+        337.601,
+        698.885
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.3422222137451172,
+      "foreground_separation": 0.18952059745788574,
+      "foreground_threshold": 0.5859375
+    },
+    {
+      "frame": 218,
+      "bbox_xyxy": [
+        10.93,
+        396.219,
+        333.605,
+        698.302
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.5822222232818604,
+      "foreground_separation": 0.22964733839035034,
+      "foreground_threshold": 0.4609375
+    },
+    {
+      "frame": 219,
+      "bbox_xyxy": [
+        10.6,
+        399.869,
+        329.609,
+        697.718
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.20000000298023224,
+      "foreground_separation": 0.24348843097686768,
+      "foreground_threshold": 0.6015625
+    },
+    {
+      "frame": 220,
+      "bbox_xyxy": [
+        10.27,
+        403.519,
+        325.613,
+        697.135
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.2133333384990692,
+      "foreground_separation": 0.25071436166763306,
+      "foreground_threshold": 0.5859375
+    },
+    {
+      "frame": 221,
+      "bbox_xyxy": [
+        9.939,
+        407.169,
+        321.617,
+        696.552
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6333333253860474,
+      "foreground_separation": 0.3259839117527008,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 222,
+      "bbox_xyxy": [
+        9.609,
+        410.818,
+        317.621,
+        695.968
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.637499988079071,
+      "foreground_separation": 0.3017233908176422,
+      "foreground_threshold": 0.5859375
+    },
+    {
+      "frame": 223,
+      "bbox_xyxy": [
+        9.279,
+        414.468,
+        313.625,
+        695.385
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.637499988079071,
+      "foreground_separation": 0.30068889260292053,
+      "foreground_threshold": 0.5859375
+    },
+    {
+      "frame": 224,
+      "bbox_xyxy": [
+        8.948,
+        418.118,
+        309.629,
+        694.802
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6625000238418579,
+      "foreground_separation": 0.29438018798828125,
+      "foreground_threshold": 0.6015625
+    },
+    {
+      "frame": 225,
+      "bbox_xyxy": [
+        8.618,
+        421.768,
+        305.633,
+        694.218
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.625,
+      "foreground_separation": 0.29649460315704346,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 226,
+      "bbox_xyxy": [
+        8.288,
+        425.418,
+        301.636,
+        693.635
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6333333253860474,
+      "foreground_separation": 0.38838592171669006,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 227,
+      "bbox_xyxy": [
+        7.957,
+        429.068,
+        297.64,
+        693.052
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6473214030265808,
+      "foreground_separation": 0.44006985425949097,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 228,
+      "bbox_xyxy": [
+        7.627,
+        432.718,
+        293.644,
+        692.468
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6473214030265808,
+      "foreground_separation": 0.34163227677345276,
+      "foreground_threshold": 0.5703125
+    },
+    {
+      "frame": 229,
+      "bbox_xyxy": [
+        7.297,
+        436.368,
+        289.648,
+        691.885
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6741071343421936,
+      "foreground_separation": 0.3443489670753479,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 230,
+      "bbox_xyxy": [
+        6.966,
+        440.018,
+        285.652,
+        691.302
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.625,
+      "foreground_separation": 0.3986336588859558,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 231,
+      "bbox_xyxy": [
+        6.636,
+        443.668,
+        281.656,
+        690.718
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6428571343421936,
+      "foreground_separation": 0.43727827072143555,
+      "foreground_threshold": 0.4921875
+    },
+    {
+      "frame": 232,
+      "bbox_xyxy": [
+        6.306,
+        447.318,
+        277.66,
+        690.135
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6339285969734192,
+      "foreground_separation": 0.44179055094718933,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 233,
+      "bbox_xyxy": [
+        5.975,
+        450.968,
+        273.664,
+        689.552
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6517857313156128,
+      "foreground_separation": 0.41634422540664673,
+      "foreground_threshold": 0.4765625
+    },
+    {
+      "frame": 234,
+      "bbox_xyxy": [
+        5.645,
+        454.618,
+        269.668,
+        688.968
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6428571343421936,
+      "foreground_separation": 0.4277108311653137,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 235,
+      "bbox_xyxy": [
+        5.315,
+        458.268,
+        265.672,
+        688.385
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6205357313156128,
+      "foreground_separation": 0.41706323623657227,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 236,
+      "bbox_xyxy": [
+        4.984,
+        461.918,
+        261.676,
+        687.802
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6205357313156128,
+      "foreground_separation": 0.3984386622905731,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "frame": 237,
+      "bbox_xyxy": [
+        4.654,
+        465.568,
+        257.679,
+        687.218
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6160714030265808,
+      "foreground_separation": 0.4060436487197876,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 238,
+      "bbox_xyxy": [
+        4.324,
+        469.217,
+        253.683,
+        686.635
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6116071343421936,
+      "foreground_separation": 0.4423375129699707,
+      "foreground_threshold": 0.5546875
+    },
+    {
+      "frame": 239,
+      "bbox_xyxy": [
+        3.993,
+        472.867,
+        249.687,
+        686.052
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6160714030265808,
+      "foreground_separation": 0.44455042481422424,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 240,
+      "bbox_xyxy": [
+        3.663,
+        476.517,
+        245.691,
+        685.468
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6607142686843872,
+      "foreground_separation": 0.3899999260902405,
+      "foreground_threshold": 0.6484375
+    },
+    {
+      "frame": 241,
+      "bbox_xyxy": [
+        3.333,
+        480.167,
+        241.695,
+        684.885
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.6696428656578064,
+      "foreground_separation": 0.45959553122520447,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 242,
+      "bbox_xyxy": [
+        3.002,
+        483.817,
+        237.699,
+        684.302
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.7008928656578064,
+      "foreground_separation": 0.4847308397293091,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 243,
+      "bbox_xyxy": [
+        2.672,
+        487.467,
+        233.703,
+        683.718
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.7211538553237915,
+      "foreground_separation": 0.45148587226867676,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 244,
+      "bbox_xyxy": [
+        2.342,
+        491.117,
+        229.707,
+        683.135
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.7098214030265808,
+      "foreground_separation": 0.4937082529067993,
+      "foreground_threshold": 0.5390625
+    },
+    {
+      "frame": 245,
+      "bbox_xyxy": [
+        2.011,
+        494.767,
+        225.711,
+        682.552
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.7544642686843872,
+      "foreground_separation": 0.5283096432685852,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "frame": 246,
+      "bbox_xyxy": [
+        1.681,
+        498.417,
+        221.715,
+        681.968
+      ],
+      "source": "keyframe",
+      "prompt": "black robot arm",
+      "mask_fill_ratio": 0.7276785969734192,
+      "foreground_separation": 0.4537651538848877,
+      "foreground_threshold": 0.5390625
+    }
+  ]
+}

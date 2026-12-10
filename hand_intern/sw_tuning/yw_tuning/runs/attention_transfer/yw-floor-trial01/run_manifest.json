@@ -1,0 +1,41 @@
+{
+  "attention": {
+    "mode": "floor",
+    "teacher_layer": 15,
+    "blocks": [
+      26,
+      30
+    ],
+    "region_fraction": 0.8,
+    "lambda_kl": 0.01,
+    "lambda_warmup_steps": 1000
+  },
+  "vlm_sha256": "2c41b2d644f57c3b07026d79658c63b6697c4254ac1748c234b4d3f89e2e6684",
+  "vlm_source": {
+    "repo": "RobotisSW/Task905-943-GR00T-VisionKL-Tactile",
+    "revision": "cef0653dbca86b05997cfb9f76e4f9308eb1425c",
+    "path": "task905_943_vision_kl/checkpoint-1000"
+  },
+  "base_revision": "2fc962b973bccdd5d8ce4f67cc63b264d6886495",
+  "data": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/Isaac-GR00T-ttg/outputs/masked_sequence_20261120/data",
+  "run": "yw-floor-trial01",
+  "max_steps": 200000,
+  "microbatch": 8,
+  "accumulation": 16,
+  "effective_batch": 128,
+  "lr": 2e-05,
+  "ttg_weight": 0.1,
+  "save_steps": 20000,
+  "eval_steps": 2000,
+  "first_eval_step": 10,
+  "best": "min held-out action flow MSE + 0.1 * normalized TTG SmoothL1",
+  "wandb_project": "sh5-yw-attention-transfer",
+  "hf_repository": "RobotisSW/Task905-943-GR00T-YW-Attention",
+  "source_sha256": {
+    "train.py": "501ae99c13b1e3cdb3f12fe2698f6644ab5f3031c94d6f6810694a7c3f39ae0f",
+    "transfer.py": "c579c5a293a914cf9758deb1f856280b68df7e7d8b0c52afc4fdb40882e1289b",
+    "validation.py": "e2efc5c0a2b3bbffe2a673081e0e1edb72d721efad3821b20122162e84506c97",
+    "run.sh": "30528ef8f26988ae9d46adb7785e4496dc83783ad72ebcda3506a77f9fb4322a"
+  },
+  "data_receipt_sha256": "14601959ed77cb2bb26fc1bccb0e3432c70e162aa4332d80c3319fbd59d235a4"
+}

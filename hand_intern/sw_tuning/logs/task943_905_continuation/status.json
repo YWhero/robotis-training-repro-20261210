@@ -1,0 +1,19 @@
+{
+  "updated_kst": "2026-11-13T01:25:42.442091+09:00",
+  "tasks": {
+    "943": {
+      "awaiting_review": 87
+    },
+    "905": {
+      "awaiting_review": 87
+    }
+  },
+  "task943_generation_complete": true,
+  "errors": {},
+  "submitted_jobs": 144,
+  "checked_jobs": 174,
+  "auto_approved": false,
+  "source_modified": false,
+  "order": "943 existing queue -> 30..57 -> 58..86 -> 905 0..86 after all943 complete",
+  "finished_kst": "2026-11-13T01:25:42.448133+09:00"
+}

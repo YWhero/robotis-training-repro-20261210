@@ -1,0 +1,902 @@
+[
+  {
+    "episode": 0,
+    "step": 20,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 0,
+    "step": 67,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 0,
+    "step": 160,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 1,
+    "step": 24,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 1,
+    "step": 79,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 1,
+    "step": 180,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 2,
+    "step": 27,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 2,
+    "step": 90,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 2,
+    "step": 198,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 3,
+    "step": 25,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 3,
+    "step": 84,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 3,
+    "step": 190,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 4,
+    "step": 22,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 4,
+    "step": 72,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 4,
+    "step": 169,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 5,
+    "step": 23,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 5,
+    "step": 77,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 5,
+    "step": 177,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 6,
+    "step": 21,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 6,
+    "step": 71,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 6,
+    "step": 167,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 7,
+    "step": 20,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 7,
+    "step": 66,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 7,
+    "step": 157,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 8,
+    "step": 20,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 8,
+    "step": 66,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 8,
+    "step": 159,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 9,
+    "step": 24,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 9,
+    "step": 79,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 9,
+    "step": 180,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "784"
+  },
+  {
+    "episode": 10,
+    "step": 22,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 10,
+    "step": 75,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 10,
+    "step": 174,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 11,
+    "step": 19,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 11,
+    "step": 64,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 11,
+    "step": 156,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 12,
+    "step": 19,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 12,
+    "step": 64,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 12,
+    "step": 156,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 13,
+    "step": 19,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 13,
+    "step": 64,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 13,
+    "step": 156,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 14,
+    "step": 21,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 14,
+    "step": 70,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 14,
+    "step": 166,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 15,
+    "step": 24,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 15,
+    "step": 78,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 15,
+    "step": 179,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 16,
+    "step": 22,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 16,
+    "step": 75,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 16,
+    "step": 174,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 17,
+    "step": 21,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 17,
+    "step": 68,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 17,
+    "step": 162,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 18,
+    "step": 21,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 18,
+    "step": 68,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 18,
+    "step": 162,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 19,
+    "step": 19,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 19,
+    "step": 63,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 19,
+    "step": 153,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "786"
+  },
+  {
+    "episode": 20,
+    "step": 22,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 20,
+    "step": 72,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 20,
+    "step": 168,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 21,
+    "step": 26,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 21,
+    "step": 88,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 21,
+    "step": 196,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 22,
+    "step": 24,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 22,
+    "step": 79,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 22,
+    "step": 134,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 23,
+    "step": 23,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 23,
+    "step": 76,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 23,
+    "step": 129,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 24,
+    "step": 24,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 24,
+    "step": 80,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 24,
+    "step": 181,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 25,
+    "step": 29,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 25,
+    "step": 98,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 25,
+    "step": 213,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 26,
+    "step": 26,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 26,
+    "step": 86,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 26,
+    "step": 192,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 27,
+    "step": 18,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 27,
+    "step": 60,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 27,
+    "step": 147,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 28,
+    "step": 23,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 28,
+    "step": 76,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 28,
+    "step": 153,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 29,
+    "step": 21,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 29,
+    "step": 70,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 29,
+    "step": 142,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "789"
+  },
+  {
+    "episode": 30,
+    "step": 21,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 30,
+    "step": 70,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 30,
+    "step": 166,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 31,
+    "step": 19,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 31,
+    "step": 63,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 31,
+    "step": 153,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 32,
+    "step": 19,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 32,
+    "step": 63,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 32,
+    "step": 153,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 33,
+    "step": 17,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 33,
+    "step": 58,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 33,
+    "step": 145,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 34,
+    "step": 18,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 34,
+    "step": 60,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 34,
+    "step": 147,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 35,
+    "step": 21,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 35,
+    "step": 70,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 35,
+    "step": 165,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 36,
+    "step": 15,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 36,
+    "step": 50,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 36,
+    "step": 132,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 37,
+    "step": 13,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 37,
+    "step": 44,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 37,
+    "step": 120,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 38,
+    "step": 17,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 38,
+    "step": 57,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 38,
+    "step": 143,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 39,
+    "step": 16,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 39,
+    "step": 52,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 39,
+    "step": 135,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "875"
+  },
+  {
+    "episode": 40,
+    "step": 20,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 40,
+    "step": 66,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 40,
+    "step": 159,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 41,
+    "step": 21,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 41,
+    "step": 70,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 41,
+    "step": 166,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 42,
+    "step": 17,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 42,
+    "step": 56,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 42,
+    "step": 140,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 43,
+    "step": 20,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 43,
+    "step": 66,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 43,
+    "step": 157,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 44,
+    "step": 15,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 44,
+    "step": 50,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 44,
+    "step": 130,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 45,
+    "step": 16,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 45,
+    "step": 54,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 45,
+    "step": 138,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 46,
+    "step": 17,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 46,
+    "step": 58,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 46,
+    "step": 145,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 47,
+    "step": 19,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 47,
+    "step": 64,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 47,
+    "step": 154,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 48,
+    "step": 14,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 48,
+    "step": 48,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 48,
+    "step": 128,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 49,
+    "step": 13,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 49,
+    "step": 44,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  },
+  {
+    "episode": 49,
+    "step": 119,
+    "instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+    "source_task": "876"
+  }
+]

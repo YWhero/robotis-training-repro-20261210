@@ -1,0 +1,55 @@
+{
+  "created_at_kst": "2026-11-25T21:07:52.754846+09:00",
+  "run_type": "preflight_only",
+  "single_stage": true,
+  "base_action_model": "nvidia/GR00T-N1.7-3B",
+  "base_action_revision": "2fc962b973bccdd5d8ce4f67cc63b264d6886495",
+  "optimizer_start": "fresh",
+  "vlm_source": {
+    "repo_id": "RobotisSW/Task905-943-GR00T-VisionKL-Tactile",
+    "revision": "cef0653dbca86b05997cfb9f76e4f9308eb1425c",
+    "path_in_repo": "task905_943_vision_kl/checkpoint-1000",
+    "export_sha256": "2c41b2d644f57c3b07026d79658c63b6697c4254ac1748c234b4d3f89e2e6684",
+    "exact_tensor_count": 493
+  },
+  "vlm_frozen": true,
+  "trainable": [
+    "action_head",
+    "ttg_token",
+    "ttg_decoder",
+    "finger_mlp"
+  ],
+  "max_steps": 2,
+  "batch_size": 128,
+  "gradient_accumulation": 1,
+  "learning_rate": 2e-05,
+  "warmup_steps": 1000,
+  "action_horizon": 40,
+  "action_dimensions": 54,
+  "action_representation": "absolute",
+  "tactile_shape": [
+    2,
+    5,
+    9
+  ],
+  "tactile_embedding_dim": 32,
+  "ttg_target": "episode_length - 1 - frame_index",
+  "ttg_loss": {
+    "type": "smooth_l1",
+    "scale": 1000,
+    "beta": 0.1,
+    "weight": 0.1
+  },
+  "save_steps": 2000,
+  "save_policy": "every interval plus final; synchronous upload + all-file hash verification + immediate local removal",
+  "save_only_model": false,
+  "expected_production_checkpoints": 0,
+  "tasks": [
+    "000905",
+    "000943"
+  ],
+  "train_episodes": 156,
+  "validation_episodes": 18,
+  "validation_caveat": "Action-held-out episodes were included in earlier VLM vision tuning; validation is not fully unseen end to end.",
+  "source_archive_sha256": "a66569c444ee6316de43cd5c9ab564434b21dd713f075749427a10c9ee7f65b9"
+}

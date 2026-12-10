@@ -1,0 +1,10 @@
+{
+  "final": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/taskset_895_896_907_912/preflight/smoke/checkpoint-3",
+  "best": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/taskset_895_896_907_912/preflight/smoke/checkpoint-2",
+  "best_validation_loss": 1.3897918264071147,
+  "steps": 3,
+  "elapsed_seconds": 35.81285532703623,
+  "peak_allocated_gib": 43.94547080993652,
+  "peak_reserved_gib": 45.3828125,
+  "smoke": true
+}

@@ -1,0 +1,14 @@
+{
+  "miniconda": {
+    "url": "https://repo.anaconda.com/miniconda/Miniconda3-py310_25.7.0-2-Linux-x86_64.sh",
+    "sha256": "647b55a8da07136fa2543fbf6b9719d3a4c2369dec5dd31d2c4bda2b51107717",
+    "destination": "runtimes/conda-bootstrap",
+    "verification_source": "https://repo.anaconda.com/miniconda/",
+    "purpose": "Installer only. The training interpreter is reconstructed from the separately pinned Python 3.10.20 Conda artifacts."
+  },
+  "venv_bootstrap_packages": ["pip==26.1.1", "wheel==0.46.3"],
+  "notes": [
+    "These two installer tools are added to the rebuilt virtual environment; all 141 recorded runtime package versions remain pinned.",
+    "No installer, runtime package, public source, or model is downloaded by a plan-only invocation."
+  ]
+}

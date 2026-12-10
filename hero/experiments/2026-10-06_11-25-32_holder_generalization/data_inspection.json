@@ -1,0 +1,593 @@
+{
+  "repo": "HYHero/Task_000726_000729_Place_PaperTowelRoll_On_Holder_lerobot_v3_right_arm_filtered",
+  "revision": "c321431eb3c2f397ea0db4284cfa81e97318627e",
+  "episodes": 406,
+  "frames": 90854,
+  "retained_by_task": {
+    "Task_000729_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP": 101,
+    "Task_000728_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP": 103,
+    "Task_000727_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP": 104,
+    "Task_000726_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP": 98
+  },
+  "excluded_by_reason": {
+    "right_arm_geometry_outlier": 4,
+    "missing_right_gripper_release": 4,
+    "degenerate_short_recording": 2
+  },
+  "finite_actions": true,
+  "finite_states": true,
+  "action_shape": [
+    90854,
+    22
+  ],
+  "state_shape": [
+    90854,
+    22
+  ],
+  "right_gripper_action_range": [
+    0.0,
+    1.100000023841858
+  ],
+  "left_arm_max_peak_to_peak": 0.003067961661145091,
+  "unique_tasks": [
+    {
+      "task_index": 0,
+      "task": 0
+    }
+  ],
+  "unique_subtasks": [
+    {
+      "subtask_index": 0,
+      "subtask": "1. Align the paper towel roll hole with the holder spindle and insert the roll.  2. Open the right gripper and wait for the roll to slide down and settle on the holder.  3. Retreat the right arm safely away from the holder and the fixed left arm."
+    }
+  ],
+  "limitation": "Public 406-episode derivative differs from the historical 384-episode training set; sparse visual sample does not establish full position coverage.",
+  "video_samples": [
+    {
+      "task": "Task_000726_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 2,
+      "source_episode": 1,
+      "camera": "cam_left_head",
+      "fraction": 0.05,
+      "timestamp": 32.25,
+      "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep002_cam_left_head_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000726_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 2,
+      "source_episode": 1,
+      "camera": "cam_left_head",
+      "fraction": 0.5,
+      "timestamp": 39.3,
+      "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep002_cam_left_head_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000726_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 2,
+      "source_episode": 1,
+      "camera": "cam_right_wrist",
+      "fraction": 0.05,
+      "timestamp": 32.25,
+      "video_path": "videos/observation.images.rgb.cam_right_wrist/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep002_cam_right_wrist_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000726_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 2,
+      "source_episode": 1,
+      "camera": "cam_right_wrist",
+      "fraction": 0.5,
+      "timestamp": 39.3,
+      "video_path": "videos/observation.images.rgb.cam_right_wrist/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep002_cam_right_wrist_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000726_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 2,
+      "source_episode": 1,
+      "camera": "cam_right_head",
+      "fraction": 0.05,
+      "timestamp": 32.25,
+      "video_path": "videos/observation.images.rgb.cam_right_head/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep002_cam_right_head_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000726_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 2,
+      "source_episode": 1,
+      "camera": "cam_right_head",
+      "fraction": 0.5,
+      "timestamp": 39.3,
+      "video_path": "videos/observation.images.rgb.cam_right_head/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep002_cam_right_head_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000726_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 201,
+      "source_episode": 52,
+      "camera": "cam_left_head",
+      "fraction": 0.05,
+      "timestamp": 179.87333333333333,
+      "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-009.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep201_cam_left_head_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000726_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 201,
+      "source_episode": 52,
+      "camera": "cam_left_head",
+      "fraction": 0.5,
+      "timestamp": 185.93333333333334,
+      "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-009.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep201_cam_left_head_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000726_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 201,
+      "source_episode": 52,
+      "camera": "cam_right_wrist",
+      "fraction": 0.05,
+      "timestamp": 726.2066666666664,
+      "video_path": "videos/observation.images.rgb.cam_right_wrist/chunk-000/file-003.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep201_cam_right_wrist_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000726_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 201,
+      "source_episode": 52,
+      "camera": "cam_right_wrist",
+      "fraction": 0.5,
+      "timestamp": 732.2666666666664,
+      "video_path": "videos/observation.images.rgb.cam_right_wrist/chunk-000/file-003.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep201_cam_right_wrist_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000726_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 201,
+      "source_episode": 52,
+      "camera": "cam_right_head",
+      "fraction": 0.05,
+      "timestamp": 20.806666666666665,
+      "video_path": "videos/observation.images.rgb.cam_right_head/chunk-000/file-009.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep201_cam_right_head_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000726_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 201,
+      "source_episode": 52,
+      "camera": "cam_right_head",
+      "fraction": 0.5,
+      "timestamp": 26.866666666666667,
+      "video_path": "videos/observation.images.rgb.cam_right_head/chunk-000/file-009.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep201_cam_right_head_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000727_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 0,
+      "source_episode": 0,
+      "camera": "cam_left_head",
+      "fraction": 0.05,
+      "timestamp": 0.86,
+      "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep000_cam_left_head_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000727_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 0,
+      "source_episode": 0,
+      "camera": "cam_left_head",
+      "fraction": 0.5,
+      "timestamp": 8.6,
+      "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep000_cam_left_head_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000727_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 0,
+      "source_episode": 0,
+      "camera": "cam_right_wrist",
+      "fraction": 0.05,
+      "timestamp": 0.86,
+      "video_path": "videos/observation.images.rgb.cam_right_wrist/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep000_cam_right_wrist_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000727_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 0,
+      "source_episode": 0,
+      "camera": "cam_right_wrist",
+      "fraction": 0.5,
+      "timestamp": 8.6,
+      "video_path": "videos/observation.images.rgb.cam_right_wrist/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep000_cam_right_wrist_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000727_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 0,
+      "source_episode": 0,
+      "camera": "cam_right_head",
+      "fraction": 0.05,
+      "timestamp": 0.86,
+      "video_path": "videos/observation.images.rgb.cam_right_head/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep000_cam_right_head_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000727_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 0,
+      "source_episode": 0,
+      "camera": "cam_right_head",
+      "fraction": 0.5,
+      "timestamp": 8.6,
+      "video_path": "videos/observation.images.rgb.cam_right_head/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep000_cam_right_head_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000727_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 210,
+      "source_episode": 54,
+      "camera": "cam_left_head",
+      "fraction": 0.05,
+      "timestamp": 305.38333333333327,
+      "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-009.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep210_cam_left_head_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000727_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 210,
+      "source_episode": 54,
+      "camera": "cam_left_head",
+      "fraction": 0.5,
+      "timestamp": 311.2333333333333,
+      "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-009.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep210_cam_left_head_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000727_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 210,
+      "source_episode": 54,
+      "camera": "cam_right_wrist",
+      "fraction": 0.05,
+      "timestamp": 45.11666666666667,
+      "video_path": "videos/observation.images.rgb.cam_right_wrist/chunk-000/file-004.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep210_cam_right_wrist_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000727_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 210,
+      "source_episode": 54,
+      "camera": "cam_right_wrist",
+      "fraction": 0.5,
+      "timestamp": 50.96666666666667,
+      "video_path": "videos/observation.images.rgb.cam_right_wrist/chunk-000/file-004.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep210_cam_right_wrist_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000727_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 210,
+      "source_episode": 54,
+      "camera": "cam_right_head",
+      "fraction": 0.05,
+      "timestamp": 146.3166666666667,
+      "video_path": "videos/observation.images.rgb.cam_right_head/chunk-000/file-009.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep210_cam_right_head_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000727_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 210,
+      "source_episode": 54,
+      "camera": "cam_right_head",
+      "fraction": 0.5,
+      "timestamp": 152.16666666666669,
+      "video_path": "videos/observation.images.rgb.cam_right_head/chunk-000/file-009.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep210_cam_right_head_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000728_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 1,
+      "source_episode": 0,
+      "camera": "cam_left_head",
+      "fraction": 0.05,
+      "timestamp": 17.913333333333334,
+      "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep001_cam_left_head_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000728_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 1,
+      "source_episode": 0,
+      "camera": "cam_left_head",
+      "fraction": 0.5,
+      "timestamp": 24.333333333333336,
+      "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep001_cam_left_head_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000728_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 1,
+      "source_episode": 0,
+      "camera": "cam_right_wrist",
+      "fraction": 0.05,
+      "timestamp": 17.913333333333334,
+      "video_path": "videos/observation.images.rgb.cam_right_wrist/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep001_cam_right_wrist_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000728_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 1,
+      "source_episode": 0,
+      "camera": "cam_right_wrist",
+      "fraction": 0.5,
+      "timestamp": 24.333333333333336,
+      "video_path": "videos/observation.images.rgb.cam_right_wrist/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep001_cam_right_wrist_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000728_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 1,
+      "source_episode": 0,
+      "camera": "cam_right_head",
+      "fraction": 0.05,
+      "timestamp": 17.913333333333334,
+      "video_path": "videos/observation.images.rgb.cam_right_head/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep001_cam_right_head_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000728_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 1,
+      "source_episode": 0,
+      "camera": "cam_right_head",
+      "fraction": 0.5,
+      "timestamp": 24.333333333333336,
+      "video_path": "videos/observation.images.rgb.cam_right_head/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep001_cam_right_head_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000728_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 203,
+      "source_episode": 52,
+      "camera": "cam_left_head",
+      "fraction": 0.05,
+      "timestamp": 205.9033333333333,
+      "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-009.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep203_cam_left_head_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000728_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 203,
+      "source_episode": 52,
+      "camera": "cam_left_head",
+      "fraction": 0.5,
+      "timestamp": 211.63333333333333,
+      "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-009.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep203_cam_left_head_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000728_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 203,
+      "source_episode": 52,
+      "camera": "cam_right_wrist",
+      "fraction": 0.05,
+      "timestamp": 752.2366666666665,
+      "video_path": "videos/observation.images.rgb.cam_right_wrist/chunk-000/file-003.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep203_cam_right_wrist_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000728_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 203,
+      "source_episode": 52,
+      "camera": "cam_right_wrist",
+      "fraction": 0.5,
+      "timestamp": 757.9666666666665,
+      "video_path": "videos/observation.images.rgb.cam_right_wrist/chunk-000/file-003.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep203_cam_right_wrist_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000728_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 203,
+      "source_episode": 52,
+      "camera": "cam_right_head",
+      "fraction": 0.05,
+      "timestamp": 46.83666666666667,
+      "video_path": "videos/observation.images.rgb.cam_right_head/chunk-000/file-009.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep203_cam_right_head_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000728_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 203,
+      "source_episode": 52,
+      "camera": "cam_right_head",
+      "fraction": 0.5,
+      "timestamp": 52.56666666666667,
+      "video_path": "videos/observation.images.rgb.cam_right_head/chunk-000/file-009.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep203_cam_right_head_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000729_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 5,
+      "source_episode": 1,
+      "camera": "cam_left_head",
+      "fraction": 0.05,
+      "timestamp": 76.74666666666667,
+      "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep005_cam_left_head_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000729_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 5,
+      "source_episode": 1,
+      "camera": "cam_left_head",
+      "fraction": 0.5,
+      "timestamp": 84.06666666666666,
+      "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep005_cam_left_head_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000729_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 5,
+      "source_episode": 1,
+      "camera": "cam_right_wrist",
+      "fraction": 0.05,
+      "timestamp": 76.74666666666667,
+      "video_path": "videos/observation.images.rgb.cam_right_wrist/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep005_cam_right_wrist_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000729_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 5,
+      "source_episode": 1,
+      "camera": "cam_right_wrist",
+      "fraction": 0.5,
+      "timestamp": 84.06666666666666,
+      "video_path": "videos/observation.images.rgb.cam_right_wrist/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep005_cam_right_wrist_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000729_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 5,
+      "source_episode": 1,
+      "camera": "cam_right_head",
+      "fraction": 0.05,
+      "timestamp": 76.74666666666667,
+      "video_path": "videos/observation.images.rgb.cam_right_head/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep005_cam_right_head_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000729_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 5,
+      "source_episode": 1,
+      "camera": "cam_right_head",
+      "fraction": 0.5,
+      "timestamp": 84.06666666666666,
+      "video_path": "videos/observation.images.rgb.cam_right_head/chunk-000/file-000.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep005_cam_right_head_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000729_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 200,
+      "source_episode": 51,
+      "camera": "cam_left_head",
+      "fraction": 0.05,
+      "timestamp": 160.07333333333332,
+      "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-009.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep200_cam_left_head_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000729_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 200,
+      "source_episode": 51,
+      "camera": "cam_left_head",
+      "fraction": 0.5,
+      "timestamp": 169.13333333333333,
+      "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-009.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep200_cam_left_head_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000729_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 200,
+      "source_episode": 51,
+      "camera": "cam_right_wrist",
+      "fraction": 0.05,
+      "timestamp": 706.4066666666664,
+      "video_path": "videos/observation.images.rgb.cam_right_wrist/chunk-000/file-003.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep200_cam_right_wrist_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000729_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 200,
+      "source_episode": 51,
+      "camera": "cam_right_wrist",
+      "fraction": 0.5,
+      "timestamp": 715.4666666666665,
+      "video_path": "videos/observation.images.rgb.cam_right_wrist/chunk-000/file-003.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep200_cam_right_wrist_0.5.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000729_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 200,
+      "source_episode": 51,
+      "camera": "cam_right_head",
+      "fraction": 0.05,
+      "timestamp": 1.0066666666666666,
+      "video_path": "videos/observation.images.rgb.cam_right_head/chunk-000/file-009.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep200_cam_right_head_0.05.jpg",
+      "ok": true
+    },
+    {
+      "task": "Task_000729_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+      "episode": 200,
+      "source_episode": 51,
+      "camera": "cam_right_head",
+      "fraction": 0.5,
+      "timestamp": 10.066666666666666,
+      "video_path": "videos/observation.images.rgb.cam_right_head/chunk-000/file-009.mp4",
+      "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep200_cam_right_head_0.5.jpg",
+      "ok": true
+    }
+  ],
+  "starting_right_joint_action_peak_to_peak": [
+    4.006922245025635e-05,
+    4.392862319946289e-05,
+    3.965944051742554e-05,
+    2.8371810913085938e-05,
+    2.1904706954956055e-05,
+    2.92581880785292e-05,
+    0.03594660758972168
+  ],
+  "starting_right_joint_state_peak_to_peak": [
+    0.00021572411060333252,
+    0.0002396702766418457,
+    9.587407112121582e-05,
+    0.00021564960479736328,
+    0.0001677870750427246,
+    9.587379736331059e-05,
+    0.01235949993133545
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "hero/Isaac-GR00T": {
+    "head": "626af89d3e914ec92eab5323e23b9ed44a7b26c8",
+    "tracked_changes": [
+      " M gr00t/configs/finetune_config.py",
+      " M gr00t/configs/training/training_config.py",
+      " M gr00t/experiment/experiment.py",
+      " M gr00t/experiment/launch_finetune.py",
+      " M gr00t/model/gr00t_n1d7/setup.py"
+    ],
+    "submodules": [
+      "-8f1084e3132a39270c3a13ebe37270a43ece2a01 external_dependencies/LIBERO",
+      "-8a2d286c926c1371927caa7651a412b4cc331756 external_dependencies/SimplerEnv",
+      "-d89d481ce9c76da7f179466981676e268aa842e5 external_dependencies/robocasa",
+      "-4840e671596f93ca03651524b9f72ffb1aadfeff external_dependencies/robocasa-gr1-tabletop-tasks"
+    ]
+  },
+  "hero/grootn1.7_tune/Isaac-GR00T": {
+    "head": "626af89d3e914ec92eab5323e23b9ed44a7b26c8",
+    "tracked_changes": [
+      " T AGENTS.md",
+      " M gr00t/configs/finetune_config.py",
+      " M gr00t/configs/training/training_config.py",
+      " M gr00t/experiment/experiment.py",
+      " M gr00t/experiment/launch_finetune.py",
+      " M gr00t/experiment/trainer.py",
+      " M gr00t/model/gr00t_n1d7/setup.py",
+      " M scripts/lerobot_conversion/convert_v3_to_v2.py"
+    ],
+    "submodules": [
+      "-8f1084e3132a39270c3a13ebe37270a43ece2a01 external_dependencies/LIBERO",
+      "-8a2d286c926c1371927caa7651a412b4cc331756 external_dependencies/SimplerEnv",
+      "-d89d481ce9c76da7f179466981676e268aa842e5 external_dependencies/robocasa",
+      "-4840e671596f93ca03651524b9f72ffb1aadfeff external_dependencies/robocasa-gr1-tabletop-tasks"
+    ]
+  },
+  "hand_intern/sw_tuning": {
+    "head": "9805ddf72bce5318ad2c4b5e71fcea933431ac1c",
+    "tracked_changes": [
+      " M .gitignore",
+      " M Isaac-GR00T/gr00t/configs/finetune_config.py",
+      " M Isaac-GR00T/gr00t/configs/model/gr00t_n1d7.py",
+      " M Isaac-GR00T/gr00t/experiment/experiment.py",
+      " M Isaac-GR00T/gr00t/experiment/launch_finetune.py",
+      " M Isaac-GR00T/gr00t/experiment/utils.py",
+      " M Isaac-GR00T/gr00t/model/gr00t_n1d7/gr00t_n1d7.py",
+      " M Isaac-GR00T/gr00t/model/gr00t_n1d7/processing_gr00t_n1d7.py",
+      " M Isaac-GR00T/gr00t/model/gr00t_n1d7/setup.py",
+      " M README.md",
+      " M action-train.sh",
+      " M configs/groot_n17_sh5_config.py",
+      " M configs/labeling_runtime.json",
+      " M scripts/activate-conda.sh",
+      " M scripts/start_labeling.sh",
+      " M tools/batch_label_refilling.py",
+      " M tools/check_training_inputs.py",
+      " M tools/pipeline.py",
+      " M tools/prepare_dataset.py",
+      " M tools/refilling_labeling_dashboard.py",
+      " M tools/refilling_labeling_page.html",
+      " M tools/test_training_inputs.py",
+      " M tools/tests/test_training_cli.py",
+      " M tools/tests/test_vision_kl_only.py",
+      " M vision-kl.sh"
+    ],
+    "submodules": [
+      "-8f1084e3132a39270c3a13ebe37270a43ece2a01 Isaac-GR00T/external_dependencies/LIBERO",
+      "-8a2d286c926c1371927caa7651a412b4cc331756 Isaac-GR00T/external_dependencies/SimplerEnv",
+      "-d89d481ce9c76da7f179466981676e268aa842e5 Isaac-GR00T/external_dependencies/robocasa",
+      "-4840e671596f93ca03651524b9f72ffb1aadfeff Isaac-GR00T/external_dependencies/robocasa-gr1-tabletop-tasks"
+    ]
+  },
+  "Isaac-GR00T-robotis": {
+    "head": "a58fb48d005d0a8a35d652a88f1d25239db66dc2",
+    "tracked_changes": [
+      " M gr00t/configs/data/data_config.py",
+      " M gr00t/configs/model/gr00t_n1d7.py",
+      " M gr00t/data/dataset/factory.py",
+      " M gr00t/data/dataset/lerobot_episode_loader.py",
+      " M gr00t/data/dataset/sharded_single_step_dataset.py",
+      " M gr00t/model/gr00t_n1d7/gr00t_n1d7.py",
+      " M gr00t/model/gr00t_n1d7/processing_gr00t_n1d7.py",
+      " M gr00t/model/gr00t_n1d7/setup.py",
+      " M gr00t/model/modules/dit.py",
+      " M gr00t/model/modules/qwen3_backbone.py",
+      " M gr00t/policy/gr00t_policy.py",
+      " M scripts/masked_sequence/action.py"
+    ],
+    "submodules": [
+      "-8f1084e3132a39270c3a13ebe37270a43ece2a01 external_dependencies/LIBERO",
+      "-8a2d286c926c1371927caa7651a412b4cc331756 external_dependencies/SimplerEnv",
+      "-d89d481ce9c76da7f179466981676e268aa842e5 external_dependencies/robocasa",
+      "-4840e671596f93ca03651524b9f72ffb1aadfeff external_dependencies/robocasa-gr1-tabletop-tasks"
+    ]
+  }
+}

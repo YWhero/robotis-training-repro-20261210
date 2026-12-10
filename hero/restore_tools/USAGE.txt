@@ -1,0 +1,78 @@
+이 도구는 이전한 hero 폴더에서 공개 의존성을 복원합니다. 새 서버 환경 설치·import·작은 GPU 연산은 검증됐고 실제 데이터 학습은 미검증입니다.
+여섯 설정과 누락 입력 점검: python3 -B restore_tools/check_profiles.py
+상세 기록: logs/setup_receipt.json, logs/environment_validation.json, logs/profile_readiness.json
+
+필요한 시스템 도구: Linux x86_64, Python 3.9 이상(초기 실행용), bash, git, 인터넷 접근.
+실제 학습 Python은 기록된 Conda 아티팩트로 3.10.20을 별도 복원합니다. 시스템 Python은 수정하지 않습니다.
+초기 Python은 이 스크립트 실행에만 사용합니다. pip, Conda, Python 환경, 다운로드, 캐시와 임시 파일은 hero 아래에 생성됩니다.
+
+기본 대상:
+  /NHNHOME/WORKSPACE/26motir001_D/intern_team/hero
+
+먼저 hero로 이동합니다:
+  cd /NHNHOME/WORKSPACE/26motir001_D/intern_team/hero
+
+소스와 환경 복원 계획 확인(다운로드/설치/파일 생성 없음):
+  python3 restore_tools/restore.py --components source,environment --plan
+
+검토한 소스와 환경 복원 실행:
+  python3 restore_tools/restore.py --components source,environment --source-cache ../Isaac-GR00T --conda-executable /home/k_humanoid_3/miniconda3/bin/conda --execute
+
+GR00T GitHub의 고정 commit을 hero/Isaac-GR00T와 hero/grootn1.7_tune/Isaac-GR00T에 내려받고 각각의 로컬 수정 파일을 적용합니다.
+공개 demo_data/media와 관련 LFS 내용은 받지 않습니다. 원본 .git/.venv는 이전하지 않습니다.
+학습 환경: hero/Isaac-GR00T/.venv
+Python+FFmpeg 런타임: hero/runtimes/python310
+환경은 141개 기록된 버전과 두 Transformers 수정 파일, 공식 FlashAttention wheel을 복원합니다.
+원본에서 빠진 DeepSpeed 의존성 nvidia-ml-py==13.580.82는 target_environment_additions.json으로 별도 보완합니다.
+pip 26.1.1과 wheel 0.46.3은 설치 도구로 추가됩니다. wheel/source artifact 전체가 동일한 바이트라는 보장은 버전 pin만으로 하지 않습니다.
+Conda 아티팩트, FlashAttention wheel 및 바이너리, 로컬 패치는 기록된 SHA256으로 확인합니다.
+일반 Python 패키지는 고정 버전과 공식 HTTPS index로 설치하며 설치 후 모든 버전과 import를 검사합니다.
+
+공개 사전학습 모델은 별도 명시적으로 받습니다(데이터/학습 체크포인트 자동 다운로드 없음):
+  python3 restore_tools/restore.py --components models --plan
+  python3 restore_tools/restore.py --components models --execute
+
+GR00T-N1.7-3B:
+  Hugging Face repo nvidia/GR00T-N1.7-3B
+  revision 2fc962b973bccdd5d8ce4f67cc63b264d6886495
+  최종 위치 hero/models/GR00T-N1.7-3B (7개 allowlist 파일, 약 6.44 GiB)
+Cosmos-Reason2-2B:
+  Hugging Face repo nvidia/Cosmos-Reason2-2B
+  revision 9ce19a195e423419c349abfc86fd07178b230561
+  최종 위치 hero/.cache/huggingface/hub/models--nvidia--Cosmos-Reason2-2B/snapshots/<revision> (10개 allowlist 파일, 약 4.55 GiB)
+  학습 경로 hero/models/Cosmos-Reason2-2B는 이 검증된 캐시 snapshot을 가리키는 상대 symlink입니다(가중치 중복 저장 없음).
+GR00T 코드의 Cosmos HF repo identifier가 이 캐시를 찾도록 refs/main을 확인한 고정 revision에 연결합니다.
+훈련 시 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1을 사용하면 변하는 최신 main을 추가로 받지 않습니다.
+승인이 필요한 모델은 Hugging Face 계정에서 접근 승인을 완료하고 HF_TOKEN을 서버 프로세스 환경에 별도로 제공합니다.
+토큰/로그인 정보를 이 이전 폴더나 manifest에 넣지 않습니다. 이 도구는 로그인을 실행하거나 토큰을 저장하지 않습니다.
+모델 파일은 기록된 SHA256 또는 고정 revision의 공식 Hub metadata blob hash와 크기를 확인합니다.
+
+추가 검증(모델/데이터 다운로드 및 학습 실행 없음):
+  python3 restore_tools/restore.py --components validate --execute
+CUDA GPU/MIG 장치가 할당된 작업 안에서 작은 GPU 연산까지 검증:
+  python3 restore_tools/restore.py --components validate --require-gpu --execute
+결과는 hero/logs/environment_validation.json, hero/logs/pretrained_models_restored.json에 기록합니다.
+restore.log는 실행한 명령과 종료 코드만 기록합니다. 파일 복원만으로 B200 MIG 학습 성공을 주장하지 않습니다.
+
+SAM2 원본 editable 소스는 현 서버에도 없습니다. 임의 최신 SAM2로 대체하지 않습니다.
+핵심 GR00T 학습 환경과 SAM2가 필요한 선택적 grounding/segmentation 작업을 구분합니다.
+Stage1 initializer와 이전 학습 checkpoint/resume 상태는 받지 않습니다.
+모든 데이터 경로, 제외한 Stage1 initializer 경로, batch/process/GPU 설정은 이전 안내서와 실행 템플릿을 참고해 별도 입력합니다.
+원래 2-rank ZeRO checkpoint를 1-MIG로 재개하는 변환은 이 도구 범위에 없습니다.
+이미 존재하는 임의 환경이나 다른 HEAD의 Git 저장소는 덮어쓰지 않습니다. 중간 실패 디렉터리는 검토 후 사용자가 명시적으로 정리해야 합니다.
+
+공식 확인 자료:
+  https://github.com/NVIDIA/Isaac-GR00T/tree/626af89d3e914ec92eab5323e23b9ed44a7b26c8
+  https://huggingface.co/nvidia/GR00T-N1.7-3B
+  https://huggingface.co/nvidia/Cosmos-Reason2-2B
+  https://huggingface.co/docs/huggingface_hub/en/guides/download
+  https://github.com/Dao-AILab/flash-attention/releases/tag/v2.7.4.post1
+  https://repo.anaconda.com/miniconda/
+  https://docs.conda.io/projects/conda/en/stable/configuration.html
+  https://pip.pypa.io/en/stable/topics/repeatable-installs/
+  https://pip.pypa.io/en/stable/topics/python-option/
+  https://docs.nvidia.com/deeplearning/tensorrt/latest/installing-tensorrt/installing.html
+
+도구 자체의 안전성 테스트(네트워크/환경 설치 없음):
+  cd restore_tools
+  python3 -m unittest test_restore.py -v

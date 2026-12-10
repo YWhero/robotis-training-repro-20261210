@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "checks": [
+    {
+      "check": "bash syntax",
+      "passed": true,
+      "files": 14
+    },
+    {
+      "check": "Python AST syntax",
+      "passed": true,
+      "files": 2
+    },
+    {
+      "check": "six profile dry-runs preserve batch/steps/config/vision initialization and create no dirs",
+      "passed": true
+    },
+    {
+      "check": "GPU/batch/accumulation/steps overrides reflected in dry-run",
+      "passed": true
+    },
+    {
+      "check": "resume preserves effective batch96 and requires original2 ranks",
+      "passed": true
+    },
+    {
+      "check": "mock Python execution through main/tune preflight, prepare, patch, modality copy and launch argument routing",
+      "passed": true,
+      "real_training": false
+    },
+    {
+      "check": "mock tmux propagates resolved settings and emits syntactically valid quoted command; exported empty CUDA value cleared before PyTorch preflight",
+      "passed": true
+    },
+    {
+      "check": "cache and tmp dirs override inherited /root and /tmp environment paths; training remains offline",
+      "passed": true
+    },
+    {
+      "check": "native run.sh routes selected training profile; old-server PID queue exits without execution or uploads",
+      "passed": true
+    },
+    {
+      "check": "Python310 bin/lib and XDG config/data/state paths are relocated; user-site packages disabled and HF cache aliases agree",
+      "passed": true
+    },
+    {
+      "check": "outside-hero output/log/cache/dataset overrides and escaping metadata symlink rejected before writes; standalone preparer protects its metadata writes",
+      "passed": true
+    },
+    {
+      "check": "six profile dry-runs and mocked main execution still pass after integration guards",
+      "passed": true,
+      "real_training": false
+    }
+  ],
+  "actual_training_performed": false,
+  "remote_downloads_performed": false
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "task": "895",
+    "status": "ok",
+    "datasetId": "Task_000895_Pick_New_PaperTowelRoll_From_Basket_KJM_MCAP",
+    "storageMode": "archive_zip",
+    "files": [
+      {
+        "path": "dataset.zip",
+        "key": "rosbag/Task_000895_Pick_New_PaperTowelRoll_From_Basket_KJM_MCAP/dataset.zip",
+        "size": 1518403776,
+        "sha256": "cea13b4dcdc9a58a397d6c138bbb6d8462c6d80d2510984b43c09a5c573042f7",
+        "etag": "\"d4d952b1f61dc33f681bda4542ad09d2-23\""
+      }
+    ]
+  },
+  {
+    "task": "896",
+    "status": "ok",
+    "datasetId": "Task_000896_Pick_New_PaperTowelRoll_From_Basket_KJM_MCAP",
+    "storageMode": "archive_zip",
+    "files": [
+      {
+        "path": "dataset.zip",
+        "key": "rosbag/Task_000896_Pick_New_PaperTowelRoll_From_Basket_KJM_MCAP/dataset.zip",
+        "size": 1957671037,
+        "sha256": "0a3904d4b36514a2ba345b969fe180b6f92bfc78ceeb6e0507e41c0faf635854",
+        "etag": "\"f1f9a7bb2f1d082f1e0dae87e2374d63-30\""
+      }
+    ]
+  },
+  {
+    "task": "907",
+    "status": "ok",
+    "datasetId": "Task_000907_Pick_New_PaperTowelRoll_From_Basket_KJM_PTH_MCAP",
+    "storageMode": "archive_zip",
+    "files": [
+      {
+        "path": "dataset.zip",
+        "key": "rosbag/Task_000907_Pick_New_PaperTowelRoll_From_Basket_KJM_PTH_MCAP/dataset.zip",
+        "size": 2061431155,
+        "sha256": "5d07698cd23f7f63a3236d5c12fbf2be86822831c7bb64eb82e3ab8ca86f7784",
+        "etag": "\"458ce5af38f727a874b0ffc7195ff773-31\""
+      }
+    ]
+  },
+  {
+    "task": "912",
+    "status": "ok",
+    "datasetId": "Task_000912_Pick_New_PaperTowelRoll_From_Basket_KJM_PTH_MCAP",
+    "storageMode": "archive_zip",
+    "files": [
+      {
+        "path": "dataset.zip",
+        "key": "rosbag/Task_000912_Pick_New_PaperTowelRoll_From_Basket_KJM_PTH_MCAP/dataset.zip",
+        "size": 2091198096,
+        "sha256": "5606654b6e9d3b19f7533d1343768e333d551701e643e94cbf3b62b9160e081a",
+        "etag": "\"a0bd352d68083a2e7ca930b78051fde2-32\""
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "step": 8000,
+  "complete": true,
+  "weight_tensors": 1043,
+  "path_in_repo": "yw-floor-trial02-b32/checkpoint-8000",
+  "revision": "e72501c5c53b5d003a35b7cec182ebc1dbd1b164",
+  "repo_id": "RobotisSW/Task905-943-GR00T-YW-Attention",
+  "validation_loss": 0.01448560948483646
+}

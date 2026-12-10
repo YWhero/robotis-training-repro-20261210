@@ -1,0 +1,24 @@
+{
+  "steps": 35000,
+  "batch": 128,
+  "save_steps": 5000,
+  "validation_steps": 5000,
+  "retention": "one best and one latest; shared checkpoint when identical",
+  "vlm_sha256": "2680af55116bdcb578c00f009c6ce107d5e2b3f0f63c74126e06e868b1e51218",
+  "source_commit": "a58fb48d005d0a8a35d652a88f1d25239db66dc2",
+  "sources": {
+    "scripts/masked_sequence/action.py": "c2e885963f3c003501d8519c655f825fb3344f8c26ef96845d49a6348785dea3",
+    "scripts/masked_sequence/local_retention.py": "e74c7e0846c5fa964d15e84f5e9afc9d7fb6a5cbaa78372e9a5381c24d803da1",
+    "scripts/masked_sequence/common.py": "2ee8a8a5b92f9cbb28fcc59f365ec67d721d3136bb02806f51bf4a05c34e880e",
+    "scripts/train_task905_ttg.py": "67ad31c11cb61bab342b44b3e4e3fcd26ea85d1cd606ca0cbeb9fb4a57ca34b2",
+    "scripts/train_whitepad_latent_35k.sh": "02ef8a309a8dedc06def1e5762fdd78946e3b6d73f3552cd5714d10282b19df2",
+    "scripts/ttg_env.sh": "245b07f349b6f6ddb9229b1f2d17e222ad922412e17aff5193fe872d28938746",
+    "scripts/train_whitepad_latent_mi01_35k.sh": "cdfefcf245dbad80b1e77832508fd65af8dae0f377add1f41ebadacf104c8d00"
+  },
+  "validation": "action FM + 0.1 TTG Huber + 0.1 latent recovery NLL",
+  "retention_test": "improvement, regression, new best, regression passed",
+  "mi_weight": 0.1,
+  "initialization": "fresh original action weights; same frozen whitepad KL1000 VLM; not resume",
+  "prior_run": "Isaac-GR00T-robotis/outputs/whitepad_latent_35k_20261201",
+  "free_space_gib": 257.3937110900879
+}

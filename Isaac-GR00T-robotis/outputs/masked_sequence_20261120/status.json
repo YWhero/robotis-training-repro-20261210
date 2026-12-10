@@ -1,0 +1,18 @@
+{
+  "checkpoint_archive": {
+    "completed_at_utc": "2026-11-25T11:57:35.985287+00:00",
+    "repo_id": "RobotisSW/Task905-943-GR00T-TTG-Masked-20261120",
+    "revision": "1ff5f7a356ccf758b750f2cb9654c180b65e07e3",
+    "url": "https://huggingface.co/RobotisSW/Task905-943-GR00T-TTG-Masked-20261120"
+  },
+  "interrupted_stage": "stage2_vlm",
+  "last_complete_checkpoint_step": 700,
+  "last_recorded_step": 729,
+  "local_checkpoint_copies_removed": true,
+  "next_stage_started": false,
+  "signal": 2,
+  "state": "interrupted",
+  "stop_reason": "user_requested",
+  "stop_verified_at_kst": "2026-11-25T20:44:10.728080+09:00",
+  "time": 1795606952.2101505
+}

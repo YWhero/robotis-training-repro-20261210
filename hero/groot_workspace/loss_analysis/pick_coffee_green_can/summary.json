@@ -1,0 +1,25 @@
+{
+  "moving_average_window": 50,
+  "runs": [
+    {
+      "name": "pick_coffee_green_can",
+      "path": "/root/groot_workspace/checkpoints/Groot-n17-Pick-GreenCoffeeCan_WhiteShelf_Groot_1",
+      "state_file_count": 3,
+      "point_count": 8000,
+      "first_step": 10,
+      "last_step": 80000,
+      "first_loss": 1.551,
+      "latest_loss": 0.0033,
+      "minimum_loss": 0.0023,
+      "minimum_loss_step": 78090,
+      "recent_mean_loss": 0.003868,
+      "recent_median_loss": 0.00385,
+      "recent_smoothed_loss": 0.0038680000000000086,
+      "overall_improvement_percent": 99.58852114414101,
+      "loss_p95": 0.04550499999999993,
+      "latest_learning_rate": 1.0543990133937004e-05,
+      "maximum_grad_norm": 2.6318626403808594,
+      "non_finite_points": 0
+    }
+  ]
+}

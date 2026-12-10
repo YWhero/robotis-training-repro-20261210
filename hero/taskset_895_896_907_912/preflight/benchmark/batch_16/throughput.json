@@ -1,0 +1,17 @@
+{
+  "step": 8,
+  "micro_batch": 16,
+  "effective_batch": 16,
+  "step_seconds": [
+    0.30795376375317574,
+    0.2529802289791405,
+    0.25663686031475663,
+    0.25817996775731444,
+    0.2593422229401767,
+    0.2627393137663603
+  ],
+  "median_seconds_per_optimizer_step": 0.2587610953487456,
+  "samples_per_second": 61.8330973535105,
+  "peak_reserved_gib": 36.642578125,
+  "peak_allocated_gib": 35.720805168151855
+}

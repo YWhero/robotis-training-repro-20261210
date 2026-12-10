@@ -1,0 +1,10 @@
+{
+  "step": 120000,
+  "complete": true,
+  "weight_tensors": 1043,
+  "validation_loss": 0.020064732016719603,
+  "repo_id": "RobotisSW/Task905-943-GR00T-VisionKL-TTG-20261125",
+  "revision": "22fcf10df16b61a740a969eb9693d1a263199ec0",
+  "path_in_repo": "train/checkpoint-120000",
+  "local_removed": true
+}

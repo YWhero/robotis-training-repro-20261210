@@ -1,0 +1,147 @@
+{
+  "dataset": "/root/groot_workspace/datasets/Task_000462_dispose_all_waste_Intern_lerobot",
+  "model": "facebook/dinov2-small",
+  "input_size": 448,
+  "crop_margin": 0.25,
+  "method": "last-layer CLS attention; last-four-layer PCA; outside-bbox cosine-kmeans background prototypes plus Otsu",
+  "samples": [
+    {
+      "episode_index": 32,
+      "camera": "cam_left_head",
+      "frame": 127,
+      "bbox_xyxy": [
+        432.7835693359375,
+        433.20330810546875,
+        613.298583984375,
+        609.2987060546875
+      ],
+      "prompt": "general trash",
+      "score": 0.5653606653213501,
+      "phase": "object",
+      "label_member": "labels/chunk-000/episode_000032/sub_task_00_plastic_bottle_keyframe_linear_000000_000263/cam_left_head.json",
+      "video": "/root/groot_workspace/datasets/Task_000462_dispose_all_waste_Intern_lerobot/videos/chunk-000/observation.images.rgb.cam_left_head/episode_000032.mp4",
+      "output": "/root/grootn1.7_tune/artifacts/dinov2_bbox_eval_task000462_448/00_object_cam_left_head_ep000032_f000127.jpg",
+      "bbox_attention_mass": 0.506132960319519,
+      "mask_fill_ratio": 0.5454545617103577,
+      "foreground_separation": 0.38242870569229126,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "episode_index": 39,
+      "camera": "cam_left_wrist",
+      "frame": 54,
+      "bbox_xyxy": [
+        214.13137817382812,
+        278.8247375488281,
+        340.5330810546875,
+        402.07928466796875
+      ],
+      "prompt": "general trash",
+      "score": 0.4421253204345703,
+      "phase": "object",
+      "label_member": "labels/chunk-000/episode_000039/sub_task_00_plastic_bottle_keyframe_linear_000000_000262/cam_left_wrist.json",
+      "video": "/root/groot_workspace/datasets/Task_000462_dispose_all_waste_Intern_lerobot/videos/chunk-000/observation.images.rgb.cam_left_wrist/episode_000039.mp4",
+      "output": "/root/grootn1.7_tune/artifacts/dinov2_bbox_eval_task000462_448/01_object_cam_left_wrist_ep000039_f000054.jpg",
+      "bbox_attention_mass": 0.4162304699420929,
+      "mask_fill_ratio": 0.5909090638160706,
+      "foreground_separation": 0.4260895848274231,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "episode_index": 38,
+      "camera": "cam_right_wrist",
+      "frame": 100,
+      "bbox_xyxy": [
+        172.78387451171875,
+        334.60589599609375,
+        319.72760009765625,
+        638.8944091796875
+      ],
+      "prompt": "plastic bottle",
+      "score": 0.9623554348945618,
+      "phase": "object",
+      "label_member": "labels/chunk-000/episode_000038/sub_task_00_plastic_bottle_keyframe_linear_000000_000246/cam_right_wrist.json",
+      "video": "/root/groot_workspace/datasets/Task_000462_dispose_all_waste_Intern_lerobot/videos/chunk-000/observation.images.rgb.cam_right_wrist/episode_000038.mp4",
+      "output": "/root/grootn1.7_tune/artifacts/dinov2_bbox_eval_task000462_448/02_object_cam_right_wrist_ep000038_f000100.jpg",
+      "bbox_attention_mass": 0.6836782097816467,
+      "mask_fill_ratio": 0.7010489702224731,
+      "foreground_separation": 0.4822924733161926,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "episode_index": 38,
+      "camera": "cam_left_head",
+      "frame": 130,
+      "bbox_xyxy": [
+        442.1768493652344,
+        399.8788146972656,
+        655.4028930664062,
+        586.5697021484375
+      ],
+      "prompt": "bottle caught by a robot black gripper",
+      "score": 0.6385071277618408,
+      "phase": "interaction",
+      "label_member": "labels/chunk-000/episode_000038/sub_task_00_plastic_bottle_keyframe_linear_000000_000246/cam_left_head.json",
+      "video": "/root/groot_workspace/datasets/Task_000462_dispose_all_waste_Intern_lerobot/videos/chunk-000/observation.images.rgb.cam_left_head/episode_000038.mp4",
+      "output": "/root/grootn1.7_tune/artifacts/dinov2_bbox_eval_task000462_448/03_interaction_cam_left_head_ep000038_f000130.jpg",
+      "bbox_attention_mass": 0.42165130376815796,
+      "mask_fill_ratio": 0.5785123705863953,
+      "foreground_separation": 0.3942328095436096,
+      "foreground_threshold": 0.5234375
+    },
+    {
+      "episode_index": 34,
+      "camera": "cam_left_wrist",
+      "frame": 243,
+      "bbox_xyxy": [
+        113.30001068115234,
+        310.00872802734375,
+        360.6590576171875,
+        638.2574462890625
+      ],
+      "prompt": "black robot arm",
+      "score": 0.43765148520469666,
+      "phase": "interaction",
+      "label_member": "labels/chunk-000/episode_000034/sub_task_00_plastic_bottle_keyframe_linear_000000_000243/cam_left_wrist.json",
+      "video": "/root/groot_workspace/datasets/Task_000462_dispose_all_waste_Intern_lerobot/videos/chunk-000/observation.images.rgb.cam_left_wrist/episode_000034.mp4",
+      "output": "/root/grootn1.7_tune/artifacts/dinov2_bbox_eval_task000462_448/04_interaction_cam_left_wrist_ep000034_f000243.jpg",
+      "bbox_attention_mass": 0.7890825867652893,
+      "mask_fill_ratio": 0.4877622425556183,
+      "foreground_separation": 0.3425697088241577,
+      "foreground_threshold": 0.5078125
+    },
+    {
+      "episode_index": 35,
+      "camera": "cam_right_wrist",
+      "frame": 94,
+      "bbox_xyxy": [
+        78.60157012939453,
+        444.3358154296875,
+        399.98797607421875,
+        638.3869018554688
+      ],
+      "prompt": "black robot arm",
+      "score": 0.7251911759376526,
+      "phase": "interaction",
+      "label_member": "labels/chunk-000/episode_000035/sub_task_00_plastic_bottle_keyframe_linear_000000_000252/cam_right_wrist.json",
+      "video": "/root/groot_workspace/datasets/Task_000462_dispose_all_waste_Intern_lerobot/videos/chunk-000/observation.images.rgb.cam_right_wrist/episode_000035.mp4",
+      "output": "/root/grootn1.7_tune/artifacts/dinov2_bbox_eval_task000462_448/05_interaction_cam_right_wrist_ep000035_f000094.jpg",
+      "bbox_attention_mass": 0.6062942147254944,
+      "mask_fill_ratio": 0.45279720425605774,
+      "foreground_separation": 0.33249086141586304,
+      "foreground_threshold": 0.5390625
+    }
+  ],
+  "phase_means": {
+    "object": {
+      "bbox_attention_mass": 0.5353472133477529,
+      "mask_fill_ratio": 0.6124708652496338,
+      "foreground_separation": 0.430270254611969
+    },
+    "interaction": {
+      "bbox_attention_mass": 0.6056760350863138,
+      "mask_fill_ratio": 0.5063572724660238,
+      "foreground_separation": 0.35643112659454346
+    }
+  }
+}

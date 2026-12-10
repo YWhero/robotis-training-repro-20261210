@@ -1,0 +1,69 @@
+--- a/gr00t/model/gr00t_n1d7/image_augmentations.py
++++ b/gr00t/model/gr00t_n1d7/image_augmentations.py
+@@ -379,6 +379,8 @@
+     shortest_image_edge,
+     crop_fraction,
+     extra_augmentation_config: dict | None = None,
++    *,
++    letter_box_transform: bool = True,
+ ):
+     """
+     Build albumentations-based image transformations equivalent to the torchvision version.
+@@ -390,6 +392,7 @@
+         color_jitter_params: Dictionary with color jitter parameters (brightness, contrast, saturation, hue)
+         shortest_image_edge: Shortest edge size for resizing
+         crop_fraction: Fraction of image to crop
++        letter_box_transform: Pad to square when true, resize directly when false.
+         extra_augmentation_config: Optional dict for additional augmentations. Supported keys:
+             - "background_noise_transforms": list of dicts, each with:
+                 - "target_mask_values": list of int (e.g., [0])
+@@ -415,10 +418,16 @@
+ 
+     extra_augmentation_config = extra_augmentation_config or {}
+ 
++    def square_image():
++        # Start replay with the same spatial shape for every camera.
++        if letter_box_transform:
++            return LetterBoxPad()
++        return A.Resize(height=max_size, width=max_size, interpolation=cv2.INTER_AREA)
++
+     # Training transforms (using ReplayCompose for consistent augmentation across views)
+     # Use SmallestMaxSize to preserve aspect ratios, with INTER_AREA for antialiasing
+     train_transform_list = [
+-        LetterBoxPad(),
++        square_image(),
+         A.SmallestMaxSize(max_size=max_size, interpolation=cv2.INTER_AREA),
+         FractionalRandomCrop(crop_fraction=fraction_to_use),
+         A.SmallestMaxSize(max_size=max_size, interpolation=cv2.INTER_AREA),
+@@ -479,7 +488,7 @@
+     # Use SmallestMaxSize to preserve aspect ratios, with INTER_AREA for antialiasing
+     eval_transform = A.Compose(
+         [
+-            LetterBoxPad(),
++            square_image(),
+             A.SmallestMaxSize(max_size=max_size, interpolation=cv2.INTER_AREA),
+             FractionalCenterCrop(crop_fraction=fraction_to_use),
+             A.SmallestMaxSize(max_size=max_size, interpolation=cv2.INTER_AREA),
+--- a/gr00t/model/gr00t_n1d7/processing_gr00t_n1d7.py
++++ b/gr00t/model/gr00t_n1d7/processing_gr00t_n1d7.py
+@@ -243,9 +243,12 @@
+                     shortest_image_edge,
+                     crop_fraction,
+                     extra_augmentation_config=self.extra_augmentation_config,
++                    letter_box_transform=self.letter_box_transform,
+                 )
+             )
+         else:
++            if not self.letter_box_transform:
++                raise ValueError("Disabling letterbox requires the Albumentations image pipeline")
+             self.train_image_transform, self.eval_image_transform = build_image_transformations(
+                 image_target_size,
+                 image_crop_size,
+@@ -807,6 +810,7 @@
+                 "model_name",
+                 "model_type",
+                 "max_action_horizon",
++                "letter_box_transform",
+                 "max_state_dim",
+                 "max_action_dim",
+             ]

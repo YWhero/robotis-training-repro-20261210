@@ -1,0 +1,4864 @@
+{
+  "sources": [
+    906,
+    907,
+    912
+  ],
+  "source_episodes": {
+    "906": 99,
+    "907": 100,
+    "912": 99
+  },
+  "excluded_recordings": [],
+  "duplicate_recordings": [],
+  "seed": 42,
+  "validation_fraction": 0.1,
+  "split_unit": "whole recording, source-stratified after exact numeric/three-view deduplication",
+  "normalization": "training partition only",
+  "action_fps": 15,
+  "action_chunk": 24,
+  "unified_task_instruction": "Pick up a paper towel roll from the basket using the right gripper, then retreat while holding the roll.",
+  "language": "one full-task prompt throughout every recording, no subtask conditioning",
+  "safe_start_rule": "24 consecutive targets within one full original episode, without padding",
+  "ordered_cameras": [
+    "cam_left_head",
+    "cam_left_wrist",
+    "cam_right_wrist"
+  ],
+  "state_dim": 8,
+  "action_dim": 8,
+  "left_arm_joint_range": [
+    2.396106719970703e-05,
+    2.396106719970703e-05,
+    5.9917569160461426e-05,
+    2.384185791015625e-05,
+    4.793703556060791e-05,
+    1.1984258890151978e-05,
+    5.173683166503906e-05,
+    0.003067961661145091
+  ],
+  "source_archives": [
+    {
+      "dataset_id": "Task_000906_Pick_New_PaperTowelRoll_From_Basket_KJM_PTH_lerobot",
+      "archive_sha256": "86880a20fab7ae03b83f7c13896902b09686bf840f1e9895d87588635ad016a6",
+      "archive_bytes": 677002568,
+      "expanded_bytes": 676880902,
+      "member_count": 604,
+      "relative_destination": "data/taskset_906_907_912/raw/Task_000906_Pick_New_PaperTowelRoll_From_Basket_KJM_PTH_lerobot"
+    },
+    {
+      "dataset_id": "Task_000907_Pick_New_PaperTowelRoll_From_Basket_KJM_PTH_lerobot",
+      "archive_sha256": "a0073d022ec6dbdb65b3880668ec4dfd39c880a176e7ec3418d989ce02106f5b",
+      "archive_bytes": 659676549,
+      "expanded_bytes": 659553687,
+      "member_count": 610,
+      "relative_destination": "data/taskset_906_907_912/raw/Task_000907_Pick_New_PaperTowelRoll_From_Basket_KJM_PTH_lerobot"
+    },
+    {
+      "dataset_id": "Task_000912_Pick_New_PaperTowelRoll_From_Basket_KJM_PTH_lerobot",
+      "archive_sha256": "fb052cad1b5786cadecd3c47d5a89ee10e45d27d3199c509a1f63c747a2dc10f",
+      "archive_bytes": 625797111,
+      "expanded_bytes": 625675339,
+      "member_count": 605,
+      "relative_destination": "data/taskset_906_907_912/raw/Task_000912_Pick_New_PaperTowelRoll_From_Basket_KJM_PTH_lerobot"
+    }
+  ],
+  "splits": {
+    "train": {
+      "episodes": 268,
+      "frames": 49126,
+      "source_counts": {
+        "906": 89,
+        "907": 90,
+        "912": 89
+      },
+      "episode_map": [
+        {
+          "task": "906",
+          "source_episode": 0,
+          "source_index": 0,
+          "length": 223,
+          "numeric_sha256": "fe16b1fc0e04b2ae85d9cc68f71f7d934a84e15fd31c29e09bd79f38b833ab2b",
+          "videos_sha256": "a3048f89b1cadf63c2b2cf6c61c4462cfcf8a3a6ebe5b5067e44bb3b27f50897",
+          "former_subtask_boundaries": [],
+          "episode_index": 0
+        },
+        {
+          "task": "906",
+          "source_episode": 1,
+          "source_index": 1,
+          "length": 230,
+          "numeric_sha256": "932aedfb51290c314cb5c45ec5d32d5162714a2059fd94dacb1f1ad0596a213f",
+          "videos_sha256": "7f335b7ce2d5a77d282c85d3072a1101bf971017a37ea7736a8214688b0ea815",
+          "former_subtask_boundaries": [],
+          "episode_index": 1
+        },
+        {
+          "task": "906",
+          "source_episode": 2,
+          "source_index": 2,
+          "length": 208,
+          "numeric_sha256": "3a344511bd891fea9cf54d0a11885420f955d2c711dc36f10ef4aa4427133994",
+          "videos_sha256": "f7dc8bcbc1be1a85966b84dc0fc3eb35f63c2e1a6754302d959f562e29740ed0",
+          "former_subtask_boundaries": [],
+          "episode_index": 2
+        },
+        {
+          "task": "906",
+          "source_episode": 3,
+          "source_index": 3,
+          "length": 244,
+          "numeric_sha256": "b7774ac89a727639dca4b7594cd147a5de31241cfd2cf6de0b1dc6a1ba450b8d",
+          "videos_sha256": "62f286c63f87e7c9a52feaf491abd845b7835d4acb3a6d2a1a4f9ed2edbc6fde",
+          "former_subtask_boundaries": [],
+          "episode_index": 3
+        },
+        {
+          "task": "906",
+          "source_episode": 4,
+          "source_index": 4,
+          "length": 238,
+          "numeric_sha256": "b046d505b9d5a3edc70093402d734bc773e5ccf8fb0fc6e66c0aed02bf8c9918",
+          "videos_sha256": "3afec6ead8ff0ba3c0363856b2d41ec1563a79dcedc26a710d73a0e65b7efaef",
+          "former_subtask_boundaries": [],
+          "episode_index": 4
+        },
+        {
+          "task": "906",
+          "source_episode": 5,
+          "source_index": 5,
+          "length": 224,
+          "numeric_sha256": "87b5b69f64a29b11b0448dd83db67b939657e1f9c46b222cb33ba2b6829ba449",
+          "videos_sha256": "1568da75999ea4d3563ec944b4f2244c2a70f97a532ec83d12634135378a74cd",
+          "former_subtask_boundaries": [],
+          "episode_index": 5
+        },
+        {
+          "task": "906",
+          "source_episode": 6,
+          "source_index": 6,
+          "length": 227,
+          "numeric_sha256": "09b792b74ffdda34082d07019f583d34b12640af6c59d432d593f4c95b11a57d",
+          "videos_sha256": "209cd3afb735050e7dbdc0d163a2d765c3a288a796731f74483bf1da4a5d0f98",
+          "former_subtask_boundaries": [],
+          "episode_index": 6
+        },
+        {
+          "task": "906",
+          "source_episode": 7,
+          "source_index": 7,
+          "length": 202,
+          "numeric_sha256": "e6071e11b38ab166f2a780362009eb8a05d4f8c56a2ca98b73c9ec326555d262",
+          "videos_sha256": "737fd12c5da2bde007e4b574e23c98a145a53591df6cc4dc9ef8298b50882001",
+          "former_subtask_boundaries": [],
+          "episode_index": 7
+        },
+        {
+          "task": "906",
+          "source_episode": 8,
+          "source_index": 8,
+          "length": 200,
+          "numeric_sha256": "48d82a125904f7ec5e7ccd9cc350965be535852d5a51aeb62e7626f713303671",
+          "videos_sha256": "e6a41c696f12bd661cbe6da02a72daa79d5dc768496991c7c5009484130aae64",
+          "former_subtask_boundaries": [],
+          "episode_index": 8
+        },
+        {
+          "task": "906",
+          "source_episode": 9,
+          "source_index": 9,
+          "length": 283,
+          "numeric_sha256": "93f2467205cab5b519c8bb1b6615c1ba06f0df275a9b93d1895733dc4855b020",
+          "videos_sha256": "7a3139b61306e69debfc92d204e8fd578b0259985f4d5410ade15673345eace7",
+          "former_subtask_boundaries": [],
+          "episode_index": 9
+        },
+        {
+          "task": "906",
+          "source_episode": 10,
+          "source_index": 10,
+          "length": 251,
+          "numeric_sha256": "66ec9b2630c14554602cb72307b58b002386f3920b868ecbfcaae5469de3b6d9",
+          "videos_sha256": "129931eca3bde11840528a42e96ff5ba15854a15c35e98e84359fb499f3e183f",
+          "former_subtask_boundaries": [],
+          "episode_index": 10
+        },
+        {
+          "task": "906",
+          "source_episode": 11,
+          "source_index": 11,
+          "length": 219,
+          "numeric_sha256": "513d58603846dcf8a088d3c5a34a6b4d28fab5ea6bc6fbaa0ecb01635447a80b",
+          "videos_sha256": "a1adab7dda422dac9b3a3d47ab24d77470fc9affd53a73ddba84b5cffdfeb974",
+          "former_subtask_boundaries": [],
+          "episode_index": 11
+        },
+        {
+          "task": "906",
+          "source_episode": 12,
+          "source_index": 12,
+          "length": 250,
+          "numeric_sha256": "ebdbfd2c80fb2126ce298a7ac2d18eb514aa2053bed1a0f1e5602625cc14b13e",
+          "videos_sha256": "120840e7374ff2eca6d2cdb147a247ea258ad4d5cb168e836611778418f911a7",
+          "former_subtask_boundaries": [],
+          "episode_index": 12
+        },
+        {
+          "task": "906",
+          "source_episode": 13,
+          "source_index": 13,
+          "length": 272,
+          "numeric_sha256": "da4fa9a674bb57d7fc1e7abc6a12b443185e4cc330a10e93e84450017851eb45",
+          "videos_sha256": "7f44fc75dfe93d9c1c5cb89b2d3d6ef55aa64abc49060cc51aa26c26dc0e94dc",
+          "former_subtask_boundaries": [],
+          "episode_index": 13
+        },
+        {
+          "task": "906",
+          "source_episode": 14,
+          "source_index": 14,
+          "length": 239,
+          "numeric_sha256": "a231c1139b9a7bb88fb2e0c521057241911e4afd01d5ef2d8ab3a104ee06e5fa",
+          "videos_sha256": "74866c32b12fb0f24b754fb8c3cd5f184255499971bff800a4825c121df6f836",
+          "former_subtask_boundaries": [],
+          "episode_index": 14
+        },
+        {
+          "task": "906",
+          "source_episode": 15,
+          "source_index": 15,
+          "length": 243,
+          "numeric_sha256": "9cc32dcf9c3fa6708e6ade876b083944ed75f8017a3cc1cd863ca360c89c564d",
+          "videos_sha256": "64ee9e87637580750016d17e6c55f3b603c1d8cda23f179ad3de2b6c80b5ee9f",
+          "former_subtask_boundaries": [],
+          "episode_index": 15
+        },
+        {
+          "task": "906",
+          "source_episode": 16,
+          "source_index": 16,
+          "length": 210,
+          "numeric_sha256": "f9e428b249cd114328fcbf346497fad58aa9211f9f5d43a6fc2f7fc6428736a8",
+          "videos_sha256": "544bfb334f0267ff6aff5042a7f1499a6246b06e84d47a6cf560962f7a95687d",
+          "former_subtask_boundaries": [],
+          "episode_index": 16
+        },
+        {
+          "task": "906",
+          "source_episode": 17,
+          "source_index": 17,
+          "length": 220,
+          "numeric_sha256": "4489e7fc7b72240c18c09cc6f13e8b747b8ac45e1b89e0ad9b117ae68b617b8a",
+          "videos_sha256": "72f5dad3eba5bd72a157d842a63e74ff206fe37f8a760105147cc8c555d28cf0",
+          "former_subtask_boundaries": [],
+          "episode_index": 17
+        },
+        {
+          "task": "906",
+          "source_episode": 19,
+          "source_index": 19,
+          "length": 206,
+          "numeric_sha256": "d512dfee155329d99ca869ee68882d78fbde93d363099b15d4ca3dc3c6369e2e",
+          "videos_sha256": "db09f89234e9082f8ea37e477b428c82da4feaa39ec161eaca2da2db8c264189",
+          "former_subtask_boundaries": [],
+          "episode_index": 18
+        },
+        {
+          "task": "906",
+          "source_episode": 20,
+          "source_index": 20,
+          "length": 229,
+          "numeric_sha256": "8d6cb20d59fa10b22988302eb2094aa68db55aa191c3b9eacc454523d62fb595",
+          "videos_sha256": "be547d533f194001271a0ad6249551b1feaf35895084e33d72041cb6d6eea82b",
+          "former_subtask_boundaries": [],
+          "episode_index": 19
+        },
+        {
+          "task": "906",
+          "source_episode": 22,
+          "source_index": 22,
+          "length": 236,
+          "numeric_sha256": "14cf5d05864ff1f0e4e29924ae240d515188b8c8f262761b45461f33413fb48e",
+          "videos_sha256": "5e52fc4e6b22b822ff656be2f30c9c717da5e1b7d31cfa44b768591578db3590",
+          "former_subtask_boundaries": [],
+          "episode_index": 20
+        },
+        {
+          "task": "906",
+          "source_episode": 23,
+          "source_index": 23,
+          "length": 224,
+          "numeric_sha256": "81837e25d9e8051199e468d58ec72d7b94ea6244c539f7637cc5778faa929e8e",
+          "videos_sha256": "642ca0a8a06fa1082820eb18e131aa41b8a0a4a79f70daef6143392be29e1d7f",
+          "former_subtask_boundaries": [],
+          "episode_index": 21
+        },
+        {
+          "task": "906",
+          "source_episode": 24,
+          "source_index": 24,
+          "length": 225,
+          "numeric_sha256": "2aec321fb822c7ad3257042efbff86997398e640005af8190b6bd1c98f8a5b81",
+          "videos_sha256": "e6656765b85cb9113d73a11a9b2d6442710a88ddf744e36b11f9bf1cea42f55f",
+          "former_subtask_boundaries": [],
+          "episode_index": 22
+        },
+        {
+          "task": "906",
+          "source_episode": 25,
+          "source_index": 25,
+          "length": 234,
+          "numeric_sha256": "b43c5ab1b777863b84a599036df83fc9cec914ace93b565885038b80b80b2467",
+          "videos_sha256": "725e14fc5874ec7a7ed4c6978819c5eb18f14ae2717040623c473e5a8fa53123",
+          "former_subtask_boundaries": [],
+          "episode_index": 23
+        },
+        {
+          "task": "906",
+          "source_episode": 26,
+          "source_index": 26,
+          "length": 222,
+          "numeric_sha256": "15d74bcdd8f19d5a98ad1c3e540d73804f66bd7d265e021f5a73219983cc6503",
+          "videos_sha256": "15e46cb7821b59d12b5a36e17f910b6beefd257531fd97f452abb88016ecba82",
+          "former_subtask_boundaries": [],
+          "episode_index": 24
+        },
+        {
+          "task": "906",
+          "source_episode": 28,
+          "source_index": 28,
+          "length": 225,
+          "numeric_sha256": "484fb2ea98940c127862383449a9a2d8648c3fcd20123eeed4f7a6e185861f09",
+          "videos_sha256": "06d624ec41d74a72b3304084374ad330d7c5ac302a2e84d748f40ada8b18a1aa",
+          "former_subtask_boundaries": [],
+          "episode_index": 25
+        },
+        {
+          "task": "906",
+          "source_episode": 29,
+          "source_index": 29,
+          "length": 213,
+          "numeric_sha256": "7445c966c3a1ac4210b293317f9b1db122a0245391762d9ca7e36da17e1d9493",
+          "videos_sha256": "10ee6f206e1262ddd9ded76c50eea2170b4295fa468a6499da48fdb111c5fb0f",
+          "former_subtask_boundaries": [],
+          "episode_index": 26
+        },
+        {
+          "task": "906",
+          "source_episode": 30,
+          "source_index": 30,
+          "length": 212,
+          "numeric_sha256": "483a85922cb96e25153aa58330fee79b76218d61b4e83f610c06dc593a2d390d",
+          "videos_sha256": "e17d61befd691071df4bc622983804c10cbb0bcb492ecbe87dfd889933ff435b",
+          "former_subtask_boundaries": [],
+          "episode_index": 27
+        },
+        {
+          "task": "906",
+          "source_episode": 31,
+          "source_index": 31,
+          "length": 211,
+          "numeric_sha256": "0b7b1d26282a2cac5ca577bbc649a2d4cca5ebf74c98287022b80800d4bdb0bd",
+          "videos_sha256": "818e1c2a08ce24ea437c517b29c3bb6c6b4cc2659c874641dc82bf06f259d328",
+          "former_subtask_boundaries": [],
+          "episode_index": 28
+        },
+        {
+          "task": "906",
+          "source_episode": 32,
+          "source_index": 32,
+          "length": 197,
+          "numeric_sha256": "2f5c7c306e5963b8271d0106b3763e6bf083877f90b33892e42f337548bc25ac",
+          "videos_sha256": "6accdc8daa981eb2f8f7b3fe57eec5d7314497c11c72d28aea0418066da1e2e9",
+          "former_subtask_boundaries": [],
+          "episode_index": 29
+        },
+        {
+          "task": "906",
+          "source_episode": 34,
+          "source_index": 34,
+          "length": 198,
+          "numeric_sha256": "622fbec58c6f99bc7ad3839ce73226dca857884df0edb8700434231c5c40addc",
+          "videos_sha256": "d122597c7a29fbd861d59ca8bef03b5e27a2d1f3274d6bbef836c6811a831ea8",
+          "former_subtask_boundaries": [],
+          "episode_index": 30
+        },
+        {
+          "task": "906",
+          "source_episode": 35,
+          "source_index": 35,
+          "length": 204,
+          "numeric_sha256": "4dfb0e2b7b9228f4dd993c14c2145730e273e4972636d34871925ea54160e0e0",
+          "videos_sha256": "f1b93204ea68803eb5ba841bfba79b7c881b9235955010287b3d41bede6f45af",
+          "former_subtask_boundaries": [],
+          "episode_index": 31
+        },
+        {
+          "task": "906",
+          "source_episode": 36,
+          "source_index": 36,
+          "length": 212,
+          "numeric_sha256": "c26796590561dda0ed549a6725073cd58458751752c5d77e70fbaffd93303cfa",
+          "videos_sha256": "0161c0347b44b897fd331abcad42ea6d0214c3b555aa47b80cb1c2cf9d074a1d",
+          "former_subtask_boundaries": [],
+          "episode_index": 32
+        },
+        {
+          "task": "906",
+          "source_episode": 37,
+          "source_index": 37,
+          "length": 222,
+          "numeric_sha256": "8ac717f7cd1b9d68cdb8b9dd52050a880f4202194a831b2e13f959ea6fc7cb17",
+          "videos_sha256": "f83416e4c4b27de6767a1dee956fe47959fffa17bb09ba173024972dcf4593e1",
+          "former_subtask_boundaries": [],
+          "episode_index": 33
+        },
+        {
+          "task": "906",
+          "source_episode": 38,
+          "source_index": 38,
+          "length": 200,
+          "numeric_sha256": "2646d76e62e1fd2559ef5a0a91b2e69abf9704dcbfbd8034ebd5f54982fa0696",
+          "videos_sha256": "a77304d993ea70782a94cc36c4975364a69a55a8c723420d5440a44e3bef3456",
+          "former_subtask_boundaries": [],
+          "episode_index": 34
+        },
+        {
+          "task": "906",
+          "source_episode": 41,
+          "source_index": 41,
+          "length": 229,
+          "numeric_sha256": "c78c36d2e8d8ebcab96dee18b3e889c9e5bc7f94100cc528ca0b408aab1f0058",
+          "videos_sha256": "63fa6561fa7a48cfe58e4f56fc48f8ebd51866f2520cf66609d8b7bbe16051d0",
+          "former_subtask_boundaries": [],
+          "episode_index": 35
+        },
+        {
+          "task": "906",
+          "source_episode": 42,
+          "source_index": 42,
+          "length": 233,
+          "numeric_sha256": "30c0f4a1160207d002a40272971865cd55914e3d10c71d00bb9e30fdab0034dc",
+          "videos_sha256": "b880c61779535cfeb4a825f07de39a742c61b28ef05282481d687890e476360f",
+          "former_subtask_boundaries": [],
+          "episode_index": 36
+        },
+        {
+          "task": "906",
+          "source_episode": 43,
+          "source_index": 43,
+          "length": 217,
+          "numeric_sha256": "6842170f33b5d1e4380a48cdbed84ca08271395a3d1eb9ba76f1f8b2704e247a",
+          "videos_sha256": "e0e75c4387ddda35aa6b5457e461f799d3dd2e6fadc80098cc18cc5e4f31693d",
+          "former_subtask_boundaries": [],
+          "episode_index": 37
+        },
+        {
+          "task": "906",
+          "source_episode": 44,
+          "source_index": 44,
+          "length": 222,
+          "numeric_sha256": "c69d66f406670b7380c927c52bcb3c523a67a822e44a0de5adb3aaa0f7ddc8e5",
+          "videos_sha256": "3c35b6e7970138e3c64f0a50cffa146a0aff68dddc95580ddcaab279c4d1e9d1",
+          "former_subtask_boundaries": [],
+          "episode_index": 38
+        },
+        {
+          "task": "906",
+          "source_episode": 45,
+          "source_index": 45,
+          "length": 214,
+          "numeric_sha256": "36b49c8f1024d4fc053bb81586b75568e827178e8745a468f0df726d36bbea4e",
+          "videos_sha256": "e816537f1406f8f0b016416f21756ae6e9a23735e8c7d04b719e59ce6363a44b",
+          "former_subtask_boundaries": [],
+          "episode_index": 39
+        },
+        {
+          "task": "906",
+          "source_episode": 46,
+          "source_index": 46,
+          "length": 219,
+          "numeric_sha256": "85b66656dd99c2bfd30ea2d68916bbf6d0e3f5c546e475fee0a0676114e8d39f",
+          "videos_sha256": "eced0bf5d37ccb750eb36e686e1303480f868188afd2023c1e52ce595826acee",
+          "former_subtask_boundaries": [],
+          "episode_index": 40
+        },
+        {
+          "task": "906",
+          "source_episode": 47,
+          "source_index": 47,
+          "length": 226,
+          "numeric_sha256": "077b976ce9b5bd71efe769c39911ebf2b0dbc332e81594659e38741e300ef18f",
+          "videos_sha256": "ddba2a04d71e06c6f52f97cdf4e30982e0e508f35cf173102a56424d03872c92",
+          "former_subtask_boundaries": [],
+          "episode_index": 41
+        },
+        {
+          "task": "906",
+          "source_episode": 48,
+          "source_index": 48,
+          "length": 203,
+          "numeric_sha256": "a780e56de8efd51fa39eccd7a332935993218684890ae0ab55a39cbbe4616608",
+          "videos_sha256": "4425e55c21317b0f89860a2c7a76600791dbbd8659e1012e22b827712bfcfded",
+          "former_subtask_boundaries": [],
+          "episode_index": 42
+        },
+        {
+          "task": "906",
+          "source_episode": 49,
+          "source_index": 49,
+          "length": 143,
+          "numeric_sha256": "f766d542232d37456216395367d5f9fcb91f7fa63116286346093c92dfd3b8cd",
+          "videos_sha256": "0981bdaf9ad4644f12a51b49eedd0089c064e25da6d53e770faaf560440ab9ba",
+          "former_subtask_boundaries": [],
+          "episode_index": 43
+        },
+        {
+          "task": "906",
+          "source_episode": 50,
+          "source_index": 50,
+          "length": 168,
+          "numeric_sha256": "3c2c30068f5cacb3ba8ec41eb70934b1c060110e58e0ce3f3d64e6ec2dbe5e3d",
+          "videos_sha256": "2f19a7b17e017eff01ddd9ef02233bd942ee2b487566cc077a9f341919d6aa6d",
+          "former_subtask_boundaries": [],
+          "episode_index": 44
+        },
+        {
+          "task": "906",
+          "source_episode": 52,
+          "source_index": 52,
+          "length": 137,
+          "numeric_sha256": "b987061440b1cc856e884b755694e97335356857b78b04f672e9766ffcd2fd18",
+          "videos_sha256": "7b1728cbf9ebcfcc0ba7d008c2c1dabfb457edc028482451935b002f9dd66c3d",
+          "former_subtask_boundaries": [],
+          "episode_index": 45
+        },
+        {
+          "task": "906",
+          "source_episode": 53,
+          "source_index": 53,
+          "length": 132,
+          "numeric_sha256": "376f0a7432eaebf786614e667fd5e743bf2b6984c2c89bc6ee08e805a0f13f2f",
+          "videos_sha256": "554a356093a621a87903ec8f2147f543790945faf5284bc9c38fc2d1e34c2960",
+          "former_subtask_boundaries": [],
+          "episode_index": 46
+        },
+        {
+          "task": "906",
+          "source_episode": 54,
+          "source_index": 54,
+          "length": 134,
+          "numeric_sha256": "02a10894eb822699405a8ae395b9c67d0d83b85f839eb3ddca04fede73d41f0a",
+          "videos_sha256": "697de301872b1bc99336f912732ecdc55ce815e6728fde31740e56acb4428d2b",
+          "former_subtask_boundaries": [],
+          "episode_index": 47
+        },
+        {
+          "task": "906",
+          "source_episode": 55,
+          "source_index": 55,
+          "length": 135,
+          "numeric_sha256": "d609ac9e1b61da4428fbe7c7c207b943f1eeb3390b75705b90f6557366f9ed18",
+          "videos_sha256": "1f8e57e6428bfce35df8633f32878419e91721b634c764220d595a4f865bd494",
+          "former_subtask_boundaries": [],
+          "episode_index": 48
+        },
+        {
+          "task": "906",
+          "source_episode": 56,
+          "source_index": 56,
+          "length": 139,
+          "numeric_sha256": "4e3385f1ab04a781933e30657b232887987c54aad73453cbdaada5f24f9a6c50",
+          "videos_sha256": "978d425c6dc36196b16e00389c6fd12ae45d60a715681b4df6b2f05dd9a13950",
+          "former_subtask_boundaries": [],
+          "episode_index": 49
+        },
+        {
+          "task": "906",
+          "source_episode": 58,
+          "source_index": 58,
+          "length": 136,
+          "numeric_sha256": "c2317ca789e847936cf48d6237e249a8016e254fb40fd427075d25d32af42067",
+          "videos_sha256": "1734951f3d3d5c88fdc1295078c47dc1a601162f378604761206ab1646d914c1",
+          "former_subtask_boundaries": [],
+          "episode_index": 50
+        },
+        {
+          "task": "906",
+          "source_episode": 59,
+          "source_index": 59,
+          "length": 121,
+          "numeric_sha256": "90281588cd41829a71be70e19e0a0a7872214b99eb7cd0f61f34a97882b1fcef",
+          "videos_sha256": "ff58ed3c1c08f9562ba889adc432104fe5c387d0249e8b1aac265462412c1521",
+          "former_subtask_boundaries": [],
+          "episode_index": 51
+        },
+        {
+          "task": "906",
+          "source_episode": 60,
+          "source_index": 60,
+          "length": 133,
+          "numeric_sha256": "ec497d2c4b2d334a4f18fbe9704a9d019f6c59a7e4160d65ae2be97c2db4c31e",
+          "videos_sha256": "eeaee2beb21642107eb770820525cc89529ea209d2a5129b437bca5c67ace066",
+          "former_subtask_boundaries": [],
+          "episode_index": 52
+        },
+        {
+          "task": "906",
+          "source_episode": 61,
+          "source_index": 61,
+          "length": 133,
+          "numeric_sha256": "431908b351d91062c52250b9df0f6f0c849b1d3b9bfc76dc760bbcce71b9991c",
+          "videos_sha256": "94af64d8c756a8c321ea5bf7241588f77f0547103ab01760bd9a16915e631d25",
+          "former_subtask_boundaries": [],
+          "episode_index": 53
+        },
+        {
+          "task": "906",
+          "source_episode": 62,
+          "source_index": 62,
+          "length": 128,
+          "numeric_sha256": "79dd4197e5107dd1099fc7fe0d798eecc5dec0c8088e0acfd437163772c3619b",
+          "videos_sha256": "56a3e72987bd8296cb6d29ce8a5a4414c5b6f429b60069303394f22c56581274",
+          "former_subtask_boundaries": [],
+          "episode_index": 54
+        },
+        {
+          "task": "906",
+          "source_episode": 63,
+          "source_index": 63,
+          "length": 145,
+          "numeric_sha256": "849fb566854dd9167b3ae2f5def9cabe386eab7353466ace48b562f837d5cead",
+          "videos_sha256": "10632de7944b201ba4b3b2fe6031bdd0bfdedd389fa3e693b83843861be4202e",
+          "former_subtask_boundaries": [],
+          "episode_index": 55
+        },
+        {
+          "task": "906",
+          "source_episode": 64,
+          "source_index": 64,
+          "length": 145,
+          "numeric_sha256": "b90e9059944b8d04c00a068358f38fe3fd57cfcfbc9dbad44b843942f6709de2",
+          "videos_sha256": "cb8e2b2215c6a555b11aa3f5373cf62f98d078cd71e7a5be9637a850b42da20e",
+          "former_subtask_boundaries": [],
+          "episode_index": 56
+        },
+        {
+          "task": "906",
+          "source_episode": 65,
+          "source_index": 65,
+          "length": 128,
+          "numeric_sha256": "d3a156599024146a1a136bf7744fba3158e4f09efbcc20075e66bfdd128c7e9e",
+          "videos_sha256": "7eab68a46aab7849cc1a477e474ccd63cdeb7d2e8bfa5cde76b1c029ee66cb20",
+          "former_subtask_boundaries": [],
+          "episode_index": 57
+        },
+        {
+          "task": "906",
+          "source_episode": 66,
+          "source_index": 66,
+          "length": 151,
+          "numeric_sha256": "1295d0e5e88da28ba9d3204767f4ba1eb95fd0fd315b826380fbed622332577f",
+          "videos_sha256": "f3de556f4facb2fae3b9d943ef5934e1b452c389f2d4cbd4fc1617b2284e912e",
+          "former_subtask_boundaries": [],
+          "episode_index": 58
+        },
+        {
+          "task": "906",
+          "source_episode": 67,
+          "source_index": 67,
+          "length": 142,
+          "numeric_sha256": "57e099224c871546a301ca8318ca33df0a14723240c142a00e676daaedaf768d",
+          "videos_sha256": "f20be3a3200ed175673053ebc2f2bd6da20cdd251639a3270ef327ad4de9eeb3",
+          "former_subtask_boundaries": [],
+          "episode_index": 59
+        },
+        {
+          "task": "906",
+          "source_episode": 68,
+          "source_index": 68,
+          "length": 145,
+          "numeric_sha256": "652bd2f0fdd90fd14c510df6e11844d81d7c3326de34a9bf9ef02fa9de683d83",
+          "videos_sha256": "f0f4ace92914095a2f88dddb15ff7edf2a5481acf3acf9d7c279794403b38d56",
+          "former_subtask_boundaries": [],
+          "episode_index": 60
+        },
+        {
+          "task": "906",
+          "source_episode": 69,
+          "source_index": 69,
+          "length": 128,
+          "numeric_sha256": "1b606447ccfc3a789cc7acfbdab97e617271abbeb03e2eb33f04cc5aa411b76b",
+          "videos_sha256": "119e11068ecadcf1d5a45f5a50b98fed8d65947137c3ff2bd97cdccc4a7b20c8",
+          "former_subtask_boundaries": [],
+          "episode_index": 61
+        },
+        {
+          "task": "906",
+          "source_episode": 70,
+          "source_index": 70,
+          "length": 155,
+          "numeric_sha256": "6765430f817788387415a5d82028211d7855d16062277c6914e31251c0173550",
+          "videos_sha256": "4df143b24d2ef090c04e946837428291da30564965b802228854d8b1bb6a1ea3",
+          "former_subtask_boundaries": [],
+          "episode_index": 62
+        },
+        {
+          "task": "906",
+          "source_episode": 71,
+          "source_index": 71,
+          "length": 126,
+          "numeric_sha256": "ef9b3aecad7303205dbe58f55414570ebc681f5b9fb16fbfbbf63e455c4b8090",
+          "videos_sha256": "a38ab01d9770ae1b64d6748046b591618fd6fbd970718790b94614aacb218c6f",
+          "former_subtask_boundaries": [],
+          "episode_index": 63
+        },
+        {
+          "task": "906",
+          "source_episode": 72,
+          "source_index": 72,
+          "length": 135,
+          "numeric_sha256": "93eb4f1df8d412397fd38233cf6c124e88ab35723170079c58856c4070c7d7cf",
+          "videos_sha256": "3e152398c791da6a5f0aa71bf7e9f434cd060dc03b212fb7ab7d3945674c5b7c",
+          "former_subtask_boundaries": [],
+          "episode_index": 64
+        },
+        {
+          "task": "906",
+          "source_episode": 73,
+          "source_index": 73,
+          "length": 151,
+          "numeric_sha256": "2f8bb15e083015e9e61bba76248bb38106817e1da3d179b8968e682318ccf6bd",
+          "videos_sha256": "6c533dac09be5dbfc3a4524aef83c3920f0dbeee979e1f522f7bf84ceea97bd9",
+          "former_subtask_boundaries": [],
+          "episode_index": 65
+        },
+        {
+          "task": "906",
+          "source_episode": 74,
+          "source_index": 74,
+          "length": 127,
+          "numeric_sha256": "3621152b70d21acbcc113300f9b92b90e35b931ffa1c6fe0e3c558ab80a9cb7f",
+          "videos_sha256": "3d2b6e82e935a866740360c57bd0e4ed327907919a6d2d4bb5748cec81334422",
+          "former_subtask_boundaries": [],
+          "episode_index": 66
+        },
+        {
+          "task": "906",
+          "source_episode": 75,
+          "source_index": 75,
+          "length": 148,
+          "numeric_sha256": "ff125c242b3815204a36236e4fd1d51d416cea8a342e3fc6c0ab7bcbdcf41b87",
+          "videos_sha256": "70d5b8c3243b47324a4c2c9ea082d19286d265874cdfefc8af68bc664ec7b6a9",
+          "former_subtask_boundaries": [],
+          "episode_index": 67
+        },
+        {
+          "task": "906",
+          "source_episode": 76,
+          "source_index": 76,
+          "length": 131,
+          "numeric_sha256": "06141669d3aa1ed0a1c16baea44476bbcb1e11d09c3ac5c9680b08e4e31ffacf",
+          "videos_sha256": "987d7d64c63b381344529670f5e2462776e4c636aa0625cd1ab9570a9204f0a3",
+          "former_subtask_boundaries": [],
+          "episode_index": 68
+        },
+        {
+          "task": "906",
+          "source_episode": 77,
+          "source_index": 77,
+          "length": 133,
+          "numeric_sha256": "39f8391e134072b52cbca92f92aabeaeab3f2828dbe8fbb68420116a8aab6653",
+          "videos_sha256": "42543ac025b0a90483102a7d085407089e988bbce69a883aa8e7a24058edaa44",
+          "former_subtask_boundaries": [],
+          "episode_index": 69
+        },
+        {
+          "task": "906",
+          "source_episode": 79,
+          "source_index": 79,
+          "length": 115,
+          "numeric_sha256": "23bfb4d3c65055823c8be2863f8b5c12075fdf7012da789c54959a90181b1be8",
+          "videos_sha256": "1caa9ecc2949410d3db0f1001586db763e9a0ea4073abc5156e4680da2ff66d2",
+          "former_subtask_boundaries": [],
+          "episode_index": 70
+        },
+        {
+          "task": "906",
+          "source_episode": 80,
+          "source_index": 80,
+          "length": 114,
+          "numeric_sha256": "bb348b6ca4219fa2550baeade5a00a394d1abe0c69fae483036d65f15539533a",
+          "videos_sha256": "16e871c229ab32e59eba8ab5bd58e5a3811f0aca9fc056913f50c0cc5c4c95c6",
+          "former_subtask_boundaries": [],
+          "episode_index": 71
+        },
+        {
+          "task": "906",
+          "source_episode": 81,
+          "source_index": 81,
+          "length": 113,
+          "numeric_sha256": "b29d7e8c526075bce8940eeaffab664cf8e81ac688752a1d3143b61609c95376",
+          "videos_sha256": "e8d9432cfb6a78aa625a0596fc4a0ce78935644c587afb96fc8910c3c9f1158f",
+          "former_subtask_boundaries": [],
+          "episode_index": 72
+        },
+        {
+          "task": "906",
+          "source_episode": 82,
+          "source_index": 82,
+          "length": 122,
+          "numeric_sha256": "32ca4c87946478d85489d8a9c9fdb0abb8c579333d3aeaa74acbbf9120bebb1a",
+          "videos_sha256": "c1d90a80531b88c434b6b4231ba7b4b2adaac84f776aa295a2338d0000c99d6a",
+          "former_subtask_boundaries": [],
+          "episode_index": 73
+        },
+        {
+          "task": "906",
+          "source_episode": 83,
+          "source_index": 83,
+          "length": 121,
+          "numeric_sha256": "c9ecfa137d93563cdbff9a0317f75703a8180c5968f2339cfc2e600b28ece697",
+          "videos_sha256": "455492c5981136298b277199c101475478f6fa076d5d8586041ac3e381c9753d",
+          "former_subtask_boundaries": [],
+          "episode_index": 74
+        },
+        {
+          "task": "906",
+          "source_episode": 84,
+          "source_index": 84,
+          "length": 113,
+          "numeric_sha256": "b282ccf5625f69305135b4bb05362d073cd126526a2ac5605c00b69e5b93a895",
+          "videos_sha256": "11bbc789689e5408f242f0534b62457e5dbc30af2d2226cb155af075bc3e5ed9",
+          "former_subtask_boundaries": [],
+          "episode_index": 75
+        },
+        {
+          "task": "906",
+          "source_episode": 85,
+          "source_index": 85,
+          "length": 126,
+          "numeric_sha256": "04267ef40c2c041bb87b433ed3383bd8c32170cde6672eeb9707ce880f68c75e",
+          "videos_sha256": "4ee2e3d6c536fa028d72495c45b3555e2422c796317dc34db6f8a18c990c70ab",
+          "former_subtask_boundaries": [],
+          "episode_index": 76
+        },
+        {
+          "task": "906",
+          "source_episode": 86,
+          "source_index": 86,
+          "length": 131,
+          "numeric_sha256": "2c8574ace86b62e5b93256b1ef55e22dba2a0232366e5f3e058786ff3dfb964f",
+          "videos_sha256": "963f5f7ab274fb289ac63d2ed9bc81041c36966f59b878e8150e6ab55d8f6712",
+          "former_subtask_boundaries": [],
+          "episode_index": 77
+        },
+        {
+          "task": "906",
+          "source_episode": 87,
+          "source_index": 87,
+          "length": 130,
+          "numeric_sha256": "877dbbb8255d47c0f4f453371c7b66f82253798eb5bc765da8c236535bc33160",
+          "videos_sha256": "e657c1cc6357f01521e17b7b48173817331298fc7419b319a5137994eef7cba9",
+          "former_subtask_boundaries": [],
+          "episode_index": 78
+        },
+        {
+          "task": "906",
+          "source_episode": 88,
+          "source_index": 88,
+          "length": 135,
+          "numeric_sha256": "56ab1e219a4e4e5e2664627491425ab612d3116e6268f500e907a30f319e612d",
+          "videos_sha256": "f874b3768543e0c6f1ee2538316955bfc40c5423b88aa7f68adee0290374219f",
+          "former_subtask_boundaries": [],
+          "episode_index": 79
+        },
+        {
+          "task": "906",
+          "source_episode": 89,
+          "source_index": 89,
+          "length": 135,
+          "numeric_sha256": "486fb215f7aa9f4aeec987c38024aba234e6a75b2ca8d3b010796158dfdb140f",
+          "videos_sha256": "2f8b017ed7b65ed6788d3367469186d2f43ec6fc91a4a743d13d1b0691bd67bc",
+          "former_subtask_boundaries": [],
+          "episode_index": 80
+        },
+        {
+          "task": "906",
+          "source_episode": 90,
+          "source_index": 90,
+          "length": 134,
+          "numeric_sha256": "41f5347afccc56ae65f88a515084c3a933972a396d59a0abe2605643fd3e80ef",
+          "videos_sha256": "dc6d8da8e7a05c7f2e5468b3265a56784bb26e1d556a63e82d01648cb83ff29e",
+          "former_subtask_boundaries": [],
+          "episode_index": 81
+        },
+        {
+          "task": "906",
+          "source_episode": 91,
+          "source_index": 91,
+          "length": 129,
+          "numeric_sha256": "d908a85e9025ff9aa8d3e528f4908f3b782fe1ed4fb037f595f22e223a10eaed",
+          "videos_sha256": "6f5f200d22027df06f854b31bc358b7468b490cfeec1e48aa4feb6c76a35505f",
+          "former_subtask_boundaries": [],
+          "episode_index": 82
+        },
+        {
+          "task": "906",
+          "source_episode": 92,
+          "source_index": 92,
+          "length": 152,
+          "numeric_sha256": "e8ee0aac80cbbd9020e2eabc22b693c71ec6cf3072c2418f888b920dec2da0ad",
+          "videos_sha256": "ea9b31757f13ee2e71ca0245863ea498b9154a4164d0f9e4773aa662227f88cb",
+          "former_subtask_boundaries": [],
+          "episode_index": 83
+        },
+        {
+          "task": "906",
+          "source_episode": 93,
+          "source_index": 93,
+          "length": 136,
+          "numeric_sha256": "1c9681bbe9553c0f3e975cd446cfbad882e588e07f9d8f5e1ede7ccb5d54719d",
+          "videos_sha256": "660d0a1280c67fc193e3f1d5d3f6991e38fb93d34269c63bd6026689745bb152",
+          "former_subtask_boundaries": [],
+          "episode_index": 84
+        },
+        {
+          "task": "906",
+          "source_episode": 94,
+          "source_index": 94,
+          "length": 119,
+          "numeric_sha256": "709397f3214caa72cfad66220500d770365c8eb3052cb174f46a3d39f6fd3043",
+          "videos_sha256": "40a1ef82e6be5cc54bc1b2ae26acff6c44e7a642aa43d3b4b2f03312e631a86c",
+          "former_subtask_boundaries": [],
+          "episode_index": 85
+        },
+        {
+          "task": "906",
+          "source_episode": 95,
+          "source_index": 95,
+          "length": 114,
+          "numeric_sha256": "0429d2c2455c73c85fd01854f02eabc21f998d2b2fffd4a36c66984142f96ffc",
+          "videos_sha256": "d645936b4fde1b5c07055ffb1767954f446afb23e5d6d7b1edd2af1aa44397ac",
+          "former_subtask_boundaries": [],
+          "episode_index": 86
+        },
+        {
+          "task": "906",
+          "source_episode": 97,
+          "source_index": 97,
+          "length": 121,
+          "numeric_sha256": "aed3b827e95432b65fa9fc0c33ecdf72fa77bdf5a298730adccb915b50efac8c",
+          "videos_sha256": "76bad644fbb423ed79b87e25aeae809496b3ea88a322933c9e6d5b0ad54da3ac",
+          "former_subtask_boundaries": [],
+          "episode_index": 87
+        },
+        {
+          "task": "906",
+          "source_episode": 98,
+          "source_index": 98,
+          "length": 133,
+          "numeric_sha256": "f1b0993ad53272d74f54bc9f90acef966550086932849bf77a06bd5137c0467b",
+          "videos_sha256": "94aa117bd3a2a63a93097a262c358e9a0da124d0438ab12ea1f2a7ec392589db",
+          "former_subtask_boundaries": [],
+          "episode_index": 88
+        },
+        {
+          "task": "907",
+          "source_episode": 0,
+          "source_index": 0,
+          "length": 229,
+          "numeric_sha256": "ac31a998d9a89c24e6bd93ed0768c6d86288b9d77a09a689ca3d635e1402b33c",
+          "videos_sha256": "e0675c79b1f8081865ce6acaa737e879233b89c7e34d28a46dc08a8a3d3710f2",
+          "former_subtask_boundaries": [],
+          "episode_index": 89
+        },
+        {
+          "task": "907",
+          "source_episode": 1,
+          "source_index": 1,
+          "length": 205,
+          "numeric_sha256": "168eae6127c8eff97c30366c13b166ec37ba1ae8518b4e6d0473c0cc4d8f48e8",
+          "videos_sha256": "51188af1f1f3c2366b3d356f6224a9302a3c11ae112e227863d9d750de050773",
+          "former_subtask_boundaries": [],
+          "episode_index": 90
+        },
+        {
+          "task": "907",
+          "source_episode": 2,
+          "source_index": 2,
+          "length": 210,
+          "numeric_sha256": "d4b1d974f1bc990e9f7f856f3788bfa8f7e42e503537c53cb77c1455d215f190",
+          "videos_sha256": "bf1d96ccd664f6abc4d7035250ec231f8be0d0747f9e52242b3ccc3115520fee",
+          "former_subtask_boundaries": [],
+          "episode_index": 91
+        },
+        {
+          "task": "907",
+          "source_episode": 3,
+          "source_index": 3,
+          "length": 226,
+          "numeric_sha256": "19c2303002898a8d093817a408ca5a5ca7183ff75c2da4194794067e3ad6fa8c",
+          "videos_sha256": "0b6c5ec588fc1ae6c1f8f9d262ed1eb84bfc5984a61bd9dfacbcad6e5eb6f93d",
+          "former_subtask_boundaries": [],
+          "episode_index": 92
+        },
+        {
+          "task": "907",
+          "source_episode": 4,
+          "source_index": 4,
+          "length": 224,
+          "numeric_sha256": "e09ee97ba2cf11b1cbd031776c2803a581076a05213263862b1166e7f938f40e",
+          "videos_sha256": "95ac0db796cd76fc389c7b3992b7b878bf0eb6ccd26864669c3205ffe07a5293",
+          "former_subtask_boundaries": [],
+          "episode_index": 93
+        },
+        {
+          "task": "907",
+          "source_episode": 5,
+          "source_index": 5,
+          "length": 208,
+          "numeric_sha256": "2d3ddd52e8a2663e6559b3fa7d2010ed6798274300bc428b20779da8065f70ea",
+          "videos_sha256": "059e684e2eb2fb23ac716b0717de34a845b2d33e675158ce0bac89f779e3f1e6",
+          "former_subtask_boundaries": [],
+          "episode_index": 94
+        },
+        {
+          "task": "907",
+          "source_episode": 6,
+          "source_index": 6,
+          "length": 314,
+          "numeric_sha256": "87ecb811bea776d55efec1fb0091269e45608ae5c4156fe1400c890777eb137f",
+          "videos_sha256": "1efacc8544902752dc8e2a6d37b544aa5018f6eac12e346a98f97aea5ac7135c",
+          "former_subtask_boundaries": [],
+          "episode_index": 95
+        },
+        {
+          "task": "907",
+          "source_episode": 8,
+          "source_index": 8,
+          "length": 208,
+          "numeric_sha256": "088fcab919c9834882ca164e723b43b336aaea478cc38707cea02b8d35bc0eb5",
+          "videos_sha256": "f3ddbc7d8e0e6e08acf66601b8a3441d9b97506de6433639d2b362783106700e",
+          "former_subtask_boundaries": [],
+          "episode_index": 96
+        },
+        {
+          "task": "907",
+          "source_episode": 9,
+          "source_index": 9,
+          "length": 216,
+          "numeric_sha256": "47831f0ca6e62830769072a41f1afce75dd97eeaddeea1c93c485bfe3a391911",
+          "videos_sha256": "681ed75e05341772b6bdf79f92a571e493b6bbdf7550e7130423d89981fff818",
+          "former_subtask_boundaries": [],
+          "episode_index": 97
+        },
+        {
+          "task": "907",
+          "source_episode": 10,
+          "source_index": 10,
+          "length": 228,
+          "numeric_sha256": "022fa7b1610965c661a0d734f8c9e1d7ad35e855b79ff08909ab8e7bc8c5258a",
+          "videos_sha256": "6feff7f12f201a66f23b78c99ebe2d7da5e873fd61f5c55b510e773429513b7c",
+          "former_subtask_boundaries": [],
+          "episode_index": 98
+        },
+        {
+          "task": "907",
+          "source_episode": 11,
+          "source_index": 11,
+          "length": 201,
+          "numeric_sha256": "725dd95f8633d51fa56cb777f8c0036585a3cfc5ef7fa5872dc9da0bed8eefa9",
+          "videos_sha256": "fef8d28d29529beb27ee680af5987fc299865d20f656cbb6c42f6c6504f6f5c8",
+          "former_subtask_boundaries": [],
+          "episode_index": 99
+        },
+        {
+          "task": "907",
+          "source_episode": 12,
+          "source_index": 12,
+          "length": 199,
+          "numeric_sha256": "f625102dde357048d26e74389d8b1a4ea84ca881f6b2fafb908608cbc61e79ab",
+          "videos_sha256": "8319bc99017c6cc3f853b5cdd6609ac787976ea1f2539e5d0d7d06cf609d23d0",
+          "former_subtask_boundaries": [],
+          "episode_index": 100
+        },
+        {
+          "task": "907",
+          "source_episode": 13,
+          "source_index": 13,
+          "length": 194,
+          "numeric_sha256": "34cb9c4e567cf08b4dac60c6370d40bddd50644bae8f9cd2179d8ec9c9a7956b",
+          "videos_sha256": "25ae10d79a5eb344ae110f60a7c65700390a0fe93088e4d29c8615c296a618ae",
+          "former_subtask_boundaries": [],
+          "episode_index": 101
+        },
+        {
+          "task": "907",
+          "source_episode": 14,
+          "source_index": 14,
+          "length": 223,
+          "numeric_sha256": "d1ad3d2f5bc20f2e314f9b4eaa4a7b01d5395b46367904e29a8e18937849ca71",
+          "videos_sha256": "93fbf93d716abc2d00ed167bda1a2d8d6430bfd0bd2c1d3234eb7e122fcf77c5",
+          "former_subtask_boundaries": [],
+          "episode_index": 102
+        },
+        {
+          "task": "907",
+          "source_episode": 15,
+          "source_index": 15,
+          "length": 213,
+          "numeric_sha256": "be9af94b2eda9e580fd148459ebf42e52cdc02cad6ed64d8e0cbdef7220c2b6d",
+          "videos_sha256": "191827d6ae7cf336761d04b15641daa9d904c258d363102308150f541e4ff9ec",
+          "former_subtask_boundaries": [],
+          "episode_index": 103
+        },
+        {
+          "task": "907",
+          "source_episode": 16,
+          "source_index": 16,
+          "length": 193,
+          "numeric_sha256": "1f4e11dc6fe06e1f2471491e2080ad96836c3d0ea658890bc92086a4a6fd4466",
+          "videos_sha256": "7aa4b13385a8c6190089077965d72bdb9047a479d69a7af3e87db19b2e1954f8",
+          "former_subtask_boundaries": [],
+          "episode_index": 104
+        },
+        {
+          "task": "907",
+          "source_episode": 17,
+          "source_index": 17,
+          "length": 205,
+          "numeric_sha256": "32cd4c4d7b0d17ac03083a763bdfe108cc979cc7514ff5134373a87607e0798c",
+          "videos_sha256": "c1be128597d77ffb278853a7136e6c7329d5626cf0fc197e0c343a3f25bd2127",
+          "former_subtask_boundaries": [],
+          "episode_index": 105
+        },
+        {
+          "task": "907",
+          "source_episode": 18,
+          "source_index": 18,
+          "length": 214,
+          "numeric_sha256": "3ff1201534c9e14ca21d2c67b622dc474d21b1896716fe6f567dbe239e19ff69",
+          "videos_sha256": "0d8e939f891d5df5103302bd64ba0a76a03f17728e70a917b5c6059f5716bff8",
+          "former_subtask_boundaries": [],
+          "episode_index": 106
+        },
+        {
+          "task": "907",
+          "source_episode": 19,
+          "source_index": 19,
+          "length": 219,
+          "numeric_sha256": "9bff302d67b2d1db76abdd5fdd9d0d1b49282f0712d79e7520fead2da2867f3c",
+          "videos_sha256": "e4acf88aab4dc637d332aa1ea75b527e32fa5190535b42c39ddbcd81aedeed63",
+          "former_subtask_boundaries": [],
+          "episode_index": 107
+        },
+        {
+          "task": "907",
+          "source_episode": 20,
+          "source_index": 20,
+          "length": 221,
+          "numeric_sha256": "0ae1a4471ebfb8f59dbfc8772f8b10b70d73fd2339e21a69710c27c32bb3da3b",
+          "videos_sha256": "66cecf3824c5aba5a083d981f735c6b17d8bd8f09a04a4bd526811db908bf4df",
+          "former_subtask_boundaries": [],
+          "episode_index": 108
+        },
+        {
+          "task": "907",
+          "source_episode": 21,
+          "source_index": 21,
+          "length": 204,
+          "numeric_sha256": "893fb94bc4970c359e147e8840ce4da6fa6ee3efa3dcddb3db5f49aa8cdcb1a3",
+          "videos_sha256": "8cea10542cc55e31343b085ee5b76a554a49dd9e29fdb001ef4e5eb77dc4f16b",
+          "former_subtask_boundaries": [],
+          "episode_index": 109
+        },
+        {
+          "task": "907",
+          "source_episode": 22,
+          "source_index": 22,
+          "length": 219,
+          "numeric_sha256": "1327f4783b57413af14554b7225a49ea9eb01d8a4388ec8824bbded3e2c13cbf",
+          "videos_sha256": "87d368a2d5f32807067d623d01953c31efc515908bdd001855bf561d64b0e994",
+          "former_subtask_boundaries": [],
+          "episode_index": 110
+        },
+        {
+          "task": "907",
+          "source_episode": 23,
+          "source_index": 23,
+          "length": 217,
+          "numeric_sha256": "3fffcd93dcb5f7d86f54837eb6fcf8bdfe8e19860a93ed3eb774eb2aeda00911",
+          "videos_sha256": "72ab462f09e1202b276e433b615b697cd07186e72eb2d46ecc24b98be27f2801",
+          "former_subtask_boundaries": [],
+          "episode_index": 111
+        },
+        {
+          "task": "907",
+          "source_episode": 24,
+          "source_index": 24,
+          "length": 196,
+          "numeric_sha256": "b8cd7d5866cb7172d79e770ae1c7348c38cd0512ee4d26b679e5234925f16cb2",
+          "videos_sha256": "bc0f45d3a2e9f087a1e85317d137581363ec032648c14a510865f9c73917046c",
+          "former_subtask_boundaries": [],
+          "episode_index": 112
+        },
+        {
+          "task": "907",
+          "source_episode": 25,
+          "source_index": 25,
+          "length": 193,
+          "numeric_sha256": "743c3e88b357c66d4b5c5cc8d6dc8e81050d7aad568dbc6692bdb9cacf6fc1e5",
+          "videos_sha256": "7bdfb1b54c3d552b4fdd81b3ecc014131baa4b27053fc042aa69b20aaebc04a8",
+          "former_subtask_boundaries": [],
+          "episode_index": 113
+        },
+        {
+          "task": "907",
+          "source_episode": 27,
+          "source_index": 27,
+          "length": 192,
+          "numeric_sha256": "8c9ea1f9b41514154b34fb1e77aab43356b1455383deb76c0ed8e06428d0971d",
+          "videos_sha256": "dda43749d5c0101ea5318db2ecfe5834e78a5fceddbd4bc75de9cc4e3494dced",
+          "former_subtask_boundaries": [],
+          "episode_index": 114
+        },
+        {
+          "task": "907",
+          "source_episode": 28,
+          "source_index": 28,
+          "length": 205,
+          "numeric_sha256": "65e52b5f1a4b17dd4af342956ee490843ddb4ab47846c25a7722b3b073ccfc10",
+          "videos_sha256": "8407f012b1d0878ca95241be253130f5d9e032483c877d3d7e36eb4b6852a52d",
+          "former_subtask_boundaries": [],
+          "episode_index": 115
+        },
+        {
+          "task": "907",
+          "source_episode": 29,
+          "source_index": 29,
+          "length": 208,
+          "numeric_sha256": "2a2c2db10d0fb072828c06b3f5e0a5f870553fdfde0cb99e19b82f6343eedb61",
+          "videos_sha256": "d67df4e52f89bbe5a9ba03ca96c2d66e1e582137ca5b02cf19cffd23cc4d656a",
+          "former_subtask_boundaries": [],
+          "episode_index": 116
+        },
+        {
+          "task": "907",
+          "source_episode": 30,
+          "source_index": 30,
+          "length": 213,
+          "numeric_sha256": "0c019e3131a14b39a9fdd727a9f28385e3e623fd87c9795a700a880692ae2e64",
+          "videos_sha256": "d54f655c527453dfb93a94909c1abe4906ec8e0500681890451487790266d4a0",
+          "former_subtask_boundaries": [],
+          "episode_index": 117
+        },
+        {
+          "task": "907",
+          "source_episode": 31,
+          "source_index": 31,
+          "length": 219,
+          "numeric_sha256": "69f98932b436307fb17776d9391b30f7c81f4f22a4292ae2cad8cec656d2e3c8",
+          "videos_sha256": "c922d83edf834dcf00cd860caade5a9fd97012061651653a728b7e81786df82c",
+          "former_subtask_boundaries": [],
+          "episode_index": 118
+        },
+        {
+          "task": "907",
+          "source_episode": 32,
+          "source_index": 32,
+          "length": 183,
+          "numeric_sha256": "ac87ace0f6bafe0a17d51d11e7e0e64eed433d9aead4968b6914eb1732ecb7a4",
+          "videos_sha256": "8576dc1d8389a85be030ea454d71981b6ca64aced6f1e5df4df4eb6048494239",
+          "former_subtask_boundaries": [],
+          "episode_index": 119
+        },
+        {
+          "task": "907",
+          "source_episode": 33,
+          "source_index": 33,
+          "length": 181,
+          "numeric_sha256": "d83fd17ed71a09dcd8679e0f8e14406dac2b8943ac53cc255afe940874350087",
+          "videos_sha256": "e625cadad702d98caff7acbf6dc8e64d7d0c3f0ce4b83ecc827be001cee760df",
+          "former_subtask_boundaries": [],
+          "episode_index": 120
+        },
+        {
+          "task": "907",
+          "source_episode": 35,
+          "source_index": 35,
+          "length": 196,
+          "numeric_sha256": "660c4cb56ed1fa2e8d9dc129bc712106b9daa1dafa33ccbc4a112621b0f384c9",
+          "videos_sha256": "0e5cdc549be2ad1f2b93a55b7f4769429aa52c695970983dd2abb996c610b1de",
+          "former_subtask_boundaries": [],
+          "episode_index": 121
+        },
+        {
+          "task": "907",
+          "source_episode": 36,
+          "source_index": 36,
+          "length": 176,
+          "numeric_sha256": "886ce061b43360445f27ba4dafad60e217932e343ad4fc9b31f21f6341079c33",
+          "videos_sha256": "1c970392365d0e9487d6b17bf94f2b7fb253b0c512acc2ee0feeeb8f1c7d562a",
+          "former_subtask_boundaries": [],
+          "episode_index": 122
+        },
+        {
+          "task": "907",
+          "source_episode": 37,
+          "source_index": 37,
+          "length": 176,
+          "numeric_sha256": "015931364f316bf765480ef5fb50d1cd5de5779929279aca3d6c768200e2e232",
+          "videos_sha256": "e6c0a20d16dc405a3ab7d846f969acc93265004e03b410d7360fb76c04bd1b25",
+          "former_subtask_boundaries": [],
+          "episode_index": 123
+        },
+        {
+          "task": "907",
+          "source_episode": 39,
+          "source_index": 39,
+          "length": 186,
+          "numeric_sha256": "65dea5e7efbd9a2c6a9970f55b9603823ec86d5009d3acb78b8830591717abba",
+          "videos_sha256": "ac76751fde5d3af94f26346047a886440f0d6d3cf898090a2f082cf051dd8230",
+          "former_subtask_boundaries": [],
+          "episode_index": 124
+        },
+        {
+          "task": "907",
+          "source_episode": 41,
+          "source_index": 41,
+          "length": 208,
+          "numeric_sha256": "aa4a2f7e37e1823548b943f3b4abebe369d7691f3a68d64be6232433948e6fc2",
+          "videos_sha256": "02241326c6f69ba6f9ae2939cbfe4a0c8c4595d172ce6d129fc0f574b202dd74",
+          "former_subtask_boundaries": [],
+          "episode_index": 125
+        },
+        {
+          "task": "907",
+          "source_episode": 43,
+          "source_index": 43,
+          "length": 183,
+          "numeric_sha256": "cda18e9197aa768c92df445f1cb1f1e06eb01a0f3723d0f7d14cfca0c13b990d",
+          "videos_sha256": "983d8829ef6c3c7398dd3b850febc1e1554464d413fd49e448007c04a96ed28d",
+          "former_subtask_boundaries": [],
+          "episode_index": 126
+        },
+        {
+          "task": "907",
+          "source_episode": 44,
+          "source_index": 44,
+          "length": 217,
+          "numeric_sha256": "6bfa0dbeef81852c7146a831fc0311ffa7f4a13ac9015c8a9dd80a8c593c6487",
+          "videos_sha256": "e0b377e2278249d82ab197c9164ea796bbe852fb1e767f0cfef8b3ece5512651",
+          "former_subtask_boundaries": [],
+          "episode_index": 127
+        },
+        {
+          "task": "907",
+          "source_episode": 47,
+          "source_index": 47,
+          "length": 221,
+          "numeric_sha256": "047aca1d481c03f6227bd52dd72e639c2047f3ca85b398b919a18ebbb15e34cf",
+          "videos_sha256": "5237e06eae02d1d70bf1dd22834a2f8ec1f366c984cc1d0854574b7ab6ec11bf",
+          "former_subtask_boundaries": [],
+          "episode_index": 128
+        },
+        {
+          "task": "907",
+          "source_episode": 48,
+          "source_index": 48,
+          "length": 214,
+          "numeric_sha256": "3229e76b4467ea9a839e04cc2e1eaaccd8f9ecf1ed9a0d8f0e514079b22084fb",
+          "videos_sha256": "f5357ff630ab3c196127871017a9963c2b2eeac83f18bf57885025737b010d9a",
+          "former_subtask_boundaries": [],
+          "episode_index": 129
+        },
+        {
+          "task": "907",
+          "source_episode": 49,
+          "source_index": 49,
+          "length": 196,
+          "numeric_sha256": "a39d0d39c447e4a499005bd8f0b41682c6d9d91dc63988464a24f8f5f08e1bfb",
+          "videos_sha256": "73f8cb3253cd4834b6a8091ad7f2d1f7f46bbf6099fc02b5b416735723f63558",
+          "former_subtask_boundaries": [],
+          "episode_index": 130
+        },
+        {
+          "task": "907",
+          "source_episode": 50,
+          "source_index": 50,
+          "length": 149,
+          "numeric_sha256": "cc4768ac22f6802a44acc0d2e995b5f31f5fa2287d2f7c5c0ebc34341eb362a6",
+          "videos_sha256": "7da9ff85847cd62850e0b371945979df6a84eb314e6f553aa12aab372588a183",
+          "former_subtask_boundaries": [],
+          "episode_index": 131
+        },
+        {
+          "task": "907",
+          "source_episode": 51,
+          "source_index": 51,
+          "length": 165,
+          "numeric_sha256": "91af77265f34c846c4ed079ccf897fc7dec5cafac2dea7713dbfc3d607c77e01",
+          "videos_sha256": "1d93561b3d8426e1e681d85cea9e967fa67030a5cc71b44b556e22be4ffac21d",
+          "former_subtask_boundaries": [],
+          "episode_index": 132
+        },
+        {
+          "task": "907",
+          "source_episode": 52,
+          "source_index": 52,
+          "length": 135,
+          "numeric_sha256": "c04a202354f35442524d6fac774cd8047df7a03283c5d0589c39e26951584330",
+          "videos_sha256": "ad2e1dc5a35e8c0e2d003c2dadbe4a69fb4abdc71dc571131fadac3dc2fc15fd",
+          "former_subtask_boundaries": [],
+          "episode_index": 133
+        },
+        {
+          "task": "907",
+          "source_episode": 53,
+          "source_index": 53,
+          "length": 131,
+          "numeric_sha256": "3dd174abe2f340d0b19ebe6cd3d1c4e6cb9da68c840094b5a75d10a7036174b1",
+          "videos_sha256": "84b35b62cfd2df2fc35656a7fc3df0670b71f50ee6f48bab60b01510b504d1c3",
+          "former_subtask_boundaries": [],
+          "episode_index": 134
+        },
+        {
+          "task": "907",
+          "source_episode": 54,
+          "source_index": 54,
+          "length": 159,
+          "numeric_sha256": "b00f62583d16ccd16659efe8c1fd67e8d9489d7755af901c94bc165264bd1d44",
+          "videos_sha256": "da38d7624c7f6b43ef5aeb148e97feadeaffd1f2f0f910fe1e6b15531c85956f",
+          "former_subtask_boundaries": [],
+          "episode_index": 135
+        },
+        {
+          "task": "907",
+          "source_episode": 55,
+          "source_index": 55,
+          "length": 147,
+          "numeric_sha256": "f308c8825043418e3c3ff7721c984ea929a5a31ab8edeea0f90f780e857942e4",
+          "videos_sha256": "5af9649f19efd304f099b25a6764d22cc4ef9b9fe7e5df0ad37d45b91afd0303",
+          "former_subtask_boundaries": [],
+          "episode_index": 136
+        },
+        {
+          "task": "907",
+          "source_episode": 57,
+          "source_index": 57,
+          "length": 166,
+          "numeric_sha256": "72465986a0f749d91fe07b946c695f8f62f766e40f048e488c638fc7a81dd2c5",
+          "videos_sha256": "b3ae708a110f6191cf14c878f8d153d02470e948b26ccfcfd52561c7f69fbdfe",
+          "former_subtask_boundaries": [],
+          "episode_index": 137
+        },
+        {
+          "task": "907",
+          "source_episode": 58,
+          "source_index": 58,
+          "length": 170,
+          "numeric_sha256": "5d7eb4f39fc7d7b6554827e863ddffc11dca26dd13f44bfc53cb4fe39b6afee6",
+          "videos_sha256": "e0c94038236b751f05d4677be87f92cd64084f8ec6f030e96f7de3dac3fb5042",
+          "former_subtask_boundaries": [],
+          "episode_index": 138
+        },
+        {
+          "task": "907",
+          "source_episode": 59,
+          "source_index": 59,
+          "length": 173,
+          "numeric_sha256": "fc8441b5423d29666c5df2178ac9fe8d1c59c8774b9b46a7fa3ea9f30d1c347d",
+          "videos_sha256": "65bdfd77e78c29b411d6e7d02e3c8e407d33fe60e36c18b23b8f3a684d7168b9",
+          "former_subtask_boundaries": [],
+          "episode_index": 139
+        },
+        {
+          "task": "907",
+          "source_episode": 60,
+          "source_index": 60,
+          "length": 143,
+          "numeric_sha256": "ef88471bf5090ea612a8e385633fd4d0c73b8d818e8c8c14cc66f766e793f307",
+          "videos_sha256": "4cbc599d5efa356fcf26a8d5c59b6a76fa4331e7f2d8e6d7e71605a186b7482f",
+          "former_subtask_boundaries": [],
+          "episode_index": 140
+        },
+        {
+          "task": "907",
+          "source_episode": 61,
+          "source_index": 61,
+          "length": 149,
+          "numeric_sha256": "1ff619c32caeeb69e6259f33fff4eb2d2f989a90d56eba419796a6cff764c00e",
+          "videos_sha256": "aeabe17e06110f4ead41b0af958c78957a4bb2af89bdd9e39449e4dc73f8d7ad",
+          "former_subtask_boundaries": [],
+          "episode_index": 141
+        },
+        {
+          "task": "907",
+          "source_episode": 62,
+          "source_index": 62,
+          "length": 152,
+          "numeric_sha256": "67e37926d8309a06618f6b02909ae1f9aaeade7211e39b51bb72fa30cd96ff47",
+          "videos_sha256": "d1c66f1f463c38cfaa99f305797fbdf79d055d6d344ef691eb86f2de7eb67854",
+          "former_subtask_boundaries": [],
+          "episode_index": 142
+        },
+        {
+          "task": "907",
+          "source_episode": 63,
+          "source_index": 63,
+          "length": 168,
+          "numeric_sha256": "eaa37ac3380808f0164584665a1a0956e5d45bacfa5078dcb3d935c3e1cd5772",
+          "videos_sha256": "6c342beffcf83c12ba11078388ac93ed812e58443e1a24f4c6df4e80ad7e154d",
+          "former_subtask_boundaries": [],
+          "episode_index": 143
+        },
+        {
+          "task": "907",
+          "source_episode": 64,
+          "source_index": 64,
+          "length": 151,
+          "numeric_sha256": "f3c999a253ed13a8c3773c7663d08043dad9379c5f9c2450d9ebaed1e89183b7",
+          "videos_sha256": "89c13042ed0b6ab30ebbcba1111e97003ccac8c7fa74ae0c3a71a48be01e743b",
+          "former_subtask_boundaries": [],
+          "episode_index": 144
+        },
+        {
+          "task": "907",
+          "source_episode": 65,
+          "source_index": 65,
+          "length": 156,
+          "numeric_sha256": "7ab9ca25398b5cc632e09a1b5ea70767318dd0fbe32e7b889a51238e4c64757e",
+          "videos_sha256": "a56ab0edc0db407f7d8b04aa5685813c83dafe11131c92abbe1831a17bd9355e",
+          "former_subtask_boundaries": [],
+          "episode_index": 145
+        },
+        {
+          "task": "907",
+          "source_episode": 66,
+          "source_index": 66,
+          "length": 152,
+          "numeric_sha256": "28095308461572ba639859538fbf8fa05e895c6a8bcedb51b0769eb336e7a8bc",
+          "videos_sha256": "3dddff19a724f1fef3d6de9cf79006c51ffb73e0c989b6cdb8e1971e29216586",
+          "former_subtask_boundaries": [],
+          "episode_index": 146
+        },
+        {
+          "task": "907",
+          "source_episode": 67,
+          "source_index": 67,
+          "length": 160,
+          "numeric_sha256": "c17ec371e6a326ece246ed4ac560489194c12071f32562f569f63260ade490cc",
+          "videos_sha256": "7f8be83d8c2bd33fe9c2048a1409889aa09abcb798a1f866f4a2c7eacc1b5738",
+          "former_subtask_boundaries": [],
+          "episode_index": 147
+        },
+        {
+          "task": "907",
+          "source_episode": 68,
+          "source_index": 68,
+          "length": 154,
+          "numeric_sha256": "86b5c10c43c0202260e477cdaab7c817dc0652df528e37453f905258f72c59cf",
+          "videos_sha256": "577fd88fe95f55c1c05a474935c3b67938e955b2dab2251aacdc4ea19d6ce501",
+          "former_subtask_boundaries": [],
+          "episode_index": 148
+        },
+        {
+          "task": "907",
+          "source_episode": 69,
+          "source_index": 69,
+          "length": 147,
+          "numeric_sha256": "8e0c7edb42d79fa2a95f107437b883fa0664bf7aa69d113bb5074e86ae3cd50e",
+          "videos_sha256": "2102560bc61189a7721e6c5e2e6ff1a306af5445114af10fdab74fd894da03b1",
+          "former_subtask_boundaries": [],
+          "episode_index": 149
+        },
+        {
+          "task": "907",
+          "source_episode": 70,
+          "source_index": 70,
+          "length": 157,
+          "numeric_sha256": "2c7cc5f7e308e6a74f0f5477b1c9313cff69a749457ada8ce2ca2959f67ee9a4",
+          "videos_sha256": "edd6ab93812e5750f8320574248a91f378a601a9f7dcd59b983acba95301dc4a",
+          "former_subtask_boundaries": [],
+          "episode_index": 150
+        },
+        {
+          "task": "907",
+          "source_episode": 71,
+          "source_index": 71,
+          "length": 174,
+          "numeric_sha256": "7a1c2ff452d6342ec8f42591f7022782ac5e14a72d44e2240c10bf38eb4770ea",
+          "videos_sha256": "7a1fe03fa7cefd82ab58bb6462b3bb598cc8b2b3e779e8b9fb639338e0713a6b",
+          "former_subtask_boundaries": [],
+          "episode_index": 151
+        },
+        {
+          "task": "907",
+          "source_episode": 72,
+          "source_index": 72,
+          "length": 144,
+          "numeric_sha256": "acd32f5e3c422fba38faa99e1a3324a04a353283c475d7c19540cca81973081b",
+          "videos_sha256": "c38a6535dde3d6598be81166abd29c134bca8534aa112cf40023d7ddabe526b3",
+          "former_subtask_boundaries": [],
+          "episode_index": 152
+        },
+        {
+          "task": "907",
+          "source_episode": 73,
+          "source_index": 73,
+          "length": 159,
+          "numeric_sha256": "bf5ef7b8f661ae2d86f1ff509e381394f9801d9f5a0a12f57c09a64f8a4f50d2",
+          "videos_sha256": "4138e06affe9ab5f30a5b3a35fdacc85352396d8ee50fd3c7e29dfb0374c7df1",
+          "former_subtask_boundaries": [],
+          "episode_index": 153
+        },
+        {
+          "task": "907",
+          "source_episode": 74,
+          "source_index": 74,
+          "length": 148,
+          "numeric_sha256": "e12691d216a7e49c1621ae1e34c0d978e6ca1e46391fdbfea4bd348f74d61899",
+          "videos_sha256": "7e6abc6683388c36da3ba8017bef33e8f1c083bd0d18c85c639fcdd3ba846475",
+          "former_subtask_boundaries": [],
+          "episode_index": 154
+        },
+        {
+          "task": "907",
+          "source_episode": 75,
+          "source_index": 75,
+          "length": 139,
+          "numeric_sha256": "d8fa56f0248c3843f78c8c881fa035454e40bb7fa6b4f04697d835fd14ee1ebe",
+          "videos_sha256": "325846a7b7ad4284ee8884467bf8e55dbbe302b0927f7e7beba194889406e27d",
+          "former_subtask_boundaries": [],
+          "episode_index": 155
+        },
+        {
+          "task": "907",
+          "source_episode": 76,
+          "source_index": 76,
+          "length": 170,
+          "numeric_sha256": "4fbd0f889c0b1c9b729a39ae410256b942f1a9c547fcbde0856f9b17a3e10eb3",
+          "videos_sha256": "0efd3d2a0040dbf59f0128350df207d2eaff1aa72f4d4918f39c75915c6a0eb3",
+          "former_subtask_boundaries": [],
+          "episode_index": 156
+        },
+        {
+          "task": "907",
+          "source_episode": 77,
+          "source_index": 77,
+          "length": 146,
+          "numeric_sha256": "6bb524ee613408ea8017bc379cb578fa9b8c992ca9f5ade60abd06a560781d57",
+          "videos_sha256": "c0cdd08c9c4d5a7e8d45b96216f98c507a4b6645e604b6e12d8747ef549050ac",
+          "former_subtask_boundaries": [],
+          "episode_index": 157
+        },
+        {
+          "task": "907",
+          "source_episode": 78,
+          "source_index": 78,
+          "length": 194,
+          "numeric_sha256": "5a174975be40646ab14b4d51360e1f05ca79d1c6efff3ee9fbe54cf2ab55ac87",
+          "videos_sha256": "7b014dff2f693fb37609ee32c6220ee54cb3fe649bc968cec323c71df62f3041",
+          "former_subtask_boundaries": [],
+          "episode_index": 158
+        },
+        {
+          "task": "907",
+          "source_episode": 80,
+          "source_index": 80,
+          "length": 144,
+          "numeric_sha256": "c2b2adc77850977957c94915280dac00f4e2dffbe1f1d4131692d92577b46fe9",
+          "videos_sha256": "e261381cc52fb165566eb0f62129de68c5e87aed6a91213462d71b50a4697cc9",
+          "former_subtask_boundaries": [],
+          "episode_index": 159
+        },
+        {
+          "task": "907",
+          "source_episode": 81,
+          "source_index": 81,
+          "length": 160,
+          "numeric_sha256": "01257359d4a9b43ee317c0e18a186043eb76203ea04d32956220d67526813453",
+          "videos_sha256": "68901fa1ef598418b81b42c4c80200dbdfbd8b0ead5b125b0b1d1ab7bb65c01b",
+          "former_subtask_boundaries": [],
+          "episode_index": 160
+        },
+        {
+          "task": "907",
+          "source_episode": 82,
+          "source_index": 82,
+          "length": 161,
+          "numeric_sha256": "c400cc41f81d7429e9be80ff4ad131b94e13a3e3e4b775835b02d0ee1bcdff09",
+          "videos_sha256": "a560e17c564178438bc5d9974b81bf72c753802e3b5033e1894352595bcf76b6",
+          "former_subtask_boundaries": [],
+          "episode_index": 161
+        },
+        {
+          "task": "907",
+          "source_episode": 83,
+          "source_index": 83,
+          "length": 172,
+          "numeric_sha256": "baf71622a21dab57259ffd7d5a06b162793e27a1897aeaaf38fae915403fdce6",
+          "videos_sha256": "e59d3418e167d9b8385d476a09dd4b7ba431558a9008c9e1428721eaef36f5a6",
+          "former_subtask_boundaries": [],
+          "episode_index": 162
+        },
+        {
+          "task": "907",
+          "source_episode": 84,
+          "source_index": 84,
+          "length": 149,
+          "numeric_sha256": "4955ae7d2fb584c8d8763b343957d3cb245fdb77ab08b5fdaae00a7e9ed85935",
+          "videos_sha256": "2925c490c8febbb768053a51218b7bc072c776acf7d4d22656ae6732b3bdf666",
+          "former_subtask_boundaries": [],
+          "episode_index": 163
+        },
+        {
+          "task": "907",
+          "source_episode": 85,
+          "source_index": 85,
+          "length": 163,
+          "numeric_sha256": "c0aca98bc72aa7817466382c4d6acc98acc55892be01b4201efbc6b3bb65fd70",
+          "videos_sha256": "d97ba6287d72db4f0b343f502d85e741ed11fbcebae3c2fd083956e8f9f56073",
+          "former_subtask_boundaries": [],
+          "episode_index": 164
+        },
+        {
+          "task": "907",
+          "source_episode": 86,
+          "source_index": 86,
+          "length": 174,
+          "numeric_sha256": "c2fceb1f6dd5518cfded8975227360618ed362ab300408a002049d5bd5fb47c7",
+          "videos_sha256": "cea3d53a0287100aedf0859a53c1090f8c3194d22d004aa657f86ae75a33f9ac",
+          "former_subtask_boundaries": [],
+          "episode_index": 165
+        },
+        {
+          "task": "907",
+          "source_episode": 87,
+          "source_index": 87,
+          "length": 164,
+          "numeric_sha256": "9fbfbdf2b4a8fd65d6eed85d4881392d47fc3164b5440d87290696ae9bdc7f4f",
+          "videos_sha256": "cd2caeacde7027590ae3b7f47f0f07d185f1665494a74752cc74af6219ddd533",
+          "former_subtask_boundaries": [],
+          "episode_index": 166
+        },
+        {
+          "task": "907",
+          "source_episode": 88,
+          "source_index": 88,
+          "length": 151,
+          "numeric_sha256": "612cb104094848692883082d1924ad85699a48c306fd0736b7046c0ef61cf66d",
+          "videos_sha256": "f9d42e0859eb9b678db1908d86c0ae995dcf7465d09c8c01dc445e339d26143b",
+          "former_subtask_boundaries": [],
+          "episode_index": 167
+        },
+        {
+          "task": "907",
+          "source_episode": 89,
+          "source_index": 89,
+          "length": 178,
+          "numeric_sha256": "1a0b03e9f185b651d2da5b4cc921828591a004d8949e0854f5c13e3d9e68a755",
+          "videos_sha256": "9bd400a09366c51bc77da95dd99d4ef3cfbbacd19483a67e99d2592a8599a248",
+          "former_subtask_boundaries": [],
+          "episode_index": 168
+        },
+        {
+          "task": "907",
+          "source_episode": 90,
+          "source_index": 90,
+          "length": 145,
+          "numeric_sha256": "d7ca79f4df1b6592d4e524ee5b186822824eb3b24648680e9169ea6ca4b02b80",
+          "videos_sha256": "32481b34527dccee96df8a6fe15a1e978c50421cf1cb966312e0bf895e34e2a9",
+          "former_subtask_boundaries": [],
+          "episode_index": 169
+        },
+        {
+          "task": "907",
+          "source_episode": 91,
+          "source_index": 91,
+          "length": 135,
+          "numeric_sha256": "e959c4c5bc8351a48e7e4eae9e50a8fc2d703fe47598098ee12d4635de4847f4",
+          "videos_sha256": "b80fff6c6aecf4e7feb1539b3d23218c34166c4f005ee5c7c191665817462ea1",
+          "former_subtask_boundaries": [],
+          "episode_index": 170
+        },
+        {
+          "task": "907",
+          "source_episode": 92,
+          "source_index": 92,
+          "length": 154,
+          "numeric_sha256": "93f2a50f61ea16225746f92f6331b9837ab109413fc10690f02af6fce356a962",
+          "videos_sha256": "9997f96185142c992c1ee10c3156bd7ba50fccfd1c21f226a10db0b471c88dca",
+          "former_subtask_boundaries": [],
+          "episode_index": 171
+        },
+        {
+          "task": "907",
+          "source_episode": 93,
+          "source_index": 93,
+          "length": 155,
+          "numeric_sha256": "fea0b48a768266ccbbde16c603350b334a7a6bd2c21d34313dd0d591dea010ca",
+          "videos_sha256": "ec895ae32a89992c9943b44d74b8d982be95a1023754c0d3d9f7b63c72c3f8fe",
+          "former_subtask_boundaries": [],
+          "episode_index": 172
+        },
+        {
+          "task": "907",
+          "source_episode": 94,
+          "source_index": 94,
+          "length": 153,
+          "numeric_sha256": "9719145f920d3583499ad5c1b52a028c76f95a2a84e1ed6770b60c465f64e16a",
+          "videos_sha256": "5d511f2ad96728ddb759750387baf30608c076c254a2c6d9cdaff4f9c14e2c78",
+          "former_subtask_boundaries": [],
+          "episode_index": 173
+        },
+        {
+          "task": "907",
+          "source_episode": 95,
+          "source_index": 95,
+          "length": 163,
+          "numeric_sha256": "c3f580ea57ad6efd8fadf64335c27e1f9e97bd60ab79344e9f0c150d2d9976b1",
+          "videos_sha256": "7e7bd3ed1b2325eb49736639f37cbe6d84c11bfe0d1685e12c38bcc524e1e3a2",
+          "former_subtask_boundaries": [],
+          "episode_index": 174
+        },
+        {
+          "task": "907",
+          "source_episode": 96,
+          "source_index": 96,
+          "length": 171,
+          "numeric_sha256": "32ec83add4bdc22dfebaadfb0c3f7769df15c4a7985714304217f75673875064",
+          "videos_sha256": "4343057f1e4a309a87b69a7fe9aab367a8277870a0efcba5e3e8fd5ff0ea9ede",
+          "former_subtask_boundaries": [],
+          "episode_index": 175
+        },
+        {
+          "task": "907",
+          "source_episode": 97,
+          "source_index": 97,
+          "length": 168,
+          "numeric_sha256": "7360248fb31cede83ed68b530e894d15119cdf83ce3e5860e61806eef7b334fd",
+          "videos_sha256": "9240be6935978a5ef4a258d2651a6b35591d09adae17b0324998d147c89674e8",
+          "former_subtask_boundaries": [],
+          "episode_index": 176
+        },
+        {
+          "task": "907",
+          "source_episode": 98,
+          "source_index": 98,
+          "length": 165,
+          "numeric_sha256": "69d987f66b0372335dc38159d7b3865a281da41d8d2b1ec7be67b657d2914bc6",
+          "videos_sha256": "3aed2b83ef669d4b745128279f2e93a2f8ea410d450ae70dd345b1a7ccee38a1",
+          "former_subtask_boundaries": [],
+          "episode_index": 177
+        },
+        {
+          "task": "907",
+          "source_episode": 99,
+          "source_index": 99,
+          "length": 155,
+          "numeric_sha256": "7224e8d65cc517544a4dc2b4005f92771ac7d8d2546974b9317a29f816e56b2d",
+          "videos_sha256": "9051b9f30e206518937c37beddc83696c975b22f1514f67b9026a384ef2c7e03",
+          "former_subtask_boundaries": [],
+          "episode_index": 178
+        },
+        {
+          "task": "912",
+          "source_episode": 0,
+          "source_index": 0,
+          "length": 197,
+          "numeric_sha256": "d62e5894c679c334f5faee6e1b8e0756f08c79e31e08453500c058ab471b6ba9",
+          "videos_sha256": "c0068f6c7882f95f5d6b5fdeb0376097688115426bf2d4affaad7b1a20f452af",
+          "former_subtask_boundaries": [],
+          "episode_index": 179
+        },
+        {
+          "task": "912",
+          "source_episode": 1,
+          "source_index": 1,
+          "length": 186,
+          "numeric_sha256": "93da9d59f0c14afdc4444cfbe4fedcb60ff26b6ce15c94629982953509fc63cc",
+          "videos_sha256": "cad238c087c26d394b73d97c77dcb0f61e1fe6a580ee9454dec9d28c657631fe",
+          "former_subtask_boundaries": [],
+          "episode_index": 180
+        },
+        {
+          "task": "912",
+          "source_episode": 2,
+          "source_index": 2,
+          "length": 180,
+          "numeric_sha256": "fb2a8289994e3406a19c6cf6464692779a8af4aa5eef7bf10572a95a62fe3a7f",
+          "videos_sha256": "f20e9bbc7e3e54c81beef1ee0205b60e33425c8335503f1ddb22add35858889e",
+          "former_subtask_boundaries": [],
+          "episode_index": 181
+        },
+        {
+          "task": "912",
+          "source_episode": 3,
+          "source_index": 3,
+          "length": 178,
+          "numeric_sha256": "2c02cebc32c79cc6fa2da22804288baa17b9e6ce518eac48236beb611763ec3d",
+          "videos_sha256": "71ce8fd79e6c56e48d29583f21e8155852b625c721a0e2cf1d5215ffa4ee6b5e",
+          "former_subtask_boundaries": [],
+          "episode_index": 182
+        },
+        {
+          "task": "912",
+          "source_episode": 4,
+          "source_index": 4,
+          "length": 186,
+          "numeric_sha256": "e6e74423ec5706e48571556e77d0d5f088104e58b7f776be1604d20551b7489e",
+          "videos_sha256": "4cf21b1f319f95c68e76d3e27a6150c25c968ce4822250d2e58c63129216afb1",
+          "former_subtask_boundaries": [],
+          "episode_index": 183
+        },
+        {
+          "task": "912",
+          "source_episode": 5,
+          "source_index": 5,
+          "length": 190,
+          "numeric_sha256": "4da825092397daabe1083b885c13f8d244ddad0dee3c8817fa9c0e21142c3527",
+          "videos_sha256": "c7458056120e843311236c3c6bbed06ae090f9ff51e01e9c276f1e2a78a6c630",
+          "former_subtask_boundaries": [],
+          "episode_index": 184
+        },
+        {
+          "task": "912",
+          "source_episode": 6,
+          "source_index": 6,
+          "length": 178,
+          "numeric_sha256": "3cf5dacf148792d73e7f696da4432368f9d3c50cee35a714bfdd43c9fd12761f",
+          "videos_sha256": "6ff7e8febcea6913f8a44df5f4ad65af8938a064041d90d5a7d7c75ba0afdb6c",
+          "former_subtask_boundaries": [],
+          "episode_index": 185
+        },
+        {
+          "task": "912",
+          "source_episode": 7,
+          "source_index": 7,
+          "length": 171,
+          "numeric_sha256": "4006b8b0fc9e22171741a8efdabb03caeb853c883aaaa4c87e27af5bc8090275",
+          "videos_sha256": "d416a3787b8ae23beb1ddd97295fa32aa17403248278a6c751564ce1094b69ba",
+          "former_subtask_boundaries": [],
+          "episode_index": 186
+        },
+        {
+          "task": "912",
+          "source_episode": 8,
+          "source_index": 8,
+          "length": 199,
+          "numeric_sha256": "9eb7d277c6f3adce6108c5d1f331c97f78db0d24aab0d8159b0e433ab23296cd",
+          "videos_sha256": "4fef1ba4ca1c21f81b0d284aaaa0c3736ffe47e7c7872882e9cb72bf0840bafd",
+          "former_subtask_boundaries": [],
+          "episode_index": 187
+        },
+        {
+          "task": "912",
+          "source_episode": 9,
+          "source_index": 9,
+          "length": 206,
+          "numeric_sha256": "d8fa0119526ef9343f9994fa06817ae8ccd704ff81a86991a6a9d88253a0b345",
+          "videos_sha256": "14a9e7c9cd83304a58da1c52ae6c308ad5b80346f3b7790aefec7bd8c8835e59",
+          "former_subtask_boundaries": [],
+          "episode_index": 188
+        },
+        {
+          "task": "912",
+          "source_episode": 10,
+          "source_index": 10,
+          "length": 195,
+          "numeric_sha256": "435c5f4ed210024fadf5ed586d32683c5b82b469d17784d5ddc15107015ea31c",
+          "videos_sha256": "b94e66c2f6bed0d9bef2e57daa147745bcca1fc90de838d7ea7a7350b127423e",
+          "former_subtask_boundaries": [],
+          "episode_index": 189
+        },
+        {
+          "task": "912",
+          "source_episode": 11,
+          "source_index": 11,
+          "length": 227,
+          "numeric_sha256": "0f9f7f7cb039aa07ae7224efe21bd5ac4f6ce889569dc128b2cfefe7a51c8f3f",
+          "videos_sha256": "af6dad4bbfafe7e5fccddddd3548b711f4327e5924a960afd5711b5d78649379",
+          "former_subtask_boundaries": [],
+          "episode_index": 190
+        },
+        {
+          "task": "912",
+          "source_episode": 12,
+          "source_index": 12,
+          "length": 201,
+          "numeric_sha256": "8aeb5d60e1553b420d71c87e7c24d64d3077eeba3af9a1e6df52cc3ff8d6b17d",
+          "videos_sha256": "c94ba8a8d1f9d05d3eb3fe538ba1cbb0cd920d3014bd58ce4c837ca6640bac96",
+          "former_subtask_boundaries": [],
+          "episode_index": 191
+        },
+        {
+          "task": "912",
+          "source_episode": 13,
+          "source_index": 13,
+          "length": 189,
+          "numeric_sha256": "87856d71fa869f60fb510c4da6fbf84f374b42c034c63d3bd3e894ff8204f16b",
+          "videos_sha256": "7b3a0e3ee4b9d9f139b301d6656fa760060b1095c9388c739752c199490acef0",
+          "former_subtask_boundaries": [],
+          "episode_index": 192
+        },
+        {
+          "task": "912",
+          "source_episode": 14,
+          "source_index": 14,
+          "length": 216,
+          "numeric_sha256": "48906ba7244eac4ca91458f46b10a54be8638d6ff15b3a4dc9a775f966ae2e01",
+          "videos_sha256": "685fe9ae3e889160f54e8fdcd884e1f2cc26ac61f4e69c2076a8911191ecbeda",
+          "former_subtask_boundaries": [],
+          "episode_index": 193
+        },
+        {
+          "task": "912",
+          "source_episode": 15,
+          "source_index": 15,
+          "length": 231,
+          "numeric_sha256": "e2e83c5f35790c71d669e6bd1535d36659596ce38e6d3a53e7882f42dd5608dd",
+          "videos_sha256": "f84b955d4faa88fd49ef3042de6dc6f724804423b7cebbcb0e37dcdb7543d5a0",
+          "former_subtask_boundaries": [],
+          "episode_index": 194
+        },
+        {
+          "task": "912",
+          "source_episode": 16,
+          "source_index": 16,
+          "length": 197,
+          "numeric_sha256": "46f8499bb71638cbaaa840f3de6c78c834bfed92793aea82bc2f7d7342b6abd5",
+          "videos_sha256": "77888bcbc00cf7b63283d068dea8ff2ee48b184acbc97071a0c8e1256d866a0c",
+          "former_subtask_boundaries": [],
+          "episode_index": 195
+        },
+        {
+          "task": "912",
+          "source_episode": 17,
+          "source_index": 17,
+          "length": 207,
+          "numeric_sha256": "f773ef4351677b673fb3df1d6e3ca2ce066f517fd8e839b152996f00c4c093c3",
+          "videos_sha256": "f11884319d496bd29d2b0892d5e009469c55d49df37974375c9b391965d4fcc5",
+          "former_subtask_boundaries": [],
+          "episode_index": 196
+        },
+        {
+          "task": "912",
+          "source_episode": 18,
+          "source_index": 18,
+          "length": 203,
+          "numeric_sha256": "cfad993c2b34795185fa815430d4151b8e8a293a449f17548239e7d1cb31c53c",
+          "videos_sha256": "413c0a4a37ea30a1a47969836a26b1bf3db76a2235322d0269618f804c8f6c46",
+          "former_subtask_boundaries": [],
+          "episode_index": 197
+        },
+        {
+          "task": "912",
+          "source_episode": 20,
+          "source_index": 20,
+          "length": 213,
+          "numeric_sha256": "c6c0c5548f469c023c51efaf0550de9b2fa2372db8d2216c808b630b4cbbc7bc",
+          "videos_sha256": "221ee9aa43b7afca2589eeb48efd5667717f18758bb456627fd413ff4d5051e9",
+          "former_subtask_boundaries": [],
+          "episode_index": 198
+        },
+        {
+          "task": "912",
+          "source_episode": 21,
+          "source_index": 21,
+          "length": 243,
+          "numeric_sha256": "c92eb5a7cd5e9c59eeacefb90985d9b37a55d13329e2d688859fca6223ae1d7d",
+          "videos_sha256": "f485d777025dff9cc1def4fbb8a21def10553c5c9150d36e41f44c210b14dc1d",
+          "former_subtask_boundaries": [],
+          "episode_index": 199
+        },
+        {
+          "task": "912",
+          "source_episode": 22,
+          "source_index": 22,
+          "length": 220,
+          "numeric_sha256": "f559ed86c9029bcf45cf5db503a2c6ca14229ed0d9cc1b1b797f3db85e23edbc",
+          "videos_sha256": "adf6207a401ad20505fe31bb0e029305d78b0de9997fa82fbc7648731ce2a889",
+          "former_subtask_boundaries": [],
+          "episode_index": 200
+        },
+        {
+          "task": "912",
+          "source_episode": 23,
+          "source_index": 23,
+          "length": 223,
+          "numeric_sha256": "14327bf330a1010b5dfca1068a1240b29d5272abf400b5b35fd6b91b24e68041",
+          "videos_sha256": "ce87d6fe9ecadd3b02e731f0c938cb9f0015aa7d047289333ce60374fa598feb",
+          "former_subtask_boundaries": [],
+          "episode_index": 201
+        },
+        {
+          "task": "912",
+          "source_episode": 24,
+          "source_index": 24,
+          "length": 232,
+          "numeric_sha256": "8282ee0155611f533e00ee38a2e07ff27b56c6ac320d641060cd07e435359b7c",
+          "videos_sha256": "766fd728fb00773a71c206466f738ce4598daeedcbb4f0b2bba6853d3beb8bfc",
+          "former_subtask_boundaries": [],
+          "episode_index": 202
+        },
+        {
+          "task": "912",
+          "source_episode": 25,
+          "source_index": 25,
+          "length": 256,
+          "numeric_sha256": "e9fb4bb7e4c08c8575fb2c8f439e852960a7845452ac3316eee447d84a4bf491",
+          "videos_sha256": "0a29adaa5cab4ae0e3c9a7ce9944da476c1b9a32478e72512431e39697a8f66e",
+          "former_subtask_boundaries": [],
+          "episode_index": 203
+        },
+        {
+          "task": "912",
+          "source_episode": 27,
+          "source_index": 27,
+          "length": 201,
+          "numeric_sha256": "b6fec99089161e13164dd82a2003eff92c3ab91bc36298af5bc8e1c91348f962",
+          "videos_sha256": "b701368936047735c77d493a184cdd064cd6e5c8131d86ac1d4314090b218b1e",
+          "former_subtask_boundaries": [],
+          "episode_index": 204
+        },
+        {
+          "task": "912",
+          "source_episode": 28,
+          "source_index": 28,
+          "length": 209,
+          "numeric_sha256": "2f99fca164351959e168d24e08cd9e5bf9b0a6aa97b24310c1b65f840fedca94",
+          "videos_sha256": "89fc4b0467f6355f709b8ee278d468ba694ef020af6c914676bec266182b7824",
+          "former_subtask_boundaries": [],
+          "episode_index": 205
+        },
+        {
+          "task": "912",
+          "source_episode": 29,
+          "source_index": 29,
+          "length": 212,
+          "numeric_sha256": "43d44ff15b62de151fbbe5ba72faf317f61624d7e1ad6599627626c36b296af5",
+          "videos_sha256": "31bea8f4d1ad2a704f1b079dc658764b457d7e5ba39fc49b4317d1b607b0f188",
+          "former_subtask_boundaries": [],
+          "episode_index": 206
+        },
+        {
+          "task": "912",
+          "source_episode": 30,
+          "source_index": 30,
+          "length": 201,
+          "numeric_sha256": "47922981b0c37f694ed9fe3a31eba31f1faaa5f2e23ec66e194499a41c2cc262",
+          "videos_sha256": "285b3e41f1928209a592609051841b07e508f46767321c8bfe5cefdc406ec96e",
+          "former_subtask_boundaries": [],
+          "episode_index": 207
+        },
+        {
+          "task": "912",
+          "source_episode": 31,
+          "source_index": 31,
+          "length": 222,
+          "numeric_sha256": "3c4ee4afbd3c37107e8494a54a97f6a3ea9ed365f83c6d10a2e7539af50006b7",
+          "videos_sha256": "89445dca8ced4714a93e66e11a6b639111f120c21ae509d6f7f3b9e7ca8570bf",
+          "former_subtask_boundaries": [],
+          "episode_index": 208
+        },
+        {
+          "task": "912",
+          "source_episode": 32,
+          "source_index": 32,
+          "length": 203,
+          "numeric_sha256": "b0bee382f5e35b301ca88072a7a4dfde2852b99a82066d436f82c2d69c9add40",
+          "videos_sha256": "fb33602f244dcaf8a5e5a221d26135d179f80c8bd9a8ebb685d5b79ed6054ac9",
+          "former_subtask_boundaries": [],
+          "episode_index": 209
+        },
+        {
+          "task": "912",
+          "source_episode": 33,
+          "source_index": 33,
+          "length": 212,
+          "numeric_sha256": "ed90213432312a362c8caa69cdb24f6a9b3074e016bb392e9b271b1a19ba78da",
+          "videos_sha256": "d0e3a735bb0a54b8765db671d631334c412f8d60966bf38dc1dfdfc4cda02845",
+          "former_subtask_boundaries": [],
+          "episode_index": 210
+        },
+        {
+          "task": "912",
+          "source_episode": 34,
+          "source_index": 34,
+          "length": 197,
+          "numeric_sha256": "aee520ee737f45602a93fc74e05bffd3063ad08296953e37963de29ff0868bb6",
+          "videos_sha256": "17d1743bf392d462a11c11b2a2a43736797d514a8af93ddd22787871bdd18e0d",
+          "former_subtask_boundaries": [],
+          "episode_index": 211
+        },
+        {
+          "task": "912",
+          "source_episode": 35,
+          "source_index": 35,
+          "length": 236,
+          "numeric_sha256": "c6a89e573698dc09dd245fa3fa09c233bb080343a45944b94bd4cacca061cafe",
+          "videos_sha256": "b33812c8469299a8beec510d56ed5e59cb4ee773d3f1269e8e9c450cf38c03cb",
+          "former_subtask_boundaries": [],
+          "episode_index": 212
+        },
+        {
+          "task": "912",
+          "source_episode": 36,
+          "source_index": 36,
+          "length": 209,
+          "numeric_sha256": "4350bc9db3849dfd1c281e028680757be7025f2bbf3b782033981bc78ba23b30",
+          "videos_sha256": "5f20287b2cd755b4c8bf668c1825983bc58332181d14d2d8fb82315a4b43b072",
+          "former_subtask_boundaries": [],
+          "episode_index": 213
+        },
+        {
+          "task": "912",
+          "source_episode": 37,
+          "source_index": 37,
+          "length": 212,
+          "numeric_sha256": "b0b7c8f3117c1648e2607ea8bbc19121016842eae70f059b0261598ea1716c37",
+          "videos_sha256": "bca6f5b9731ae78fe72d0c93f20efe10a8dbcca581b71b6fbaeb1dc72de9f092",
+          "former_subtask_boundaries": [],
+          "episode_index": 214
+        },
+        {
+          "task": "912",
+          "source_episode": 38,
+          "source_index": 38,
+          "length": 199,
+          "numeric_sha256": "fdddfb59bc9eea3615526cabc24773b63a08bc8f5b6f7b02fec7f83858894062",
+          "videos_sha256": "7fccb3e111790bd8c8f77a5312beeccaf1109bbaaafccc3c2d92d4f60cb6f246",
+          "former_subtask_boundaries": [],
+          "episode_index": 215
+        },
+        {
+          "task": "912",
+          "source_episode": 39,
+          "source_index": 39,
+          "length": 206,
+          "numeric_sha256": "5bd6e6c59e5d585bb5b868c923dffad0af8093b5a061efbf80a0a067cdb1c69b",
+          "videos_sha256": "6c98c111f011014e02daf1f828f29b65d0ec41760c26af2883bd38694aa15a14",
+          "former_subtask_boundaries": [],
+          "episode_index": 216
+        },
+        {
+          "task": "912",
+          "source_episode": 40,
+          "source_index": 40,
+          "length": 239,
+          "numeric_sha256": "b50e627e0676a5bb3ca1cf441dbb2e6dc5d75eb3ca05979445584f7719e2c963",
+          "videos_sha256": "61cc787aa1805739be91bc5daddeffefa03daf6091ee707bbbb95eea73dc61d9",
+          "former_subtask_boundaries": [],
+          "episode_index": 217
+        },
+        {
+          "task": "912",
+          "source_episode": 41,
+          "source_index": 41,
+          "length": 211,
+          "numeric_sha256": "38f969c8c1e52b10d7f485eef7f54faf7a84233bf4bb45cc757a04ad170498aa",
+          "videos_sha256": "8502a8b7e0897c5721e216666850d5173a3561cccd8f2cad4d02887650717b8c",
+          "former_subtask_boundaries": [],
+          "episode_index": 218
+        },
+        {
+          "task": "912",
+          "source_episode": 42,
+          "source_index": 42,
+          "length": 203,
+          "numeric_sha256": "56e8e9d7a05b4faebd4dc8d0a5c4cf8a8e22f56d38d88bd1b9715144f438b7ff",
+          "videos_sha256": "41ce8aca735fb959808736938e02e8cac7ae486773d3e7514d28f97d66fe065e",
+          "former_subtask_boundaries": [],
+          "episode_index": 219
+        },
+        {
+          "task": "912",
+          "source_episode": 43,
+          "source_index": 43,
+          "length": 225,
+          "numeric_sha256": "88d38714bd81e4599d8b52fe8a135c98d0d10bf8fec151b84a1eb5d560c3605a",
+          "videos_sha256": "0da74e24d304791b36fa9933d5e4313faa14150adbf2a40673085411421b08fd",
+          "former_subtask_boundaries": [],
+          "episode_index": 220
+        },
+        {
+          "task": "912",
+          "source_episode": 44,
+          "source_index": 44,
+          "length": 246,
+          "numeric_sha256": "dd5a7d654951e1eb0db936de44c7e70e1ee400c5b12bd8096d9c268424d47f01",
+          "videos_sha256": "e3ad204a6a6c64a830ef833d46947487b8d2dbd18f01b50b3a70ab8a76cb4ece",
+          "former_subtask_boundaries": [],
+          "episode_index": 221
+        },
+        {
+          "task": "912",
+          "source_episode": 45,
+          "source_index": 45,
+          "length": 211,
+          "numeric_sha256": "e213f1df87eafda47317112daea1cd770cd599cb7acb5ee361b96b24d5095306",
+          "videos_sha256": "962b500472db34d85e53d2b47285320b2741604be5f8b53ff5d7ca0d2f346a96",
+          "former_subtask_boundaries": [],
+          "episode_index": 222
+        },
+        {
+          "task": "912",
+          "source_episode": 46,
+          "source_index": 46,
+          "length": 203,
+          "numeric_sha256": "1197ae64b4fb40ecba9e6f78cca559b737eeff023381bc9fd465b3fb84cb88bc",
+          "videos_sha256": "c2a952bc40a0681e4a9c6379684ed4cbbd4038cbf3feefbf9dd87e01a6d120ed",
+          "former_subtask_boundaries": [],
+          "episode_index": 223
+        },
+        {
+          "task": "912",
+          "source_episode": 47,
+          "source_index": 47,
+          "length": 208,
+          "numeric_sha256": "5182a448bd19412066ca25c6a3f955fd560a4c3cd3fd169ef34ba50b8619c9fe",
+          "videos_sha256": "034e4ebf489f31bf3abd2819837a0c85ad4e304a46621212145f3e2cec283a45",
+          "former_subtask_boundaries": [],
+          "episode_index": 224
+        },
+        {
+          "task": "912",
+          "source_episode": 48,
+          "source_index": 48,
+          "length": 225,
+          "numeric_sha256": "7b32ff11e4e854bba1d520e461f478f76a26953fe8a400709e2afd3b5e0b7049",
+          "videos_sha256": "33aaecacc204e2ef5c6c95bc8b20b111cacb534288d2768860aae94cebf8dbec",
+          "former_subtask_boundaries": [],
+          "episode_index": 225
+        },
+        {
+          "task": "912",
+          "source_episode": 49,
+          "source_index": 49,
+          "length": 159,
+          "numeric_sha256": "72c183950f10b2f43f352072af6eee740e9413f0103f6b4a0fe3ed0f7e3e550d",
+          "videos_sha256": "f99005911d7d2e664d80e54bbcf4553dcdaa4586596193f035c2e47a0b874d4d",
+          "former_subtask_boundaries": [],
+          "episode_index": 226
+        },
+        {
+          "task": "912",
+          "source_episode": 50,
+          "source_index": 50,
+          "length": 177,
+          "numeric_sha256": "943906bae8f997d844014c610505d3d845e4645997a20c503bb40f9ca2ca4bef",
+          "videos_sha256": "be4a851eaf1896b9eed5995641bcd4579a195596be98d1b15690a1be0b387795",
+          "former_subtask_boundaries": [],
+          "episode_index": 227
+        },
+        {
+          "task": "912",
+          "source_episode": 51,
+          "source_index": 51,
+          "length": 163,
+          "numeric_sha256": "2ce63dfddef27c8e66efc6dce7f50666db08bd9344a45aa9ad0e8f93c5f7175e",
+          "videos_sha256": "1a17b99e47f0795df379e78e1bfc63b703df270df3eecc6dbf8e8b55f5bffd2e",
+          "former_subtask_boundaries": [],
+          "episode_index": 228
+        },
+        {
+          "task": "912",
+          "source_episode": 52,
+          "source_index": 52,
+          "length": 174,
+          "numeric_sha256": "3146c49e836619ba7e7762f08d634b09eff561a8d6656e0ace13117aeb644798",
+          "videos_sha256": "b085b1e81ff99945f55e6299df728717a3ac11b1a44bc93c34cfbaea1a7ac6b7",
+          "former_subtask_boundaries": [],
+          "episode_index": 229
+        },
+        {
+          "task": "912",
+          "source_episode": 53,
+          "source_index": 53,
+          "length": 165,
+          "numeric_sha256": "9a3ee04e1e4a11f47ce738405e5ed63a3905883080bae6cf600e1cdaab0c5d59",
+          "videos_sha256": "36da34b700bdcc8b95c5f1a309824459afbe309cfdc4f6d0d5f359c7a99f4929",
+          "former_subtask_boundaries": [],
+          "episode_index": 230
+        },
+        {
+          "task": "912",
+          "source_episode": 54,
+          "source_index": 54,
+          "length": 155,
+          "numeric_sha256": "93210e6dccfc2fe275c7c1428215af79ad9b37e5bc9049e6e0d8ea00d78c981b",
+          "videos_sha256": "c8aa2f0e973daf497709cbffdb806e2215d4716ecd509531bfa1b12287d91aa6",
+          "former_subtask_boundaries": [],
+          "episode_index": 231
+        },
+        {
+          "task": "912",
+          "source_episode": 55,
+          "source_index": 55,
+          "length": 153,
+          "numeric_sha256": "858a7fc59038e127a856513ecb4a1bec3cab2db4a514ef1468e2eb0bcd367f66",
+          "videos_sha256": "543abff72b84c6b58e7cb2477ee9b06daecc0c816d07ae02cbb76fb5a97149e6",
+          "former_subtask_boundaries": [],
+          "episode_index": 232
+        },
+        {
+          "task": "912",
+          "source_episode": 56,
+          "source_index": 56,
+          "length": 162,
+          "numeric_sha256": "8d9e4916e0d79d76026f1fae3ca497f5fc0854dbde82dafb0efd9c2c8c84f50c",
+          "videos_sha256": "108d729a61ab4c418fabe13bf851cd5be2b50cfb34fb6598c1f199418af7c62f",
+          "former_subtask_boundaries": [],
+          "episode_index": 233
+        },
+        {
+          "task": "912",
+          "source_episode": 57,
+          "source_index": 57,
+          "length": 153,
+          "numeric_sha256": "ab7192ab693bf271b16384e13265f44aaf415a6ca37ec6cfb96ca9f5572d653f",
+          "videos_sha256": "db2334d6e199abfe1d842e37d26d31c89ba56d26b59cbab9e051025506cd16a0",
+          "former_subtask_boundaries": [],
+          "episode_index": 234
+        },
+        {
+          "task": "912",
+          "source_episode": 58,
+          "source_index": 58,
+          "length": 169,
+          "numeric_sha256": "a092fd9f9a22f32bb2cf3ca697f2a17c0d39644319b080eba3d6e6875636b1e2",
+          "videos_sha256": "808f3b9b002b79f4461a4a41996274ff70841b72a6b7e2361fe62ffb1b8268e1",
+          "former_subtask_boundaries": [],
+          "episode_index": 235
+        },
+        {
+          "task": "912",
+          "source_episode": 59,
+          "source_index": 59,
+          "length": 168,
+          "numeric_sha256": "8681a69ffa2aff69fbf1990cbe2f5273336fd0fb83bf84493a5e81517ac0f549",
+          "videos_sha256": "e366906c4d8407b18882a170c5ff551fc885142be0ba0d2c23163cc7187838b7",
+          "former_subtask_boundaries": [],
+          "episode_index": 236
+        },
+        {
+          "task": "912",
+          "source_episode": 60,
+          "source_index": 60,
+          "length": 160,
+          "numeric_sha256": "4ee82f266b15f93025cb7f96f171ed915f6653049a8dee3a5130d6086c9ba49c",
+          "videos_sha256": "2eb13f8dc3d4c289e1874e1e8a3214054af32fed03b26dfdb4ecee3630a99dff",
+          "former_subtask_boundaries": [],
+          "episode_index": 237
+        },
+        {
+          "task": "912",
+          "source_episode": 62,
+          "source_index": 62,
+          "length": 188,
+          "numeric_sha256": "b45e2291a4ed948c8f1f5f85aff5eac4eea8a2399d70c56412a28c3331bc8421",
+          "videos_sha256": "136793df5162f7a7ee4bf7b8d6a7588faa469bdfc18dd93c4c37497fc12b9dcf",
+          "former_subtask_boundaries": [],
+          "episode_index": 238
+        },
+        {
+          "task": "912",
+          "source_episode": 63,
+          "source_index": 63,
+          "length": 159,
+          "numeric_sha256": "07d8da2b23c93a359fd98f1424947e6edcc12d70a16085944ecaf5a5aae20d4e",
+          "videos_sha256": "0936599e2fd1b2da2aadb69d4b33e0eb131f4d0899ae93229a968d273ef2a700",
+          "former_subtask_boundaries": [],
+          "episode_index": 239
+        },
+        {
+          "task": "912",
+          "source_episode": 64,
+          "source_index": 64,
+          "length": 196,
+          "numeric_sha256": "8d5e16f92131dec191073d1f4eec179065d4bfb537607ae9aca14ac71aae135a",
+          "videos_sha256": "2f19829fd16a25262beb9bc1d633870a8d3b89951a74b00f6537f1f766af5f44",
+          "former_subtask_boundaries": [],
+          "episode_index": 240
+        },
+        {
+          "task": "912",
+          "source_episode": 65,
+          "source_index": 65,
+          "length": 163,
+          "numeric_sha256": "975566ce0b7fda0a29e1d131024833ae53fe7ce4f76c7b917a693e1266b6d7bd",
+          "videos_sha256": "263550c6313a40242219990a4ea09bbc18ad2b139c1d84714ecc634bcc775a2c",
+          "former_subtask_boundaries": [],
+          "episode_index": 241
+        },
+        {
+          "task": "912",
+          "source_episode": 66,
+          "source_index": 66,
+          "length": 171,
+          "numeric_sha256": "6b891ad8402dca2deada4d7f6ca6360946d05ea305b990e8d97ccee26357fae8",
+          "videos_sha256": "64bb7d8f77b96671c41ba5496194933a461b7e864d0b6ca8f78f2feb5c161a29",
+          "former_subtask_boundaries": [],
+          "episode_index": 242
+        },
+        {
+          "task": "912",
+          "source_episode": 67,
+          "source_index": 67,
+          "length": 155,
+          "numeric_sha256": "31d445285c6a2cb59d22d0a6843ee40e61a8a29951fe3e24550e043dfadd36ee",
+          "videos_sha256": "a15717b49a0cd0688a4ba820e3c6b15578ff4ec0e168bc306beb9c1f49e6ddf0",
+          "former_subtask_boundaries": [],
+          "episode_index": 243
+        },
+        {
+          "task": "912",
+          "source_episode": 68,
+          "source_index": 68,
+          "length": 165,
+          "numeric_sha256": "bbe7c7edddb822de7723def57119d60253d0dc4dda7e3270107cb46f79802279",
+          "videos_sha256": "bcc83a46e137689b692b980017733c4c58608451d6b464fe69e7c7a32d40a468",
+          "former_subtask_boundaries": [],
+          "episode_index": 244
+        },
+        {
+          "task": "912",
+          "source_episode": 70,
+          "source_index": 70,
+          "length": 165,
+          "numeric_sha256": "c408f8d0a1bffc3bbe9f480825c18a3d272ffc43307579a5729eafa790d59ae7",
+          "videos_sha256": "ec948454f5afb5c8ce60eb08a11e8ac6e19bf6f10305469b82c8698bb9064888",
+          "former_subtask_boundaries": [],
+          "episode_index": 245
+        },
+        {
+          "task": "912",
+          "source_episode": 71,
+          "source_index": 71,
+          "length": 174,
+          "numeric_sha256": "41235ea24533fd289c5a6fb38442fa3735327c9761b0802e27acfbbd8865eee0",
+          "videos_sha256": "3d3345acb459b2f07da8dd2708c24d39e432cd2d3a4d1d2e0f30116b3d63b690",
+          "former_subtask_boundaries": [],
+          "episode_index": 246
+        },
+        {
+          "task": "912",
+          "source_episode": 72,
+          "source_index": 72,
+          "length": 175,
+          "numeric_sha256": "49c2fab18dbfefb8400205cab838cc1fd855e060028b4d9874273c08f12f85af",
+          "videos_sha256": "54ccd4d3d627939066b5c7e749ebdc5113eeb014f5164a3fa9cd78a04f29fc4c",
+          "former_subtask_boundaries": [],
+          "episode_index": 247
+        },
+        {
+          "task": "912",
+          "source_episode": 73,
+          "source_index": 73,
+          "length": 177,
+          "numeric_sha256": "56fc74b2a7d4eb20874d410ea7538716fe3f7e64ee8477c50bad5f121c496a50",
+          "videos_sha256": "32873f716f26956964e99eb0db4ddf13f29ab358cb6876c5d2c79239259bf520",
+          "former_subtask_boundaries": [],
+          "episode_index": 248
+        },
+        {
+          "task": "912",
+          "source_episode": 75,
+          "source_index": 75,
+          "length": 179,
+          "numeric_sha256": "4ea231d97d8ebd5861330fbdac5e48fc0219208c287ad3ece5fcc49832e00948",
+          "videos_sha256": "4b74426161e6ccf378552cebbe562be10b6415fa41c8144c12b124ededfefd53",
+          "former_subtask_boundaries": [],
+          "episode_index": 249
+        },
+        {
+          "task": "912",
+          "source_episode": 76,
+          "source_index": 76,
+          "length": 161,
+          "numeric_sha256": "0ca6abd77192ef280cba3863e23531ff7367a2bd9e895592f1a593de6cd9021b",
+          "videos_sha256": "6dd28f24ed4e41999e489db9668175b2fb9de9446886128d442013f1481f2aad",
+          "former_subtask_boundaries": [],
+          "episode_index": 250
+        },
+        {
+          "task": "912",
+          "source_episode": 77,
+          "source_index": 77,
+          "length": 184,
+          "numeric_sha256": "ea1e99f4e3bd992eac9c669920ebb68a200ba722b0431efdbb411b44170e1bde",
+          "videos_sha256": "86b8013233230594357ef02a34a853e105a58e6b48705e473b3f34b50b416019",
+          "former_subtask_boundaries": [],
+          "episode_index": 251
+        },
+        {
+          "task": "912",
+          "source_episode": 78,
+          "source_index": 78,
+          "length": 179,
+          "numeric_sha256": "6e86871180c8c30f27718cc70aee9f9559e9f9c549de16516863434895bd63ce",
+          "videos_sha256": "a7bc3c08fb647febc18b6b571d99658e2b229f04b773525247df16f206169f5f",
+          "former_subtask_boundaries": [],
+          "episode_index": 252
+        },
+        {
+          "task": "912",
+          "source_episode": 80,
+          "source_index": 80,
+          "length": 161,
+          "numeric_sha256": "46295093b28cc4d6bd9e9cf64455e36bab323d740099746e2d9e99b420d64fab",
+          "videos_sha256": "f2d1e7316a724786244a43066d946434b4731fc5c1b2a21b02f24d824985e360",
+          "former_subtask_boundaries": [],
+          "episode_index": 253
+        },
+        {
+          "task": "912",
+          "source_episode": 81,
+          "source_index": 81,
+          "length": 164,
+          "numeric_sha256": "e317280a305ced8b5330b507c6216b93317f02acbf02c597d3634a5224111470",
+          "videos_sha256": "42e007500ecde9fad31325acfd3eecd27e796b0d04152ef0e6fafc478e5f5430",
+          "former_subtask_boundaries": [],
+          "episode_index": 254
+        },
+        {
+          "task": "912",
+          "source_episode": 82,
+          "source_index": 82,
+          "length": 165,
+          "numeric_sha256": "1ba6f3a1023142e44d363100fbbc741033cb10ac5a56477a6b2ef5ab417a73e2",
+          "videos_sha256": "9563d00ba14ad48917a5c75f6798484276d5f6d0682939bc59781a12e90afb05",
+          "former_subtask_boundaries": [],
+          "episode_index": 255
+        },
+        {
+          "task": "912",
+          "source_episode": 83,
+          "source_index": 83,
+          "length": 195,
+          "numeric_sha256": "ee7d056a39d31f9e4c1c4cd1eb3bd7c9b122f302b8fcef1f3c62dae8a3221de0",
+          "videos_sha256": "11bf813b006e4f9a9df1055dd08a0f47b6b684765d473ddb1963e78142d626e9",
+          "former_subtask_boundaries": [],
+          "episode_index": 256
+        },
+        {
+          "task": "912",
+          "source_episode": 84,
+          "source_index": 84,
+          "length": 148,
+          "numeric_sha256": "4cd99e5a38ba2f9e574079eb31292a875f1bb517b906eaa45f79deb79f25ca13",
+          "videos_sha256": "215199a32467c76d0d84257a48f160a125a94f4a42d68b2c9a985612579965c5",
+          "former_subtask_boundaries": [],
+          "episode_index": 257
+        },
+        {
+          "task": "912",
+          "source_episode": 85,
+          "source_index": 85,
+          "length": 153,
+          "numeric_sha256": "2011e725200d6bc7e2f8308701ea29c1da555924c571633d48d6c5445ed2d074",
+          "videos_sha256": "9f59bec5d7fadd9e1d3f38eec9db8bd9be082f0ea26da616de5762a3604c6345",
+          "former_subtask_boundaries": [],
+          "episode_index": 258
+        },
+        {
+          "task": "912",
+          "source_episode": 87,
+          "source_index": 87,
+          "length": 161,
+          "numeric_sha256": "4932b560a3f5b335dba0a988ced203ec87cc99ca66a89cb8f1c1928433ebcfa9",
+          "videos_sha256": "97b822f714bc690bf519b5fd2cb6a3465ae6a026d6faf7fc2c88fb970ae08910",
+          "former_subtask_boundaries": [],
+          "episode_index": 259
+        },
+        {
+          "task": "912",
+          "source_episode": 89,
+          "source_index": 89,
+          "length": 180,
+          "numeric_sha256": "31b13a5157b8ecf6022157acea6aeff85069031c0c2eccbdf0ed6d798edb1d90",
+          "videos_sha256": "f5a16fea8368d438acdff845429f5cdc74cabfed1c4c0fff24858ca113854bec",
+          "former_subtask_boundaries": [],
+          "episode_index": 260
+        },
+        {
+          "task": "912",
+          "source_episode": 92,
+          "source_index": 92,
+          "length": 170,
+          "numeric_sha256": "d11e12e8bbc0ef2fe914d1e9ed3502894680ec9c6ed7c31e79a3445daeeeabfe",
+          "videos_sha256": "d5bffe33ec44ee49edfc7635cc74663938da9779a6fb404d7723e7c051bac441",
+          "former_subtask_boundaries": [],
+          "episode_index": 261
+        },
+        {
+          "task": "912",
+          "source_episode": 93,
+          "source_index": 93,
+          "length": 173,
+          "numeric_sha256": "ae3d99eaa629feff3dc16a456ae5c209ba928aeb8efd45b69ef4a08fc1522e79",
+          "videos_sha256": "876edd645c512b917bdf3efea5a7e0254ba239b483158356c077e23e1f597bab",
+          "former_subtask_boundaries": [],
+          "episode_index": 262
+        },
+        {
+          "task": "912",
+          "source_episode": 94,
+          "source_index": 94,
+          "length": 216,
+          "numeric_sha256": "9d1cb4d8dce8fa9baea2fa93f2f51376bc33b006c0119aa7053d0773146a4550",
+          "videos_sha256": "3dda46f0d19f3a663569c434f1772bf89c92eba49eb3376bbe0453bfd3afbbda",
+          "former_subtask_boundaries": [],
+          "episode_index": 263
+        },
+        {
+          "task": "912",
+          "source_episode": 95,
+          "source_index": 95,
+          "length": 207,
+          "numeric_sha256": "a73cedfe4f48578f7602ca8a9627d2338ef6292e350d7b4b9f21d2291a048be4",
+          "videos_sha256": "3bb504c90113bfbf7b948ebe2a2e3e48ea1b9c728fda2b615df78a85dc3196db",
+          "former_subtask_boundaries": [],
+          "episode_index": 264
+        },
+        {
+          "task": "912",
+          "source_episode": 96,
+          "source_index": 96,
+          "length": 221,
+          "numeric_sha256": "2a63253dcf6d075268d08bc51dee3445c3390fbfd89731afad736b56fb6b57be",
+          "videos_sha256": "e5fc3073283a631ce72d13eb803d4b009cd98c1c58e35a66f0cb0a66966728da",
+          "former_subtask_boundaries": [],
+          "episode_index": 265
+        },
+        {
+          "task": "912",
+          "source_episode": 97,
+          "source_index": 97,
+          "length": 203,
+          "numeric_sha256": "8c36b0defe34c5241119cad3098120ba6bb828ca8dc55801a8362d4eff2f926b",
+          "videos_sha256": "179520319d47f7080f80804da1438961996c1d65f45fa2fde73d6778bd7e99b0",
+          "former_subtask_boundaries": [],
+          "episode_index": 266
+        },
+        {
+          "task": "912",
+          "source_episode": 98,
+          "source_index": 98,
+          "length": 217,
+          "numeric_sha256": "c7eaefb5fa704ad878b2414b1198ea3bed178550a125a41daebef1c47caf94e7",
+          "videos_sha256": "276862bf4e9ad5f990d9718c274abc0753c4014ca1bc8ac8033fa695bb3f941c",
+          "former_subtask_boundaries": [],
+          "episode_index": 267
+        }
+      ],
+      "safe_starts": {
+        "0": [
+          [
+            0,
+            200
+          ]
+        ],
+        "1": [
+          [
+            0,
+            207
+          ]
+        ],
+        "2": [
+          [
+            0,
+            185
+          ]
+        ],
+        "3": [
+          [
+            0,
+            221
+          ]
+        ],
+        "4": [
+          [
+            0,
+            215
+          ]
+        ],
+        "5": [
+          [
+            0,
+            201
+          ]
+        ],
+        "6": [
+          [
+            0,
+            204
+          ]
+        ],
+        "7": [
+          [
+            0,
+            179
+          ]
+        ],
+        "8": [
+          [
+            0,
+            177
+          ]
+        ],
+        "9": [
+          [
+            0,
+            260
+          ]
+        ],
+        "10": [
+          [
+            0,
+            228
+          ]
+        ],
+        "11": [
+          [
+            0,
+            196
+          ]
+        ],
+        "12": [
+          [
+            0,
+            227
+          ]
+        ],
+        "13": [
+          [
+            0,
+            249
+          ]
+        ],
+        "14": [
+          [
+            0,
+            216
+          ]
+        ],
+        "15": [
+          [
+            0,
+            220
+          ]
+        ],
+        "16": [
+          [
+            0,
+            187
+          ]
+        ],
+        "17": [
+          [
+            0,
+            197
+          ]
+        ],
+        "18": [
+          [
+            0,
+            183
+          ]
+        ],
+        "19": [
+          [
+            0,
+            206
+          ]
+        ],
+        "20": [
+          [
+            0,
+            213
+          ]
+        ],
+        "21": [
+          [
+            0,
+            201
+          ]
+        ],
+        "22": [
+          [
+            0,
+            202
+          ]
+        ],
+        "23": [
+          [
+            0,
+            211
+          ]
+        ],
+        "24": [
+          [
+            0,
+            199
+          ]
+        ],
+        "25": [
+          [
+            0,
+            202
+          ]
+        ],
+        "26": [
+          [
+            0,
+            190
+          ]
+        ],
+        "27": [
+          [
+            0,
+            189
+          ]
+        ],
+        "28": [
+          [
+            0,
+            188
+          ]
+        ],
+        "29": [
+          [
+            0,
+            174
+          ]
+        ],
+        "30": [
+          [
+            0,
+            175
+          ]
+        ],
+        "31": [
+          [
+            0,
+            181
+          ]
+        ],
+        "32": [
+          [
+            0,
+            189
+          ]
+        ],
+        "33": [
+          [
+            0,
+            199
+          ]
+        ],
+        "34": [
+          [
+            0,
+            177
+          ]
+        ],
+        "35": [
+          [
+            0,
+            206
+          ]
+        ],
+        "36": [
+          [
+            0,
+            210
+          ]
+        ],
+        "37": [
+          [
+            0,
+            194
+          ]
+        ],
+        "38": [
+          [
+            0,
+            199
+          ]
+        ],
+        "39": [
+          [
+            0,
+            191
+          ]
+        ],
+        "40": [
+          [
+            0,
+            196
+          ]
+        ],
+        "41": [
+          [
+            0,
+            203
+          ]
+        ],
+        "42": [
+          [
+            0,
+            180
+          ]
+        ],
+        "43": [
+          [
+            0,
+            120
+          ]
+        ],
+        "44": [
+          [
+            0,
+            145
+          ]
+        ],
+        "45": [
+          [
+            0,
+            114
+          ]
+        ],
+        "46": [
+          [
+            0,
+            109
+          ]
+        ],
+        "47": [
+          [
+            0,
+            111
+          ]
+        ],
+        "48": [
+          [
+            0,
+            112
+          ]
+        ],
+        "49": [
+          [
+            0,
+            116
+          ]
+        ],
+        "50": [
+          [
+            0,
+            113
+          ]
+        ],
+        "51": [
+          [
+            0,
+            98
+          ]
+        ],
+        "52": [
+          [
+            0,
+            110
+          ]
+        ],
+        "53": [
+          [
+            0,
+            110
+          ]
+        ],
+        "54": [
+          [
+            0,
+            105
+          ]
+        ],
+        "55": [
+          [
+            0,
+            122
+          ]
+        ],
+        "56": [
+          [
+            0,
+            122
+          ]
+        ],
+        "57": [
+          [
+            0,
+            105
+          ]
+        ],
+        "58": [
+          [
+            0,
+            128
+          ]
+        ],
+        "59": [
+          [
+            0,
+            119
+          ]
+        ],
+        "60": [
+          [
+            0,
+            122
+          ]
+        ],
+        "61": [
+          [
+            0,
+            105
+          ]
+        ],
+        "62": [
+          [
+            0,
+            132
+          ]
+        ],
+        "63": [
+          [
+            0,
+            103
+          ]
+        ],
+        "64": [
+          [
+            0,
+            112
+          ]
+        ],
+        "65": [
+          [
+            0,
+            128
+          ]
+        ],
+        "66": [
+          [
+            0,
+            104
+          ]
+        ],
+        "67": [
+          [
+            0,
+            125
+          ]
+        ],
+        "68": [
+          [
+            0,
+            108
+          ]
+        ],
+        "69": [
+          [
+            0,
+            110
+          ]
+        ],
+        "70": [
+          [
+            0,
+            92
+          ]
+        ],
+        "71": [
+          [
+            0,
+            91
+          ]
+        ],
+        "72": [
+          [
+            0,
+            90
+          ]
+        ],
+        "73": [
+          [
+            0,
+            99
+          ]
+        ],
+        "74": [
+          [
+            0,
+            98
+          ]
+        ],
+        "75": [
+          [
+            0,
+            90
+          ]
+        ],
+        "76": [
+          [
+            0,
+            103
+          ]
+        ],
+        "77": [
+          [
+            0,
+            108
+          ]
+        ],
+        "78": [
+          [
+            0,
+            107
+          ]
+        ],
+        "79": [
+          [
+            0,
+            112
+          ]
+        ],
+        "80": [
+          [
+            0,
+            112
+          ]
+        ],
+        "81": [
+          [
+            0,
+            111
+          ]
+        ],
+        "82": [
+          [
+            0,
+            106
+          ]
+        ],
+        "83": [
+          [
+            0,
+            129
+          ]
+        ],
+        "84": [
+          [
+            0,
+            113
+          ]
+        ],
+        "85": [
+          [
+            0,
+            96
+          ]
+        ],
+        "86": [
+          [
+            0,
+            91
+          ]
+        ],
+        "87": [
+          [
+            0,
+            98
+          ]
+        ],
+        "88": [
+          [
+            0,
+            110
+          ]
+        ],
+        "89": [
+          [
+            0,
+            206
+          ]
+        ],
+        "90": [
+          [
+            0,
+            182
+          ]
+        ],
+        "91": [
+          [
+            0,
+            187
+          ]
+        ],
+        "92": [
+          [
+            0,
+            203
+          ]
+        ],
+        "93": [
+          [
+            0,
+            201
+          ]
+        ],
+        "94": [
+          [
+            0,
+            185
+          ]
+        ],
+        "95": [
+          [
+            0,
+            291
+          ]
+        ],
+        "96": [
+          [
+            0,
+            185
+          ]
+        ],
+        "97": [
+          [
+            0,
+            193
+          ]
+        ],
+        "98": [
+          [
+            0,
+            205
+          ]
+        ],
+        "99": [
+          [
+            0,
+            178
+          ]
+        ],
+        "100": [
+          [
+            0,
+            176
+          ]
+        ],
+        "101": [
+          [
+            0,
+            171
+          ]
+        ],
+        "102": [
+          [
+            0,
+            200
+          ]
+        ],
+        "103": [
+          [
+            0,
+            190
+          ]
+        ],
+        "104": [
+          [
+            0,
+            170
+          ]
+        ],
+        "105": [
+          [
+            0,
+            182
+          ]
+        ],
+        "106": [
+          [
+            0,
+            191
+          ]
+        ],
+        "107": [
+          [
+            0,
+            196
+          ]
+        ],
+        "108": [
+          [
+            0,
+            198
+          ]
+        ],
+        "109": [
+          [
+            0,
+            181
+          ]
+        ],
+        "110": [
+          [
+            0,
+            196
+          ]
+        ],
+        "111": [
+          [
+            0,
+            194
+          ]
+        ],
+        "112": [
+          [
+            0,
+            173
+          ]
+        ],
+        "113": [
+          [
+            0,
+            170
+          ]
+        ],
+        "114": [
+          [
+            0,
+            169
+          ]
+        ],
+        "115": [
+          [
+            0,
+            182
+          ]
+        ],
+        "116": [
+          [
+            0,
+            185
+          ]
+        ],
+        "117": [
+          [
+            0,
+            190
+          ]
+        ],
+        "118": [
+          [
+            0,
+            196
+          ]
+        ],
+        "119": [
+          [
+            0,
+            160
+          ]
+        ],
+        "120": [
+          [
+            0,
+            158
+          ]
+        ],
+        "121": [
+          [
+            0,
+            173
+          ]
+        ],
+        "122": [
+          [
+            0,
+            153
+          ]
+        ],
+        "123": [
+          [
+            0,
+            153
+          ]
+        ],
+        "124": [
+          [
+            0,
+            163
+          ]
+        ],
+        "125": [
+          [
+            0,
+            185
+          ]
+        ],
+        "126": [
+          [
+            0,
+            160
+          ]
+        ],
+        "127": [
+          [
+            0,
+            194
+          ]
+        ],
+        "128": [
+          [
+            0,
+            198
+          ]
+        ],
+        "129": [
+          [
+            0,
+            191
+          ]
+        ],
+        "130": [
+          [
+            0,
+            173
+          ]
+        ],
+        "131": [
+          [
+            0,
+            126
+          ]
+        ],
+        "132": [
+          [
+            0,
+            142
+          ]
+        ],
+        "133": [
+          [
+            0,
+            112
+          ]
+        ],
+        "134": [
+          [
+            0,
+            108
+          ]
+        ],
+        "135": [
+          [
+            0,
+            136
+          ]
+        ],
+        "136": [
+          [
+            0,
+            124
+          ]
+        ],
+        "137": [
+          [
+            0,
+            143
+          ]
+        ],
+        "138": [
+          [
+            0,
+            147
+          ]
+        ],
+        "139": [
+          [
+            0,
+            150
+          ]
+        ],
+        "140": [
+          [
+            0,
+            120
+          ]
+        ],
+        "141": [
+          [
+            0,
+            126
+          ]
+        ],
+        "142": [
+          [
+            0,
+            129
+          ]
+        ],
+        "143": [
+          [
+            0,
+            145
+          ]
+        ],
+        "144": [
+          [
+            0,
+            128
+          ]
+        ],
+        "145": [
+          [
+            0,
+            133
+          ]
+        ],
+        "146": [
+          [
+            0,
+            129
+          ]
+        ],
+        "147": [
+          [
+            0,
+            137
+          ]
+        ],
+        "148": [
+          [
+            0,
+            131
+          ]
+        ],
+        "149": [
+          [
+            0,
+            124
+          ]
+        ],
+        "150": [
+          [
+            0,
+            134
+          ]
+        ],
+        "151": [
+          [
+            0,
+            151
+          ]
+        ],
+        "152": [
+          [
+            0,
+            121
+          ]
+        ],
+        "153": [
+          [
+            0,
+            136
+          ]
+        ],
+        "154": [
+          [
+            0,
+            125
+          ]
+        ],
+        "155": [
+          [
+            0,
+            116
+          ]
+        ],
+        "156": [
+          [
+            0,
+            147
+          ]
+        ],
+        "157": [
+          [
+            0,
+            123
+          ]
+        ],
+        "158": [
+          [
+            0,
+            171
+          ]
+        ],
+        "159": [
+          [
+            0,
+            121
+          ]
+        ],
+        "160": [
+          [
+            0,
+            137
+          ]
+        ],
+        "161": [
+          [
+            0,
+            138
+          ]
+        ],
+        "162": [
+          [
+            0,
+            149
+          ]
+        ],
+        "163": [
+          [
+            0,
+            126
+          ]
+        ],
+        "164": [
+          [
+            0,
+            140
+          ]
+        ],
+        "165": [
+          [
+            0,
+            151
+          ]
+        ],
+        "166": [
+          [
+            0,
+            141
+          ]
+        ],
+        "167": [
+          [
+            0,
+            128
+          ]
+        ],
+        "168": [
+          [
+            0,
+            155
+          ]
+        ],
+        "169": [
+          [
+            0,
+            122
+          ]
+        ],
+        "170": [
+          [
+            0,
+            112
+          ]
+        ],
+        "171": [
+          [
+            0,
+            131
+          ]
+        ],
+        "172": [
+          [
+            0,
+            132
+          ]
+        ],
+        "173": [
+          [
+            0,
+            130
+          ]
+        ],
+        "174": [
+          [
+            0,
+            140
+          ]
+        ],
+        "175": [
+          [
+            0,
+            148
+          ]
+        ],
+        "176": [
+          [
+            0,
+            145
+          ]
+        ],
+        "177": [
+          [
+            0,
+            142
+          ]
+        ],
+        "178": [
+          [
+            0,
+            132
+          ]
+        ],
+        "179": [
+          [
+            0,
+            174
+          ]
+        ],
+        "180": [
+          [
+            0,
+            163
+          ]
+        ],
+        "181": [
+          [
+            0,
+            157
+          ]
+        ],
+        "182": [
+          [
+            0,
+            155
+          ]
+        ],
+        "183": [
+          [
+            0,
+            163
+          ]
+        ],
+        "184": [
+          [
+            0,
+            167
+          ]
+        ],
+        "185": [
+          [
+            0,
+            155
+          ]
+        ],
+        "186": [
+          [
+            0,
+            148
+          ]
+        ],
+        "187": [
+          [
+            0,
+            176
+          ]
+        ],
+        "188": [
+          [
+            0,
+            183
+          ]
+        ],
+        "189": [
+          [
+            0,
+            172
+          ]
+        ],
+        "190": [
+          [
+            0,
+            204
+          ]
+        ],
+        "191": [
+          [
+            0,
+            178
+          ]
+        ],
+        "192": [
+          [
+            0,
+            166
+          ]
+        ],
+        "193": [
+          [
+            0,
+            193
+          ]
+        ],
+        "194": [
+          [
+            0,
+            208
+          ]
+        ],
+        "195": [
+          [
+            0,
+            174
+          ]
+        ],
+        "196": [
+          [
+            0,
+            184
+          ]
+        ],
+        "197": [
+          [
+            0,
+            180
+          ]
+        ],
+        "198": [
+          [
+            0,
+            190
+          ]
+        ],
+        "199": [
+          [
+            0,
+            220
+          ]
+        ],
+        "200": [
+          [
+            0,
+            197
+          ]
+        ],
+        "201": [
+          [
+            0,
+            200
+          ]
+        ],
+        "202": [
+          [
+            0,
+            209
+          ]
+        ],
+        "203": [
+          [
+            0,
+            233
+          ]
+        ],
+        "204": [
+          [
+            0,
+            178
+          ]
+        ],
+        "205": [
+          [
+            0,
+            186
+          ]
+        ],
+        "206": [
+          [
+            0,
+            189
+          ]
+        ],
+        "207": [
+          [
+            0,
+            178
+          ]
+        ],
+        "208": [
+          [
+            0,
+            199
+          ]
+        ],
+        "209": [
+          [
+            0,
+            180
+          ]
+        ],
+        "210": [
+          [
+            0,
+            189
+          ]
+        ],
+        "211": [
+          [
+            0,
+            174
+          ]
+        ],
+        "212": [
+          [
+            0,
+            213
+          ]
+        ],
+        "213": [
+          [
+            0,
+            186
+          ]
+        ],
+        "214": [
+          [
+            0,
+            189
+          ]
+        ],
+        "215": [
+          [
+            0,
+            176
+          ]
+        ],
+        "216": [
+          [
+            0,
+            183
+          ]
+        ],
+        "217": [
+          [
+            0,
+            216
+          ]
+        ],
+        "218": [
+          [
+            0,
+            188
+          ]
+        ],
+        "219": [
+          [
+            0,
+            180
+          ]
+        ],
+        "220": [
+          [
+            0,
+            202
+          ]
+        ],
+        "221": [
+          [
+            0,
+            223
+          ]
+        ],
+        "222": [
+          [
+            0,
+            188
+          ]
+        ],
+        "223": [
+          [
+            0,
+            180
+          ]
+        ],
+        "224": [
+          [
+            0,
+            185
+          ]
+        ],
+        "225": [
+          [
+            0,
+            202
+          ]
+        ],
+        "226": [
+          [
+            0,
+            136
+          ]
+        ],
+        "227": [
+          [
+            0,
+            154
+          ]
+        ],
+        "228": [
+          [
+            0,
+            140
+          ]
+        ],
+        "229": [
+          [
+            0,
+            151
+          ]
+        ],
+        "230": [
+          [
+            0,
+            142
+          ]
+        ],
+        "231": [
+          [
+            0,
+            132
+          ]
+        ],
+        "232": [
+          [
+            0,
+            130
+          ]
+        ],
+        "233": [
+          [
+            0,
+            139
+          ]
+        ],
+        "234": [
+          [
+            0,
+            130
+          ]
+        ],
+        "235": [
+          [
+            0,
+            146
+          ]
+        ],
+        "236": [
+          [
+            0,
+            145
+          ]
+        ],
+        "237": [
+          [
+            0,
+            137
+          ]
+        ],
+        "238": [
+          [
+            0,
+            165
+          ]
+        ],
+        "239": [
+          [
+            0,
+            136
+          ]
+        ],
+        "240": [
+          [
+            0,
+            173
+          ]
+        ],
+        "241": [
+          [
+            0,
+            140
+          ]
+        ],
+        "242": [
+          [
+            0,
+            148
+          ]
+        ],
+        "243": [
+          [
+            0,
+            132
+          ]
+        ],
+        "244": [
+          [
+            0,
+            142
+          ]
+        ],
+        "245": [
+          [
+            0,
+            142
+          ]
+        ],
+        "246": [
+          [
+            0,
+            151
+          ]
+        ],
+        "247": [
+          [
+            0,
+            152
+          ]
+        ],
+        "248": [
+          [
+            0,
+            154
+          ]
+        ],
+        "249": [
+          [
+            0,
+            156
+          ]
+        ],
+        "250": [
+          [
+            0,
+            138
+          ]
+        ],
+        "251": [
+          [
+            0,
+            161
+          ]
+        ],
+        "252": [
+          [
+            0,
+            156
+          ]
+        ],
+        "253": [
+          [
+            0,
+            138
+          ]
+        ],
+        "254": [
+          [
+            0,
+            141
+          ]
+        ],
+        "255": [
+          [
+            0,
+            142
+          ]
+        ],
+        "256": [
+          [
+            0,
+            172
+          ]
+        ],
+        "257": [
+          [
+            0,
+            125
+          ]
+        ],
+        "258": [
+          [
+            0,
+            130
+          ]
+        ],
+        "259": [
+          [
+            0,
+            138
+          ]
+        ],
+        "260": [
+          [
+            0,
+            157
+          ]
+        ],
+        "261": [
+          [
+            0,
+            147
+          ]
+        ],
+        "262": [
+          [
+            0,
+            150
+          ]
+        ],
+        "263": [
+          [
+            0,
+            193
+          ]
+        ],
+        "264": [
+          [
+            0,
+            184
+          ]
+        ],
+        "265": [
+          [
+            0,
+            198
+          ]
+        ],
+        "266": [
+          [
+            0,
+            180
+          ]
+        ],
+        "267": [
+          [
+            0,
+            194
+          ]
+        ]
+      },
+      "safe_windows": 42962
+    },
+    "validation": {
+      "episodes": 30,
+      "frames": 5536,
+      "source_counts": {
+        "906": 10,
+        "907": 10,
+        "912": 10
+      },
+      "episode_map": [
+        {
+          "task": "906",
+          "source_episode": 18,
+          "source_index": 18,
+          "length": 228,
+          "numeric_sha256": "8bb3d5042ab922a442f59abcc9271b96cb8303564446c57cb5ee266e1ac3de4e",
+          "videos_sha256": "554114fc18c7785d4a5c2cd975eba5de502407b2ce54061fcefe13825c708be5",
+          "former_subtask_boundaries": [],
+          "episode_index": 0
+        },
+        {
+          "task": "906",
+          "source_episode": 21,
+          "source_index": 21,
+          "length": 204,
+          "numeric_sha256": "2dfbccb24a573197cdd772971e458f6129af02b1e12d5d58ea5b7a2a2af97dda",
+          "videos_sha256": "cfafff19d1f0d7940077f272ecfd5c5efb58469b8c772b44dc52f449d4faf10b",
+          "former_subtask_boundaries": [],
+          "episode_index": 1
+        },
+        {
+          "task": "906",
+          "source_episode": 27,
+          "source_index": 27,
+          "length": 214,
+          "numeric_sha256": "7aa3e40e5edac6115a2421c8fc3d5c67aa0ca79e65081503ac347ee22c44156d",
+          "videos_sha256": "75fd8e7e5b2c5e1ee39a4c32dea2e2c1b32d409904ae26e1f3f3d485ed76ab75",
+          "former_subtask_boundaries": [],
+          "episode_index": 2
+        },
+        {
+          "task": "906",
+          "source_episode": 33,
+          "source_index": 33,
+          "length": 197,
+          "numeric_sha256": "5fc9b1bec8e87e63b7b6d34620282d46e8bb52b8fc6ef4079ab8d499cc79623a",
+          "videos_sha256": "db25b49ecc39741ecd5f4aab1c6a5917a709e12f4b4ee8a04457abcc22cb2e0b",
+          "former_subtask_boundaries": [],
+          "episode_index": 3
+        },
+        {
+          "task": "906",
+          "source_episode": 39,
+          "source_index": 39,
+          "length": 217,
+          "numeric_sha256": "d804b66f842d02323b425ed46b26a7223032db33060322fd5ac767920fb1e114",
+          "videos_sha256": "a2d126b3cd3711ac5065b69546177eda174193ff999ad81dedc65400b5cf8b9a",
+          "former_subtask_boundaries": [],
+          "episode_index": 4
+        },
+        {
+          "task": "906",
+          "source_episode": 40,
+          "source_index": 40,
+          "length": 210,
+          "numeric_sha256": "bcf66835b5399079f9b62cd5a48b8022994fc7f5a2b85bb17fd10cb1690f3fdf",
+          "videos_sha256": "e5f2d8e84395ab48809e5a09d78f9bdd26987ad5f7a0fa63ead0ad2e86bd7d32",
+          "former_subtask_boundaries": [],
+          "episode_index": 5
+        },
+        {
+          "task": "906",
+          "source_episode": 51,
+          "source_index": 51,
+          "length": 155,
+          "numeric_sha256": "4d923abc1778e9cbdd5bd45b833117d20162e8f0a7dfeab8074b11b050eaf848",
+          "videos_sha256": "3b2fb383c6e62b7e47fac227e6f084a45642fefd1076fa81077c65b270e7d743",
+          "former_subtask_boundaries": [],
+          "episode_index": 6
+        },
+        {
+          "task": "906",
+          "source_episode": 57,
+          "source_index": 57,
+          "length": 135,
+          "numeric_sha256": "c902649dd98cb87aa92916f776797d900a0f60564b3ef9d7b565e68fbb948bab",
+          "videos_sha256": "415e80d9e1e2ce6ea3cda2e6178433864405159e1f426a37a1ba6246bd27a184",
+          "former_subtask_boundaries": [],
+          "episode_index": 7
+        },
+        {
+          "task": "906",
+          "source_episode": 78,
+          "source_index": 78,
+          "length": 137,
+          "numeric_sha256": "aa261736133f2fff2d8398b6e10300f997107c0055880d45be2b1fce9f4b5809",
+          "videos_sha256": "5643f60bbeefa3a47bf3a34b190b84ec21445e4c2a56c1f04468f8f8c20450b3",
+          "former_subtask_boundaries": [],
+          "episode_index": 8
+        },
+        {
+          "task": "906",
+          "source_episode": 96,
+          "source_index": 96,
+          "length": 126,
+          "numeric_sha256": "9661b3788c2c03a032077991a0f166e5f13c700b8b6e69b1c25868ebd2dec064",
+          "videos_sha256": "e13a0add58156bdc13d7cd5afc9add96fc54c6712448f3ecab63223059b1de70",
+          "former_subtask_boundaries": [],
+          "episode_index": 9
+        },
+        {
+          "task": "907",
+          "source_episode": 7,
+          "source_index": 7,
+          "length": 211,
+          "numeric_sha256": "5a4d12be1b4df20a5a5d7a29d3be57600bb82245acbe7b31ee543c738ecda955",
+          "videos_sha256": "f872ab160716cf57f0596911af4b638bc8b445e070122d0e0ed119b458b22189",
+          "former_subtask_boundaries": [],
+          "episode_index": 10
+        },
+        {
+          "task": "907",
+          "source_episode": 26,
+          "source_index": 26,
+          "length": 193,
+          "numeric_sha256": "ac5a518be203f3a03e46f80c8b0a10952baab1a00e120d766b9b6ef3c45f26e4",
+          "videos_sha256": "ae79f9d6e92eacdebb5d22db4f1c2f9349e32bb345088944c394cab247fb4991",
+          "former_subtask_boundaries": [],
+          "episode_index": 11
+        },
+        {
+          "task": "907",
+          "source_episode": 34,
+          "source_index": 34,
+          "length": 176,
+          "numeric_sha256": "6db543ce75217692b0ff7e8229c3f224d9fdf17d3d0b11d4eef78f0ebc729043",
+          "videos_sha256": "088e4b140e8a47f9b7039295889201f9ac462d70bb5bb66a326acfc36c03ba80",
+          "former_subtask_boundaries": [],
+          "episode_index": 12
+        },
+        {
+          "task": "907",
+          "source_episode": 38,
+          "source_index": 38,
+          "length": 183,
+          "numeric_sha256": "eb86ce50c6c57471128dbbb55d15983f23a26c8e3aa8c4c5366bc7aaa058fada",
+          "videos_sha256": "2e311a453a059aa5e34038b9db76005dd8d2d35c93cac35901cb2af64dbfa43c",
+          "former_subtask_boundaries": [],
+          "episode_index": 13
+        },
+        {
+          "task": "907",
+          "source_episode": 40,
+          "source_index": 40,
+          "length": 202,
+          "numeric_sha256": "2031b729e3abbec60d9c1ffb40f610f69832ced2fc0844d7b436289d5c56b214",
+          "videos_sha256": "1a4ed5410bdb6e1888b8e11753a57d652fd2f35ee24b587098bef58bdd9aed74",
+          "former_subtask_boundaries": [],
+          "episode_index": 14
+        },
+        {
+          "task": "907",
+          "source_episode": 42,
+          "source_index": 42,
+          "length": 212,
+          "numeric_sha256": "2092362ebbdb820a4bc88467aac23d089fcd0661b8a4da5887fbb1dc86ad1d66",
+          "videos_sha256": "8d2f90105b850bc5f207c5df4668d1f5fcbe3f1036e90022f98832fc6d84fdf2",
+          "former_subtask_boundaries": [],
+          "episode_index": 15
+        },
+        {
+          "task": "907",
+          "source_episode": 45,
+          "source_index": 45,
+          "length": 186,
+          "numeric_sha256": "075113c46a7393a9dc0db59e6b28fcbb7b9c6f5d9542a9d9b35b54c6fb38adbd",
+          "videos_sha256": "028ed303b4aea01e6b792ec3b1398f809cc2af6b687786c541c8d9d43e085bc7",
+          "former_subtask_boundaries": [],
+          "episode_index": 16
+        },
+        {
+          "task": "907",
+          "source_episode": 46,
+          "source_index": 46,
+          "length": 199,
+          "numeric_sha256": "85aba5203b17fa74b3627ce2f6402428ec0778fba776b6d7841dc98bc18065a1",
+          "videos_sha256": "fc2a2f8d8253c363e1204966dd67c9e85cfb95a46980f409080715515ae6d952",
+          "former_subtask_boundaries": [],
+          "episode_index": 17
+        },
+        {
+          "task": "907",
+          "source_episode": 56,
+          "source_index": 56,
+          "length": 136,
+          "numeric_sha256": "a4bda91697fe484d08c8bfe5cd2c22f3b17ada4d93d89f204f269975a04eac96",
+          "videos_sha256": "da44e7aa03be5edc8a95ce26b54cdee8b41e9cde86152cc86c62fd73ece28c15",
+          "former_subtask_boundaries": [],
+          "episode_index": 18
+        },
+        {
+          "task": "907",
+          "source_episode": 79,
+          "source_index": 79,
+          "length": 161,
+          "numeric_sha256": "d22e63a8b441097bbb6ced799d5f679f404916c0f64c9611f3ee4a6bb7a96286",
+          "videos_sha256": "17c50bb6fbd24570dabe042475a1c51b9f6e20a288736bb412707e4b77b13396",
+          "former_subtask_boundaries": [],
+          "episode_index": 19
+        },
+        {
+          "task": "912",
+          "source_episode": 19,
+          "source_index": 19,
+          "length": 216,
+          "numeric_sha256": "a58c65f92e7095258af45b3c26848390a21e161e8298f479a7f8841243d0a8ab",
+          "videos_sha256": "6f077b2d4ead39fe9b61085197f5cd6b5d833fc7964663b5b331f6d4735152b5",
+          "former_subtask_boundaries": [],
+          "episode_index": 20
+        },
+        {
+          "task": "912",
+          "source_episode": 26,
+          "source_index": 26,
+          "length": 215,
+          "numeric_sha256": "a239afe261663b18e1b2f937759cafef65ddafe86ae4c4300ad83b9f75446347",
+          "videos_sha256": "80e8bbe482fc5f5854d15edde83241a447db82621b52cde85e1c28e59f0cae2d",
+          "former_subtask_boundaries": [],
+          "episode_index": 21
+        },
+        {
+          "task": "912",
+          "source_episode": 61,
+          "source_index": 61,
+          "length": 164,
+          "numeric_sha256": "c11e3f9fe5131af0ade29b6994d750354ae7557f84ce564e0e8217cc729caee8",
+          "videos_sha256": "71fdc3faa06ab4bb9719fdc0c59e800b1582afbf3e01a014c7b21a3e30923885",
+          "former_subtask_boundaries": [],
+          "episode_index": 22
+        },
+        {
+          "task": "912",
+          "source_episode": 69,
+          "source_index": 69,
+          "length": 174,
+          "numeric_sha256": "ba99b9775ae9e4ddb3df1cc9919146c3a06f12b43543d9ce1f51e92bc62b8f0d",
+          "videos_sha256": "04335fb2b82d17cdc18154438b9b825b9049c24018d85df62be41ca0ac515d5a",
+          "former_subtask_boundaries": [],
+          "episode_index": 23
+        },
+        {
+          "task": "912",
+          "source_episode": 74,
+          "source_index": 74,
+          "length": 214,
+          "numeric_sha256": "0d578dddd19f106c92feab69c51607ec6c3ee861cb5f170692ac188d845713a9",
+          "videos_sha256": "a4a0c57272f066c303552ff553df012fb984614e592e644544e93c693ab9afe5",
+          "former_subtask_boundaries": [],
+          "episode_index": 24
+        },
+        {
+          "task": "912",
+          "source_episode": 79,
+          "source_index": 79,
+          "length": 172,
+          "numeric_sha256": "b0ac96e6bf5bf09f04ae92b3783eceee2cd961c1ddc930c7c8f22155d43d8e50",
+          "videos_sha256": "d8def2ef5302c2d8b37670736ca45f19f39da0834c336fa61a7f3f6ebd146864",
+          "former_subtask_boundaries": [],
+          "episode_index": 25
+        },
+        {
+          "task": "912",
+          "source_episode": 86,
+          "source_index": 86,
+          "length": 177,
+          "numeric_sha256": "fb300ca04d09c97c2c27cd181d8348b00c75c0196198b97837179eceb7d189d0",
+          "videos_sha256": "3c1ca6193f5a732574d3612bf53f32441f3b3af9ed8d89956df9f3bb769bcff1",
+          "former_subtask_boundaries": [],
+          "episode_index": 26
+        },
+        {
+          "task": "912",
+          "source_episode": 88,
+          "source_index": 88,
+          "length": 166,
+          "numeric_sha256": "664adbfe43ba8e3cf2761589a2e5d2b24eb62e159e39b707b82bf527658ee3be",
+          "videos_sha256": "cb7f4839778558df534bf1a9e6fe204d4c6421b7f1400984322bf9289acc4ca0",
+          "former_subtask_boundaries": [],
+          "episode_index": 27
+        },
+        {
+          "task": "912",
+          "source_episode": 90,
+          "source_index": 90,
+          "length": 174,
+          "numeric_sha256": "9464fb6b553645ce23c5fc5963fe9bee79112b2aab868c8faddb1ebcaa05de3d",
+          "videos_sha256": "c8199a786ecc149c6072797a5fc6051bface245ec1758ba18239402ddd7e5789",
+          "former_subtask_boundaries": [],
+          "episode_index": 28
+        },
+        {
+          "task": "912",
+          "source_episode": 91,
+          "source_index": 91,
+          "length": 182,
+          "numeric_sha256": "aa4962ba26f84c1b6aa8fb75bc9ed5cebc83942e6b4fa13b365e419b58514252",
+          "videos_sha256": "442df740fa1c89366599df53c27777443e9c3fd744d8d5c49f0d9044dce1307f",
+          "former_subtask_boundaries": [],
+          "episode_index": 29
+        }
+      ],
+      "safe_starts": {
+        "0": [
+          [
+            0,
+            205
+          ]
+        ],
+        "1": [
+          [
+            0,
+            181
+          ]
+        ],
+        "2": [
+          [
+            0,
+            191
+          ]
+        ],
+        "3": [
+          [
+            0,
+            174
+          ]
+        ],
+        "4": [
+          [
+            0,
+            194
+          ]
+        ],
+        "5": [
+          [
+            0,
+            187
+          ]
+        ],
+        "6": [
+          [
+            0,
+            132
+          ]
+        ],
+        "7": [
+          [
+            0,
+            112
+          ]
+        ],
+        "8": [
+          [
+            0,
+            114
+          ]
+        ],
+        "9": [
+          [
+            0,
+            103
+          ]
+        ],
+        "10": [
+          [
+            0,
+            188
+          ]
+        ],
+        "11": [
+          [
+            0,
+            170
+          ]
+        ],
+        "12": [
+          [
+            0,
+            153
+          ]
+        ],
+        "13": [
+          [
+            0,
+            160
+          ]
+        ],
+        "14": [
+          [
+            0,
+            179
+          ]
+        ],
+        "15": [
+          [
+            0,
+            189
+          ]
+        ],
+        "16": [
+          [
+            0,
+            163
+          ]
+        ],
+        "17": [
+          [
+            0,
+            176
+          ]
+        ],
+        "18": [
+          [
+            0,
+            113
+          ]
+        ],
+        "19": [
+          [
+            0,
+            138
+          ]
+        ],
+        "20": [
+          [
+            0,
+            193
+          ]
+        ],
+        "21": [
+          [
+            0,
+            192
+          ]
+        ],
+        "22": [
+          [
+            0,
+            141
+          ]
+        ],
+        "23": [
+          [
+            0,
+            151
+          ]
+        ],
+        "24": [
+          [
+            0,
+            191
+          ]
+        ],
+        "25": [
+          [
+            0,
+            149
+          ]
+        ],
+        "26": [
+          [
+            0,
+            154
+          ]
+        ],
+        "27": [
+          [
+            0,
+            143
+          ]
+        ],
+        "28": [
+          [
+            0,
+            151
+          ]
+        ],
+        "29": [
+          [
+            0,
+            159
+          ]
+        ]
+      },
+      "safe_windows": 4846
+    }
+  }
+}

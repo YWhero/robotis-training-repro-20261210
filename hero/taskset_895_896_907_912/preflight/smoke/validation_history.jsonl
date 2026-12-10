@@ -1,0 +1,2 @@
+{"eval_loss": 1.3897918264071147, "eval_windows": 6, "eval_runtime": 0.33480777125805616, "eval_task_895_loss": 1.2759901881217957, "eval_task_896_loss": 1.4722036123275757, "eval_task_907_loss": 1.5370241403579712, "eval_task_912_loss": 1.388771414756775, "step": 2}
+{"eval_loss": 1.3897918264071147, "eval_windows": 6, "eval_runtime": 0.46817846316844225, "eval_task_895_loss": 1.2759901881217957, "eval_task_896_loss": 1.4722036123275757, "eval_task_907_loss": 1.5370241403579712, "eval_task_912_loss": 1.388771414756775, "step": 3}

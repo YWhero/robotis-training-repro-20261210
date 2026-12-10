@@ -1,0 +1,45 @@
+{
+  "action_cleanup": {
+    "completed_at_utc": "2026-11-16T20:18:31.753611+00:00",
+    "removed": [
+      "model-00002-of-00003.safetensors",
+      "model-00001-of-00003.safetensors",
+      "model-00003-of-00003.safetensors",
+      "model.safetensors.index.json"
+    ],
+    "removed_bytes": 12576331705,
+    "repo_id": "RobotisSW/Task905-943-GR00T-VisionKL-Tactile",
+    "revision": "cef0653dbca86b05997cfb9f76e4f9308eb1425c"
+  },
+  "active_wandb_url": "https://wandb.ai/donggunkim-kyung-hee-university/sw-tuning-sh5-905-943/runs/a510d8da",
+  "final_action_checkpoint": "checkpoints/groot/task905_943_vlm_action/checkpoint-100000",
+  "hf_repo": "RobotisSW/Task905-943-GR00T-VisionKL-Tactile",
+  "phase": "complete",
+  "selected_vision_step": 1000,
+  "tmux_session": "task905_943_two_stage",
+  "updated_at_kst": "2026-11-17T05:18:31.757274+09:00",
+  "vision_cleanup": {
+    "completed_at_utc": "2026-11-15T10:19:33.548037+00:00",
+    "removed": [
+      "model-00002-of-00003.safetensors",
+      "model-00001-of-00003.safetensors",
+      "model-00003-of-00003.safetensors",
+      "model.safetensors.index.json",
+      "checkpoint-1000"
+    ],
+    "removed_bytes": 28415593288,
+    "repo_id": "RobotisSW/Task905-943-GR00T-VisionKL-Tactile",
+    "revision": "98b6f372bac61f6c43203ae0d22908dd80c91655"
+  },
+  "vlm_export": "checkpoints/vision/task905_943_vision_kl-vlm.safetensors",
+  "wandb": {
+    "action": {
+      "id": "a510d8da",
+      "url": "https://wandb.ai/donggunkim-kyung-hee-university/sw-tuning-sh5-905-943/runs/a510d8da"
+    },
+    "vision": {
+      "id": "adf39ca4",
+      "url": "https://wandb.ai/donggunkim-kyung-hee-university/sw-tuning-sh5-905-943/runs/adf39ca4"
+    }
+  }
+}

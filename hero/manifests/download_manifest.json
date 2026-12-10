@@ -1,0 +1,607 @@
+{
+  "schema_version": 1,
+  "created_at_kst": "2026-10-02T16:50:53.446894+09:00",
+  "target_root": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero",
+  "public_source_baseline": {
+    "repo_url": "https://github.com/NVIDIA/Isaac-GR00T.git",
+    "commit": "626af89d3e914ec92eab5323e23b9ed44a7b26c8",
+    "target_relative_directory": "Isaac-GR00T",
+    "verification": "Public commit exists; main is only local branch, no stash. Preserve local overrides from transfer manifest.",
+    "lfs_policy": "Do not automatically download unrelated aarch64 wheels, demo/media or historical LFS cache.",
+    "local_copy_files": [],
+    "patch_payload_relative_directory": "patches/source"
+  },
+  "model_downloads": [
+    {
+      "role": "base",
+      "repo_type": "model",
+      "repo_id": "nvidia/GR00T-N1.7-3B",
+      "revision": "2fc962b973bccdd5d8ce4f67cc63b264d6886495",
+      "cache_relative_directory": ".cache/huggingface/hub",
+      "requires_approved_account": false,
+      "source_access_verified": true,
+      "target_access_must_be_verified": false,
+      "files": [
+        {
+          "remote_path": "config.json",
+          "size": 2071,
+          "sha256": "54c0367060cd310d0b3343fe72a589860a8b6e8173810164a4ffd6253f52e689"
+        },
+        {
+          "remote_path": "embodiment_id.json",
+          "size": 2145,
+          "sha256": "abc4a749389837416a102d9455a8c089336f2e417afb18565703b9944974bc35"
+        },
+        {
+          "remote_path": "model-00001-of-00002.safetensors",
+          "size": 4990519232,
+          "sha256": "8a1a1d8a33c99103c7c80c136073c5bb8bfe9ca8f7a970c93c033ea89742906d"
+        },
+        {
+          "remote_path": "model-00002-of-00002.safetensors",
+          "size": 1919980184,
+          "sha256": "c3f61940deb2007ba1ad7743013b57f0f8462356151db9655175d7aca2d40661"
+        },
+        {
+          "remote_path": "model.safetensors.index.json",
+          "size": 104985,
+          "sha256": "407804ea5a62f4f8823f48811ae0edbb82fac101e9cf4d7273e6e2f692bb4d59"
+        },
+        {
+          "remote_path": "processor_config.json",
+          "size": 21137,
+          "sha256": "85c1b4690ae090559e79a45193e598b65d6146eedf14750884da65e6d31032be"
+        },
+        {
+          "remote_path": "statistics.json",
+          "size": 4293096
+        }
+      ],
+      "total_bytes": 6914922850,
+      "enabled": true,
+      "migration_action": "Download from the official pinned repository with the explicit models component on the destination; exclude weights from direct transfer.",
+      "category": "pretrained_model_for_training",
+      "target_relative_directory": "models/GR00T-N1.7-3B"
+    },
+    {
+      "role": "cosmos",
+      "repo_type": "model",
+      "repo_id": "nvidia/Cosmos-Reason2-2B",
+      "revision": "9ce19a195e423419c349abfc86fd07178b230561",
+      "cache_relative_directory": ".cache/huggingface/hub",
+      "requires_approved_account": true,
+      "source_access_verified": true,
+      "target_access_must_be_verified": true,
+      "files": [
+        {
+          "remote_path": "chat_template.json",
+          "size": 5502,
+          "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4"
+        },
+        {
+          "remote_path": "config.json",
+          "size": 1505,
+          "sha256": "bec4b3d446efa05807365c9e1cec03ac590836879d02f3a6da879971154bdd3b"
+        },
+        {
+          "remote_path": "generation_config.json",
+          "size": 269,
+          "sha256": "1e241830b48b397cb0900101421df5450baddc7adf01e5fc86b5615865f3bae4"
+        },
+        {
+          "remote_path": "merges.txt",
+          "size": 1671839,
+          "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+        },
+        {
+          "remote_path": "model.safetensors",
+          "size": 4877470304,
+          "sha256": "fa5a6e6ef4fce40216b185cc48a3b24d31637ac3e2ba69c107ed1f389c1e6ede"
+        },
+        {
+          "remote_path": "preprocessor_config.json",
+          "size": 390,
+          "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+        },
+        {
+          "remote_path": "tokenizer.json",
+          "size": 7032403
+        },
+        {
+          "remote_path": "tokenizer_config.json",
+          "size": 10868,
+          "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399"
+        },
+        {
+          "remote_path": "video_preprocessor_config.json",
+          "size": 385,
+          "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+        },
+        {
+          "remote_path": "vocab.json",
+          "size": 2776833
+        }
+      ],
+      "total_bytes": 4888970298,
+      "enabled": true,
+      "migration_action": "Download from the official pinned repository with the explicit models component on the destination; exclude weights from direct transfer.",
+      "category": "pretrained_model_for_training"
+    }
+  ],
+  "environment_rebuild_manifest": "environment_rebuild_manifest.json",
+  "constraints": [
+    "No credentials are stored in this manifest.",
+    "All cache/download/tmp/final files must stay inside target_root.",
+    "Do not confuse transfer size with required restored disk space.",
+    "Use pinned commits, explicit file allowlists, and verify size/hash after download.",
+    "No direct transfer of model weights or datasets. Pretrained base/Cosmos download is a separate explicit restoration step; trained checkpoint downloads are disabled."
+  ],
+  "deferred_model_downloads": [
+    {
+      "role": "paper_towel_recovery4000_full_resume",
+      "repo_type": "model",
+      "repo_id": "RobotisSW/Groot-n17-PaperTowelRoll-Tasks726-729-RightArmOnly-Filtered",
+      "revision": "2fa32124b7795d1f3de2ab1a61a6a3db6c1cc073",
+      "target_relative_directory": "checkpoints/paper_towel_recovery4000/checkpoint-4000",
+      "files": [
+        {
+          "remote_path": "README.md",
+          "target_relative_path": "README.md",
+          "size": 1154,
+          "sha256": "532d79c141172ccb4193c36a4cb5d6cc123a77d14da062aff88e9e4703364183"
+        },
+        {
+          "remote_path": "config.json",
+          "target_relative_path": "config.json",
+          "size": 2146,
+          "sha256": "3b1e3fc1de3cb16d64cddd99dfe81ce3043848f4a8c9d506a2fe4476eacb4e6d"
+        },
+        {
+          "remote_path": "embodiment_id.json",
+          "target_relative_path": "embodiment_id.json",
+          "size": 2226,
+          "sha256": "e0ee9ef7abc2c324318363d2d809631df5524245698021a6477e48f0b2e52f7f"
+        },
+        {
+          "remote_path": "experiment_cfg/conf.yaml",
+          "target_relative_path": "experiment_cfg/conf.yaml",
+          "size": 5194,
+          "sha256": "46062d2860818539a160ec3a50eb2dc09c8f79c9e5bd2a9436e0027f4faf3fa0"
+        },
+        {
+          "remote_path": "experiment_cfg/config.yaml",
+          "target_relative_path": "experiment_cfg/config.yaml",
+          "size": 6389,
+          "sha256": "8bf6a1140276876252b628e3aabd1fe2f12b62b3a17e50cfdd282f9bc6aaab27"
+        },
+        {
+          "remote_path": "experiment_cfg/dataset_statistics.json",
+          "target_relative_path": "experiment_cfg/dataset_statistics.json",
+          "size": 4997,
+          "sha256": "7e879ca92087fbb34a703525d16eeba1e74487a7d7ae641e023adbf4a4e2f182"
+        },
+        {
+          "remote_path": "experiment_cfg/final_model_config.json",
+          "target_relative_path": "experiment_cfg/final_model_config.json",
+          "size": 1478,
+          "sha256": "35125e98c9cb33155a9f15eca395a8b1fd40072a1ec5122bd390d3bfdac9f77c"
+        },
+        {
+          "remote_path": "experiment_cfg/final_processor_config.json",
+          "target_relative_path": "experiment_cfg/final_processor_config.json",
+          "size": 2547528,
+          "sha256": "34e4ef80493db1c49aa8be090ac1eee7d31f429c26aab1e795ba810a4652045a"
+        },
+        {
+          "remote_path": "global_step4000/bf16_zero_pp_rank_0_mp_rank_00_optim_states.pt",
+          "target_relative_path": "global_step4000/bf16_zero_pp_rank_0_mp_rank_00_optim_states.pt",
+          "size": 9723131425,
+          "sha256": "cef1a2a49b4a54cdf2f448d817b3b5dbc6fcad9fa66b7c89b392e4a157286703"
+        },
+        {
+          "remote_path": "global_step4000/bf16_zero_pp_rank_1_mp_rank_00_optim_states.pt",
+          "target_relative_path": "global_step4000/bf16_zero_pp_rank_1_mp_rank_00_optim_states.pt",
+          "size": 9723123937,
+          "sha256": "dad95461794bba256a92fec88c83560ee3fcc831608237a440d3cc39d7acfe38"
+        },
+        {
+          "remote_path": "global_step4000/mp_rank_00_model_states.pt",
+          "target_relative_path": "global_step4000/mp_rank_00_model_states.pt",
+          "size": 9335640879,
+          "sha256": "8ab6949cc6dbb65a83aa8850ae2117d773407f3f4295f16f124375acc3ee6c77"
+        },
+        {
+          "remote_path": "latest",
+          "target_relative_path": "latest",
+          "size": 15,
+          "sha256": "9df5d1153ed4e66efcbbec3baffb1380aebb0a27df0800ce2fd0642feb05d60e"
+        },
+        {
+          "remote_path": "model-00001-of-00002.safetensors",
+          "target_relative_path": "model-00001-of-00002.safetensors",
+          "size": 4990519232,
+          "sha256": "3f6f992b9f3968a8f1063045779e2f96084fb72852251528fa36b5cbf57a8566"
+        },
+        {
+          "remote_path": "model-00002-of-00002.safetensors",
+          "target_relative_path": "model-00002-of-00002.safetensors",
+          "size": 1919980184,
+          "sha256": "146d92030deec1cc73dd573a3832e55a74d6fdda27bcf953c60b7e6bad3d5de1"
+        },
+        {
+          "remote_path": "model.safetensors.index.json",
+          "target_relative_path": "model.safetensors.index.json",
+          "size": 104985,
+          "sha256": "407804ea5a62f4f8823f48811ae0edbb82fac101e9cf4d7273e6e2f692bb4d59"
+        },
+        {
+          "remote_path": "processor_config.json",
+          "target_relative_path": "processor_config.json",
+          "size": 26506,
+          "sha256": "b0864d5c3f81e15acb8d1cdcf6614a1b76b37a6b24350be6a6a6be3719207d18"
+        },
+        {
+          "remote_path": "resume/RESUME.md",
+          "target_relative_path": "resume/RESUME.md",
+          "size": 5579,
+          "sha256": "d1b52fbd0b31795ea993d7ab8949954b212414cab64050c1b6bbb54a7e21c281"
+        },
+        {
+          "remote_path": "resume/dataset_manifest.json",
+          "target_relative_path": "resume/dataset_manifest.json",
+          "size": 406808,
+          "sha256": "e32b0e33f140ec4255d1f06e53173aa43e14d9bf9586be43a0bc5a71b8cf3953"
+        },
+        {
+          "remote_path": "resume/gr00t_training_source.tar.gz",
+          "target_relative_path": "resume/gr00t_training_source.tar.gz",
+          "size": 416953,
+          "sha256": "e8ab02957259a38bead351c3a93f9960068c0a84e0d20fe16815c18f24495556"
+        },
+        {
+          "remote_path": "resume/groot_n17_modality_config_3cam_right_arm_only.py",
+          "target_relative_path": "resume/groot_n17_modality_config_3cam_right_arm_only.py",
+          "size": 1164,
+          "sha256": "f550ebb5c4062a011d1ed00aaf6d351ed01e7b8c1273896de8297885704753e7"
+        },
+        {
+          "remote_path": "resume/left_arm_fixed_pose.json",
+          "target_relative_path": "resume/left_arm_fixed_pose.json",
+          "size": 1259,
+          "sha256": "e99790f385c30aa6e50f018f5cc8d3ce42d7e4fcd43c4ed570e469145d7054f9"
+        },
+        {
+          "remote_path": "resume/modality_3cam_right_arm_only.json",
+          "target_relative_path": "resume/modality_3cam_right_arm_only.json",
+          "size": 746,
+          "sha256": "2b2718548abe059c9d641c682f5b0993c20407d7b7ddfc9cfd01788de4338f84"
+        },
+        {
+          "remote_path": "resume/patch_qwen3_vl_b300.py",
+          "target_relative_path": "resume/patch_qwen3_vl_b300.py",
+          "size": 3358,
+          "sha256": "ed5c028635dacaf2ed162c36ce36f245998bad6eacb93c5109345ce503ec80bb"
+        },
+        {
+          "remote_path": "resume/recovery_context.json",
+          "target_relative_path": "resume/recovery_context.json",
+          "size": 604,
+          "sha256": "a279ce5b9de6d0b3fb0f12d3cecb0acd5928f04cc331b4ec3fc02a44d2d04b9c"
+        },
+        {
+          "remote_path": "resume/requirements_snapshot.txt",
+          "target_relative_path": "resume/requirements_snapshot.txt",
+          "size": 2824,
+          "sha256": "08c0a481816f5693a7ea2bf2d093925c83e3b4b1b34e73e83eb6711ba40a722b"
+        },
+        {
+          "remote_path": "resume/resume_training.sh",
+          "target_relative_path": "resume/resume_training.sh",
+          "size": 2900,
+          "sha256": "c6457d40a9c285c0734d75144238a01ed68c3822ebca7ccb56428523e29a2f8a"
+        },
+        {
+          "remote_path": "resume/setup_environment.sh",
+          "target_relative_path": "resume/setup_environment.sh",
+          "size": 1060,
+          "sha256": "c2fb488a7fec54ce72db95d911a6969142723b754a7b9254b517fc8694525bb0"
+        },
+        {
+          "remote_path": "resume/validate_resume_checkpoint.py",
+          "target_relative_path": "resume/validate_resume_checkpoint.py",
+          "size": 2620,
+          "sha256": "c83548427147adf02a213cb8571b98facb4ff1226b3ba42c8081fce6bb131937"
+        },
+        {
+          "remote_path": "resume_manifest.json",
+          "target_relative_path": "resume_manifest.json",
+          "size": 5074,
+          "sha256": "af702fe044d916ad2c028786eb2366f504b0538366620d59ab1e949ddcc58d0e"
+        },
+        {
+          "remote_path": "rng_state_0.pth",
+          "target_relative_path": "rng_state_0.pth",
+          "size": 14917,
+          "sha256": "0f8f8008ff052d284a8630608b6e09946e26a8f80b83f6435592017da1ed7765"
+        },
+        {
+          "remote_path": "rng_state_1.pth",
+          "target_relative_path": "rng_state_1.pth",
+          "size": 14917,
+          "sha256": "11739ca93229484597b904f86fd7c0d25a5f8120188c1d3c9d0ee745ab1bb564"
+        },
+        {
+          "remote_path": "scheduler.pt",
+          "target_relative_path": "scheduler.pt",
+          "size": 1465,
+          "sha256": "e735feb89f2e1201272c210a226e7690cb2b92d37a1c1eb9a843518a2be8b38f"
+        },
+        {
+          "remote_path": "statistics.json",
+          "target_relative_path": "statistics.json",
+          "size": 4298090,
+          "sha256": "daef4f1aa9ac12e936ec10ccbcb2544043ab53d76d66fba47e9dbd0b4df9e118"
+        },
+        {
+          "remote_path": "trainer_state.json",
+          "target_relative_path": "trainer_state.json",
+          "size": 55404,
+          "sha256": "056726b295abbcab5d29cb9b3eaa56ceae2084c556f0d0fcd10328cd3827e4a8"
+        },
+        {
+          "remote_path": "training_args.bin",
+          "target_relative_path": "training_args.bin",
+          "size": 7953,
+          "sha256": "cc0764f25ba60c376373eca46cebb784119643f7e77f134d0bbe38f071b741db"
+        },
+        {
+          "remote_path": "wandb_config.json",
+          "target_relative_path": "wandb_config.json",
+          "size": 125,
+          "sha256": "33e4f1cabc7726598ce210d1af7ee1d894f503cdbd9bdf9cc4e9d7ab1aa5df93"
+        },
+        {
+          "remote_path": "zero_to_fp32.py",
+          "target_relative_path": "zero_to_fp32.py",
+          "size": 33270,
+          "sha256": "e8a2553b434ac043ec63b022db1e768277acf8d4e70f10a2842db6d238977135"
+        }
+      ],
+      "total_bytes": 35700375365,
+      "verification": "37 local files match immutable remote: 10 LFS hashes and 27 Git blob hashes.",
+      "runtime_requirement": "2-rank ZeRO optimizer state requires validated 1-MIG conversion/loader adaptation; download alone is not successful training resume.",
+      "enabled": false,
+      "migration_action": "Reference only; do not download as part of this migration.",
+      "category": "excluded_trained_model_or_resume_checkpoint"
+    },
+    {
+      "role": "paper_towel_730_732_733_final_model",
+      "repo_type": "model",
+      "repo_id": "RobotisSW/Groot-n17-PaperTowelRoll-Tasks730-732-733-RightArmOnly",
+      "revision": "153bcb1ec105d60ec94d0d29043a2584d8a0c41e",
+      "target_relative_directory": "models/paper_towel_730_732_733",
+      "files": [
+        {
+          "remote_path": "config.json",
+          "target_relative_path": "config.json",
+          "size": 2146,
+          "sha256": "3b1e3fc1de3cb16d64cddd99dfe81ce3043848f4a8c9d506a2fe4476eacb4e6d"
+        },
+        {
+          "remote_path": "experiment_cfg/conf.yaml",
+          "target_relative_path": "experiment_cfg/conf.yaml",
+          "size": 5117,
+          "sha256": "7abcc940dcb36db06e1fb90f4c89473f6cc49424ae13f636041d033bf6915539"
+        },
+        {
+          "remote_path": "experiment_cfg/config.yaml",
+          "target_relative_path": "experiment_cfg/config.yaml",
+          "size": 6311,
+          "sha256": "56e410db08831293d6a86b92903b8ee6cd25f0e64918f881d8d5be7fe0d93b44"
+        },
+        {
+          "remote_path": "experiment_cfg/dataset_statistics.json",
+          "target_relative_path": "experiment_cfg/dataset_statistics.json",
+          "size": 4993,
+          "sha256": "2c629cc97dabe5cc0b07e335de928c181d564cbbb8b5c6502615b678cd681256"
+        },
+        {
+          "remote_path": "experiment_cfg/final_model_config.json",
+          "target_relative_path": "experiment_cfg/final_model_config.json",
+          "size": 1478,
+          "sha256": "35125e98c9cb33155a9f15eca395a8b1fd40072a1ec5122bd390d3bfdac9f77c"
+        },
+        {
+          "remote_path": "experiment_cfg/final_processor_config.json",
+          "target_relative_path": "experiment_cfg/final_processor_config.json",
+          "size": 2547528,
+          "sha256": "34e4ef80493db1c49aa8be090ac1eee7d31f429c26aab1e795ba810a4652045a"
+        },
+        {
+          "remote_path": "model-00001-of-00002.safetensors",
+          "target_relative_path": "model-00001-of-00002.safetensors",
+          "size": 4990519232,
+          "sha256": "ffb3eb2cb458cba9ec81f80ce85088f30f9b2d08b7046be4ddede852e2f0b244"
+        },
+        {
+          "remote_path": "model-00002-of-00002.safetensors",
+          "target_relative_path": "model-00002-of-00002.safetensors",
+          "size": 1919980184,
+          "sha256": "cfadf5e3bb6d564853eff9e13c038541ff8ae9e260a17ad0465735aff05bb5d7"
+        },
+        {
+          "remote_path": "model.safetensors.index.json",
+          "target_relative_path": "model.safetensors.index.json",
+          "size": 104985,
+          "sha256": "407804ea5a62f4f8823f48811ae0edbb82fac101e9cf4d7273e6e2f692bb4d59"
+        },
+        {
+          "remote_path": "embodiment_id.json",
+          "target_relative_path": "processor/embodiment_id.json",
+          "size": 2226,
+          "sha256": "e0ee9ef7abc2c324318363d2d809631df5524245698021a6477e48f0b2e52f7f"
+        },
+        {
+          "remote_path": "processor_config.json",
+          "target_relative_path": "processor/processor_config.json",
+          "size": 26506,
+          "sha256": "b0864d5c3f81e15acb8d1cdcf6614a1b76b37a6b24350be6a6a6be3719207d18"
+        },
+        {
+          "remote_path": "statistics.json",
+          "target_relative_path": "processor/statistics.json",
+          "size": 4298086,
+          "sha256": "ce722f03c84d01744ebba99971e73f86ab58fe978569a6fe687ebfa897fde3b7"
+        },
+        {
+          "remote_path": "training_args.bin",
+          "target_relative_path": "training_args.bin",
+          "size": 7889,
+          "sha256": "f5c98ffd56c0d5648c5b37193a4a8c56fa2e1db31ad15c709f6c54a86bd694cf"
+        },
+        {
+          "remote_path": "wandb_config.json",
+          "target_relative_path": "wandb_config.json",
+          "size": 102,
+          "sha256": "4ee226a1093272e164dfe1492dfbdbe083c36320ae4db977396e56156f88ba3d"
+        }
+      ],
+      "total_bytes": 6917506783,
+      "verification": "Small files currently hash-verified; large weights size-checked with prior complete SHA256 verification marker.",
+      "download_policy": "Download ONLY this 14-file allowlist. Repository-wide download would include unnecessary completed optimizer state.",
+      "enabled": false,
+      "migration_action": "Reference only; do not download as part of this migration.",
+      "category": "excluded_trained_model_or_resume_checkpoint"
+    }
+  ],
+  "updated_at_kst": "2026-10-02T17:15:04.853360+09:00",
+  "scope": "Pinned official GitHub sources, environment packages and explicitly invoked pretrained Hugging Face base/Cosmos downloads for hero restoration. Trained checkpoints remain excluded.",
+  "model_download_policy": "Base/Cosmos are downloaded only by the explicit models component. Historical trained checkpoint/final-model references in deferred_model_downloads stay disabled.",
+  "public_source_baselines": [
+    {
+      "repo_url": "https://github.com/NVIDIA/Isaac-GR00T.git",
+      "commit": "626af89d3e914ec92eab5323e23b9ed44a7b26c8",
+      "target_relative_directory": "Isaac-GR00T",
+      "verification": "Public commit exists; main is only local branch, no stash. Preserve local overrides from transfer manifest.",
+      "lfs_policy": "Do not automatically download unrelated aarch64 wheels, demo/media or historical LFS cache.",
+      "local_copy_files": [],
+      "patch_payload_relative_directory": "patches/source"
+    },
+    {
+      "repo_url": "https://github.com/NVIDIA/Isaac-GR00T.git",
+      "commit": "626af89d3e914ec92eab5323e23b9ed44a7b26c8",
+      "target_relative_directory": "grootn1.7_tune/Isaac-GR00T",
+      "verification": "Public commit exists; main is only local branch, no stash. Preserve local overrides from transfer manifest.",
+      "lfs_policy": "Do not automatically download unrelated aarch64 wheels, demo/media or historical LFS cache.",
+      "local_copy_files": [
+        {
+          "source_relative_path": "CLAUDE.md",
+          "target_relative_path": "AGENTS.md"
+        }
+      ],
+      "patch_payload_relative_directory": "patches/tune-source",
+      "excluded_baseline_paths": [
+        "demo_data/.gitignore",
+        "demo_data/cube_to_bowl_5/data/chunk-000/episode_000000.parquet",
+        "demo_data/cube_to_bowl_5/data/chunk-000/episode_000001.parquet",
+        "demo_data/cube_to_bowl_5/data/chunk-000/episode_000002.parquet",
+        "demo_data/cube_to_bowl_5/data/chunk-000/episode_000003.parquet",
+        "demo_data/cube_to_bowl_5/data/chunk-000/episode_000004.parquet",
+        "demo_data/cube_to_bowl_5/meta/episodes.jsonl",
+        "demo_data/cube_to_bowl_5/meta/info.json",
+        "demo_data/cube_to_bowl_5/meta/modality.json",
+        "demo_data/cube_to_bowl_5/meta/relative_stats.json",
+        "demo_data/cube_to_bowl_5/meta/stats.json",
+        "demo_data/cube_to_bowl_5/meta/tasks.jsonl",
+        "demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.front/episode_000000.mp4",
+        "demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.front/episode_000001.mp4",
+        "demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.front/episode_000002.mp4",
+        "demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.front/episode_000003.mp4",
+        "demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.front/episode_000004.mp4",
+        "demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.wrist/episode_000000.mp4",
+        "demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.wrist/episode_000001.mp4",
+        "demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.wrist/episode_000002.mp4",
+        "demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.wrist/episode_000003.mp4",
+        "demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.wrist/episode_000004.mp4",
+        "demo_data/cube_to_bowl_5_with_mask/data/chunk-000/episode_000000.parquet",
+        "demo_data/cube_to_bowl_5_with_mask/masks/chunk-000/observation.images.front/episode_000000_masks.npz",
+        "demo_data/cube_to_bowl_5_with_mask/masks/chunk-000/observation.images.wrist/episode_000000_masks.npz",
+        "demo_data/cube_to_bowl_5_with_mask/meta/episodes.jsonl",
+        "demo_data/cube_to_bowl_5_with_mask/meta/info.json",
+        "demo_data/cube_to_bowl_5_with_mask/meta/modality.json",
+        "demo_data/cube_to_bowl_5_with_mask/meta/relative_stats.json",
+        "demo_data/cube_to_bowl_5_with_mask/meta/stats.json",
+        "demo_data/cube_to_bowl_5_with_mask/meta/tasks.jsonl",
+        "demo_data/cube_to_bowl_5_with_mask/videos/chunk-000/observation.images.front/episode_000000.mp4",
+        "demo_data/cube_to_bowl_5_with_mask/videos/chunk-000/observation.images.wrist/episode_000000.mp4",
+        "demo_data/droid_sample/data/chunk-000/episode_000000.parquet",
+        "demo_data/droid_sample/data/chunk-000/episode_000001.parquet",
+        "demo_data/droid_sample/data/chunk-000/episode_000002.parquet",
+        "demo_data/droid_sample/meta/episodes.jsonl",
+        "demo_data/droid_sample/meta/info.json",
+        "demo_data/droid_sample/meta/modality.json",
+        "demo_data/droid_sample/meta/stats.json",
+        "demo_data/droid_sample/meta/tasks.jsonl",
+        "demo_data/droid_sample/videos/chunk-000/observation.images.exterior_1_left/episode_000000.mp4",
+        "demo_data/droid_sample/videos/chunk-000/observation.images.exterior_1_left/episode_000001.mp4",
+        "demo_data/droid_sample/videos/chunk-000/observation.images.exterior_1_left/episode_000002.mp4",
+        "demo_data/droid_sample/videos/chunk-000/observation.images.wrist_left/episode_000000.mp4",
+        "demo_data/droid_sample/videos/chunk-000/observation.images.wrist_left/episode_000001.mp4",
+        "demo_data/droid_sample/videos/chunk-000/observation.images.wrist_left/episode_000002.mp4",
+        "demo_data/libero_demo/data/chunk-000/episode_000000.parquet",
+        "demo_data/libero_demo/data/chunk-000/episode_000001.parquet",
+        "demo_data/libero_demo/data/chunk-000/episode_000002.parquet",
+        "demo_data/libero_demo/data/chunk-000/episode_000003.parquet",
+        "demo_data/libero_demo/data/chunk-000/episode_000004.parquet",
+        "demo_data/libero_demo/meta/episodes.jsonl",
+        "demo_data/libero_demo/meta/episodes_stats.jsonl",
+        "demo_data/libero_demo/meta/info.json",
+        "demo_data/libero_demo/meta/modality.json",
+        "demo_data/libero_demo/meta/stats.json",
+        "demo_data/libero_demo/meta/tasks.jsonl",
+        "demo_data/libero_demo/videos/chunk-000/observation.images.image/episode_000000.mp4",
+        "demo_data/libero_demo/videos/chunk-000/observation.images.image/episode_000001.mp4",
+        "demo_data/libero_demo/videos/chunk-000/observation.images.image/episode_000002.mp4",
+        "demo_data/libero_demo/videos/chunk-000/observation.images.image/episode_000003.mp4",
+        "demo_data/libero_demo/videos/chunk-000/observation.images.image/episode_000004.mp4",
+        "demo_data/libero_demo/videos/chunk-000/observation.images.wrist_image/episode_000000.mp4",
+        "demo_data/libero_demo/videos/chunk-000/observation.images.wrist_image/episode_000001.mp4",
+        "demo_data/libero_demo/videos/chunk-000/observation.images.wrist_image/episode_000002.mp4",
+        "demo_data/libero_demo/videos/chunk-000/observation.images.wrist_image/episode_000003.mp4",
+        "demo_data/libero_demo/videos/chunk-000/observation.images.wrist_image/episode_000004.mp4",
+        "demo_data/simplerenv_bridge_sample/data/chunk-000/episode_000000.parquet",
+        "demo_data/simplerenv_bridge_sample/data/chunk-000/episode_000001.parquet",
+        "demo_data/simplerenv_bridge_sample/data/chunk-000/episode_000002.parquet",
+        "demo_data/simplerenv_bridge_sample/meta/episodes.jsonl",
+        "demo_data/simplerenv_bridge_sample/meta/info.json",
+        "demo_data/simplerenv_bridge_sample/meta/modality.json",
+        "demo_data/simplerenv_bridge_sample/meta/stats.json",
+        "demo_data/simplerenv_bridge_sample/meta/tasks.jsonl",
+        "demo_data/simplerenv_bridge_sample/videos/chunk-000/observation.images.image_0/episode_000000.mp4",
+        "demo_data/simplerenv_bridge_sample/videos/chunk-000/observation.images.image_0/episode_000001.mp4",
+        "demo_data/simplerenv_bridge_sample/videos/chunk-000/observation.images.image_0/episode_000002.mp4",
+        "demo_data/simplerenv_fractal_sample/data/chunk-000/episode_000000.parquet",
+        "demo_data/simplerenv_fractal_sample/data/chunk-000/episode_000001.parquet",
+        "demo_data/simplerenv_fractal_sample/data/chunk-000/episode_000002.parquet",
+        "demo_data/simplerenv_fractal_sample/meta/episodes.jsonl",
+        "demo_data/simplerenv_fractal_sample/meta/info.json",
+        "demo_data/simplerenv_fractal_sample/meta/modality.json",
+        "demo_data/simplerenv_fractal_sample/meta/stats.json",
+        "demo_data/simplerenv_fractal_sample/meta/tasks.jsonl",
+        "demo_data/simplerenv_fractal_sample/videos/chunk-000/observation.images.image/episode_000000.mp4",
+        "demo_data/simplerenv_fractal_sample/videos/chunk-000/observation.images.image/episode_000001.mp4",
+        "demo_data/simplerenv_fractal_sample/videos/chunk-000/observation.images.image/episode_000002.mp4",
+        "examples/LIBERO/patches/episode_000082.mp4",
+        "media/GR00T-reference-arch-diagram.png",
+        "media/agibot_g1.gif",
+        "media/banner.gif",
+        "media/header_compress.png",
+        "media/model-architecture.png",
+        "media/open_loop_eval_so100.jpg",
+        "media/stacked_demo.gif",
+        "media/unitree_g1.gif",
+        "media/yam.gif"
+      ]
+    }
+  ]
+}

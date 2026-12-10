@@ -1,0 +1,812 @@
+[
+  {
+    "episode": 0,
+    "step": 30,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 0,
+    "step": 123,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 0,
+    "step": 217,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 1,
+    "step": 24,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 1,
+    "step": 103,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 1,
+    "step": 183,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 2,
+    "step": 23,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 2,
+    "step": 99,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 2,
+    "step": 175,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 3,
+    "step": 27,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 3,
+    "step": 113,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 3,
+    "step": 198,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 4,
+    "step": 25,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 4,
+    "step": 105,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 4,
+    "step": 185,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 5,
+    "step": 25,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 5,
+    "step": 105,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 5,
+    "step": 185,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 6,
+    "step": 25,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 6,
+    "step": 107,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 6,
+    "step": 190,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 7,
+    "step": 24,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 7,
+    "step": 101,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 7,
+    "step": 179,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 8,
+    "step": 24,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 8,
+    "step": 81,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 8,
+    "step": 161,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 9,
+    "step": 22,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 9,
+    "step": 74,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 9,
+    "step": 172,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "803"
+  },
+  {
+    "episode": 10,
+    "step": 33,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 10,
+    "step": 133,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 10,
+    "step": 234,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 11,
+    "step": 30,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 11,
+    "step": 122,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 11,
+    "step": 214,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 12,
+    "step": 25,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 12,
+    "step": 105,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 12,
+    "step": 185,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 13,
+    "step": 27,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 13,
+    "step": 111,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 13,
+    "step": 196,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 14,
+    "step": 28,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 14,
+    "step": 116,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 14,
+    "step": 204,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 15,
+    "step": 27,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 15,
+    "step": 114,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 15,
+    "step": 201,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 16,
+    "step": 32,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 16,
+    "step": 129,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 16,
+    "step": 225,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 17,
+    "step": 25,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 17,
+    "step": 105,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 17,
+    "step": 186,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 18,
+    "step": 28,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 18,
+    "step": 115,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 18,
+    "step": 203,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 19,
+    "step": 35,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 19,
+    "step": 139,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 19,
+    "step": 243,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 20,
+    "step": 28,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 20,
+    "step": 115,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 20,
+    "step": 202,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 21,
+    "step": 37,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 21,
+    "step": 145,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 21,
+    "step": 254,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 22,
+    "step": 28,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 22,
+    "step": 117,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 22,
+    "step": 207,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 23,
+    "step": 26,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 23,
+    "step": 109,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 23,
+    "step": 192,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 24,
+    "step": 26,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 24,
+    "step": 109,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 24,
+    "step": 191,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "820"
+  },
+  {
+    "episode": 25,
+    "step": 34,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 25,
+    "step": 135,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 25,
+    "step": 237,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 26,
+    "step": 27,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 26,
+    "step": 111,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 26,
+    "step": 196,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 27,
+    "step": 27,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 27,
+    "step": 111,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 27,
+    "step": 196,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 28,
+    "step": 24,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 28,
+    "step": 80,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 28,
+    "step": 183,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 29,
+    "step": 23,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 29,
+    "step": 101,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 29,
+    "step": 178,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 30,
+    "step": 21,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 30,
+    "step": 94,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 30,
+    "step": 167,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 31,
+    "step": 36,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 31,
+    "step": 143,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 31,
+    "step": 249,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 32,
+    "step": 34,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 32,
+    "step": 136,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 32,
+    "step": 238,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 33,
+    "step": 27,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 33,
+    "step": 115,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 33,
+    "step": 202,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 34,
+    "step": 25,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 34,
+    "step": 106,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 34,
+    "step": 187,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "825"
+  },
+  {
+    "episode": 35,
+    "step": 25,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 35,
+    "step": 107,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 35,
+    "step": 190,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 36,
+    "step": 27,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 36,
+    "step": 114,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 36,
+    "step": 201,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 37,
+    "step": 24,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 37,
+    "step": 103,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 37,
+    "step": 183,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 38,
+    "step": 26,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 38,
+    "step": 108,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 38,
+    "step": 190,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 39,
+    "step": 28,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 39,
+    "step": 117,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 39,
+    "step": 205,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 40,
+    "step": 27,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 40,
+    "step": 114,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 40,
+    "step": 201,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 41,
+    "step": 23,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 41,
+    "step": 99,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 41,
+    "step": 175,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 42,
+    "step": 24,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 42,
+    "step": 105,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 42,
+    "step": 185,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 43,
+    "step": 26,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 43,
+    "step": 109,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 43,
+    "step": 191,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 44,
+    "step": 21,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 44,
+    "step": 94,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  },
+  {
+    "episode": 44,
+    "step": 167,
+    "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+    "source_task": "826"
+  }
+]

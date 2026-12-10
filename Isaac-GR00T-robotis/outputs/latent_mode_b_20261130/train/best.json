@@ -1,0 +1,7 @@
+{
+  "step": 10000,
+  "path": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/Isaac-GR00T-robotis/outputs/latent_mode_b_20261130/train/checkpoint-10000",
+  "complete": true,
+  "weight_tensors": 1052,
+  "validation_loss": 0.014262124102700639
+}

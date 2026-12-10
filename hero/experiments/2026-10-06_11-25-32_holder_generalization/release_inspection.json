@@ -1,0 +1,98 @@
+[
+  {
+    "task": "Task_000726_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+    "episode": 2,
+    "source_episode": 1,
+    "camera": "cam_left_head",
+    "fraction": "low_gripper_frame178",
+    "timestamp": 43.333333333333336,
+    "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-000.mp4",
+    "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep002_gripperlow_0.jpg",
+    "gripper_action": 0.0,
+    "ok": true
+  },
+  {
+    "task": "Task_000726_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+    "episode": 2,
+    "source_episode": 1,
+    "camera": "cam_left_head",
+    "fraction": "low_gripper_frame193",
+    "timestamp": 44.333333333333336,
+    "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-000.mp4",
+    "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep002_gripperlow_15.jpg",
+    "gripper_action": 0.1236233040690422,
+    "ok": true
+  },
+  {
+    "task": "Task_000727_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+    "episode": 0,
+    "source_episode": 0,
+    "camera": "cam_left_head",
+    "fraction": "low_gripper_frame178",
+    "timestamp": 11.866666666666667,
+    "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-000.mp4",
+    "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep000_gripperlow_0.jpg",
+    "gripper_action": 0.089875727891922,
+    "ok": true
+  },
+  {
+    "task": "Task_000727_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+    "episode": 0,
+    "source_episode": 0,
+    "camera": "cam_left_head",
+    "fraction": "low_gripper_frame193",
+    "timestamp": 12.866666666666667,
+    "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-000.mp4",
+    "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep000_gripperlow_15.jpg",
+    "gripper_action": 0.0,
+    "ok": true
+  },
+  {
+    "task": "Task_000728_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+    "episode": 1,
+    "source_episode": 0,
+    "camera": "cam_left_head",
+    "fraction": "low_gripper_frame152",
+    "timestamp": 27.333333333333332,
+    "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-000.mp4",
+    "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep001_gripperlow_0.jpg",
+    "gripper_action": 0.06625242531299591,
+    "ok": true
+  },
+  {
+    "task": "Task_000728_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+    "episode": 1,
+    "source_episode": 0,
+    "camera": "cam_left_head",
+    "fraction": "low_gripper_frame167",
+    "timestamp": 28.333333333333332,
+    "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-000.mp4",
+    "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep001_gripperlow_15.jpg",
+    "gripper_action": 0.0,
+    "ok": true
+  },
+  {
+    "task": "Task_000729_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+    "episode": 5,
+    "source_episode": 1,
+    "camera": "cam_left_head",
+    "fraction": "low_gripper_frame179",
+    "timestamp": 87.86666666666667,
+    "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-000.mp4",
+    "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep005_gripperlow_0.jpg",
+    "gripper_action": 0.09325048327445984,
+    "ok": true
+  },
+  {
+    "task": "Task_000729_Place_PaperTowelRoll_On_Holder_KJM_WJW_MCAP",
+    "episode": 5,
+    "source_episode": 1,
+    "camera": "cam_left_head",
+    "fraction": "low_gripper_frame194",
+    "timestamp": 88.86666666666667,
+    "video_path": "videos/observation.images.rgb.cam_left_head/chunk-000/file-000.mp4",
+    "output": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_11-25-32_holder_generalization/frames/ep005_gripperlow_15.jpg",
+    "gripper_action": 0.0,
+    "ok": true
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "README.md": {
+    "size": 473,
+    "sha256": "b5302482e7a4c95a0247573cfd495a4ff7822e4be688fedd98a4126b927fb3b9"
+  },
+  "checkpoint-1000/config.json": {
+    "size": 2624,
+    "sha256": "cf4fcedf1de5a098e8319380d37883d56e2f4a7595b1c00f73f06cbe12f36a8b"
+  },
+  "checkpoint-1000/embodiment_id.json": {
+    "size": 2226,
+    "sha256": "c8af3d61fe9ca5508c4a5b9e8be6ad4d0d1eb2c68cec76620ea089b894a3ee22"
+  },
+  "checkpoint-1000/processor_config.json": {
+    "size": 26974,
+    "sha256": "77bb3681b2da6e075b6da27d03a57a72b2fd9cdeb33affc74e9879bdda2fe196"
+  },
+  "checkpoint-1000/statistics.json": {
+    "size": 4313583,
+    "sha256": "50b7474a92de2ff6d0faf75b6bac4b09fb253298eccd6dda1e4b44a36a369535"
+  },
+  "checkpoint-1000/vlm.safetensors": {
+    "size": 6094066080,
+    "sha256": "ac67b2d60f9584191f029e06175e65986970051a36307dfe0598ffb1613f657a"
+  },
+  "checkpoint-1000/vlm_metadata.json": {
+    "size": 256,
+    "sha256": "58adc3119214f6c0bd4ffe59c200cd4fac0d69b799ccc0bd1fb5ed486c91e8e3"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "repo": "Dongkkka/GR00T-N1.7-PaperTowelBasket-906-907-912-35k-20261208",
+  "revision": "90cf5996fd510738e6426be0e4facf444739508d",
+  "selection": {
+    "final": "checkpoint-35000",
+    "best": "checkpoint-16000",
+    "milestones": [
+      "checkpoint-10000",
+      "checkpoint-20000"
+    ],
+    "final_validation_loss": 0.09255423033868687,
+    "best_validation_loss": 0.05599024739996013
+  },
+  "packages": {
+    "checkpoint-10000": {
+      "files": 20,
+      "bytes": 22498568601,
+      "revision": "63b40f271404e9922a9a0b339f72d00911b975c3"
+    },
+    "checkpoint-20000": {
+      "files": 20,
+      "bytes": 22498710405,
+      "revision": "f64e48c4832738f4a5cd16a4b4f4f75145bf6596"
+    },
+    "checkpoint-35000": {
+      "files": 20,
+      "bytes": 22498924096,
+      "revision": "221ee8a3525c56dd411e7716e7d7bc39da3502d9"
+    },
+    "checkpoint-16000": {
+      "files": 20,
+      "bytes": 22498653429,
+      "revision": "67bcdad6340a39a5b867f6c0aba903be95a9401e"
+    }
+  }
+}

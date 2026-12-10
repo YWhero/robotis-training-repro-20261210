@@ -1,0 +1,11 @@
+{
+  "task": "773",
+  "dataset_id": "Task_000773_Place_PaperTowelRoll_On_Holder_br_KJM_WJW_lerobot",
+  "category": "lerobot",
+  "archive_sha256": "0cb4294a654a15164ac953cab5184674a5e0625837817e84b83dfcf2d4fe83d2",
+  "archive_bytes": 1755405827,
+  "uncompressed_bytes": 1755159329,
+  "member_count": 1215,
+  "zip_crc_verified": true,
+  "destination": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/data/taskset_762_824/raw/773"
+}

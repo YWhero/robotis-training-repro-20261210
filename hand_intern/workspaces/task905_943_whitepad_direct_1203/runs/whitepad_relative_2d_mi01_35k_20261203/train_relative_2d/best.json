@@ -1,0 +1,10 @@
+{
+  "step": 25000,
+  "complete": true,
+  "weight_tensors": 1058,
+  "validation_loss": 0.01826538059308573,
+  "repo_id": "Dongkkka/Task905-943-GR00T-WhitePad-Direct-AdaLN-MI01-35k-20261203",
+  "revision": "469cb0b733448150e024c0caab8c667d85660004",
+  "path_in_repo": "train_relative_2d/checkpoint-25000",
+  "local_removed": true
+}

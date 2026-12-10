@@ -1,0 +1,37 @@
+{
+  "default_task": "task000943",
+  "tasks": [
+    {
+      "id": "task000905",
+      "label": "Task 905 · 오른손으로 패드 집기",
+      "dataset": "../workspaces/labeling_905_943/task000905",
+      "labels": ["target_pad_package", "right_gripper"],
+      "cameras": [
+        {"key": "head", "camera": "cam_left_head", "label": "왼쪽 헤드캠", "port": 8771},
+        {"key": "left", "camera": "cam_left_wrist", "label": "왼쪽 손목캠", "port": 8772},
+        {"key": "right", "camera": "cam_right_wrist", "label": "오른쪽 손목캠", "port": 8773}
+      ]
+    },
+    {
+      "id": "task000943",
+      "label": "Task 943 · 왼손으로 패드 집기",
+      "dataset": "../workspaces/labeling_905_943/task000943",
+      "labels": ["target_pad_package", "left_gripper"],
+      "cameras": [
+        {"key": "head", "camera": "cam_left_head", "label": "왼쪽 헤드캠", "port": 8774},
+        {"key": "left", "camera": "cam_left_wrist", "label": "왼쪽 손목캠", "port": 8775},
+        {"key": "right", "camera": "cam_right_wrist", "label": "오른쪽 손목캠", "port": 8776}
+      ]
+    }
+  ],
+  "legacy_task": {
+    "id": "pilot000943",
+    "label": "Task 943 기존 화면 호환",
+    "dataset": "../workspaces/task000943/lerobot/Task_000943_SH5_pilot_lerobot_v21",
+    "cameras": [
+      {"key": "head", "camera": "cam_left_head", "label": "왼쪽 헤드캠", "port": 8766},
+      {"key": "left", "camera": "cam_left_wrist", "label": "왼쪽 손목캠", "port": 8767},
+      {"key": "right", "camera": "cam_right_wrist", "label": "오른쪽 손목캠", "port": 8768}
+    ]
+  }
+}

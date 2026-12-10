@@ -1,0 +1,12 @@
+{
+  "checked_at_kst": "2026-11-15T18:34:03.815319+09:00",
+  "phase": "vision",
+  "last_observed_progress": [
+    "40",
+    "01:46<35:46,  2.24s/it"
+  ],
+  "last_metrics": "{'loss': 0.152, 'grad_norm': 8.024795532226562, 'learning_rate': 9.974398215271814e-06}",
+  "wandb_run": "adf39ca4",
+  "tests_passed": 47,
+  "automatic_action_source_step": 1000
+}

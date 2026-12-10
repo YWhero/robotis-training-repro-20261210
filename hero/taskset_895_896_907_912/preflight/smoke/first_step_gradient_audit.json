@@ -1,0 +1,7 @@
+{
+  "optimizer_step": 2,
+  "nonzero_gradient_tensors": {
+    "vision": 54,
+    "action": 537
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "original_last_logged_step": 3836,
+  "original_process_exit": "SIGSEGV during live stop callback injection",
+  "original_checkpoint_available": false,
+  "original_progress_recoverable": false,
+  "recovery_base_model": "nvidia/GR00T-N1.7-3B",
+  "recovery_target_step": 4000,
+  "scheduler_total_steps": 20000,
+  "effective_global_batch_size": 96,
+  "gpu_count": 2,
+  "observed_gpu_model": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "native_optimizer_resume_gpu_count": 2,
+  "dataset_archive": "/root/groot_workspace/groot_726_729_filtered_dataset.tar",
+  "dataset_is_publicly_uploaded": false
+}

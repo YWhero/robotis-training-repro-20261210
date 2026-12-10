@@ -1,0 +1,14 @@
+{
+  "default_task": "task001059",
+  "tasks": [
+    {
+      "id": "task001059",
+      "label": "Task 1059 · 오른손으로 테이프 집기",
+      "dataset": "../data/lerobot/Task_000905_SH5_head_tactile_lerobot_v21",
+      "labels": ["target_tape", "right_gripper"],
+      "cameras": [
+        {"key": "head", "camera": "cam_left_head", "label": "왼쪽 헤드캠", "port": 8771}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "task": "788",
+  "dataset_id": "Task_000788_Extract_EmptyPaperTowel_Core_KJM_lerobot",
+  "archive_sha256": "b357956c14b7eab02c3cfc2175ec5eeb6023246a4b3fd62184b8b31852347c55",
+  "archive_bytes": 945054697,
+  "uncompressed_bytes": 944928943,
+  "member_count": 622,
+  "destination": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/data/taskset_787_788_799_803/raw/788"
+}

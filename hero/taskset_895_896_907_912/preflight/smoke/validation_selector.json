@@ -1,0 +1,38 @@
+[
+  {
+    "episode": 0,
+    "step": 21,
+    "instruction": "Pick up a paper towel roll from the basket using the right gripper, then retreat while holding the roll.",
+    "source_task": "895"
+  },
+  {
+    "episode": 8,
+    "step": 21,
+    "instruction": "Pick up a paper towel roll from the basket using the right gripper, then retreat while holding the roll.",
+    "source_task": "895"
+  },
+  {
+    "episode": 16,
+    "step": 33,
+    "instruction": "Pick up a paper towel roll from the basket using the right gripper, then retreat while holding the roll.",
+    "source_task": "896"
+  },
+  {
+    "episode": 23,
+    "step": 117,
+    "instruction": "Pick up a paper towel roll from the basket using the right gripper, then retreat while holding the roll.",
+    "source_task": "907"
+  },
+  {
+    "episode": 31,
+    "step": 191,
+    "instruction": "Pick up a paper towel roll from the basket using the right gripper, then retreat while holding the roll.",
+    "source_task": "912"
+  },
+  {
+    "episode": 39,
+    "step": 133,
+    "instruction": "Pick up a paper towel roll from the basket using the right gripper, then retreat while holding the roll.",
+    "source_task": "912"
+  }
+]

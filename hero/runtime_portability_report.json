@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "target_root": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero",
+  "scope": "Portable execution overlay for the user training scripts. Source originals stay unchanged and should be kept under originals by the bundle builder.",
+  "files": [
+    {
+      "target_relative_path": "groot_workspace/hero_env.sh",
+      "size": 5298,
+      "sha256": "a529145ceecd7887485f0c5a2e94a2cae1c68bad1015c01ed26343ed8e37c71f",
+      "original_source": null,
+      "original_sha256": null
+    },
+    {
+      "target_relative_path": "groot_workspace/hero_train.sh",
+      "size": 16306,
+      "sha256": "9504bbcfa8cc963c6e4a2f9fc07c390f8e4b5159fff11bf10f1f4341407ad1cb",
+      "original_source": null,
+      "original_sha256": null
+    },
+    {
+      "target_relative_path": "groot_workspace/patch_qwen3_vl_b300.py",
+      "size": 3658,
+      "sha256": "2c4e363c842c4fa05752c01a5cd2db12e3bc68378bd3a9b0e0ef53e8c422bcd1",
+      "original_source": "/root/groot_workspace/patch_qwen3_vl_b300.py",
+      "original_sha256": "ed5c028635dacaf2ed162c36ce36f245998bad6eacb93c5109345ce503ec80bb"
+    },
+    {
+      "target_relative_path": "groot_workspace/prepare_groot_n17_dataset.py",
+      "size": 5992,
+      "sha256": "80dbadb69327c82047829225b9ab167937efb068b134f497cf3da0a4db07e593",
+      "original_source": "/root/groot_workspace/prepare_groot_n17_dataset.py",
+      "original_sha256": "46d5c7c44b0e57ab6980fa2af06bbb15470e173c3e08d73b021bd1ea2b615457"
+    },
+    {
+      "target_relative_path": "groot_workspace/queue_groot_n17_726_729_after_current.sh",
+      "size": 570,
+      "sha256": "7b86bbdba3caf9c99abcf17cea74b0ef86c70bd9753f9544134f72748bc83e9c",
+      "original_source": "/root/groot_workspace/queue_groot_n17_726_729_after_current.sh",
+      "original_sha256": "0c846a97f521fa6fc20ecbea702a979497298e531865241904113530adde7c67"
+    },
+    {
+      "target_relative_path": "groot_workspace/recover_to_step4000.sh",
+      "size": 3774,
+      "sha256": "759c02220e01b35eea9fc7e48c7f10428f52d8982bcd9b68691cae5e088342dc",
+      "original_source": "/root/groot_workspace/recover_to_step4000.sh",
+      "original_sha256": "409a9630625574e88e8eab5b766d1966478f5b2a14a327d245847ae894353759"
+    },
+    {
+      "target_relative_path": "groot_workspace/resume_4000/resume_training.sh",
+      "size": 3515,
+      "sha256": "caa345f23f1791bd7fc20aa68c06578834f3dca42b8a473c3618bf8073538bbd",
+      "original_source": "/root/groot_workspace/resume_4000/resume_training.sh",
+      "original_sha256": "c6457d40a9c285c0734d75144238a01ed68c3822ebca7ccb56428523e29a2f8a"
+    },
+    {
+      "target_relative_path": "groot_workspace/resume_4000/setup_environment.sh",
+      "size": 1039,
+      "sha256": "4a17b0489a3cbcb579e37629da2f69359299633e20a1f0feee18954e8baf4892",
+      "original_source": "/root/groot_workspace/resume_4000/setup_environment.sh",
+      "original_sha256": "c2fb488a7fec54ce72db95d911a6969142723b754a7b9254b517fc8694525bb0"
+    },
+    {
+      "target_relative_path": "groot_workspace/run.sh",
+      "size": 1037,
+      "sha256": "04a60865291c5f4b1f8997bf5033ad6be7c652f87b881c4f9598e7eecbaced49",
+      "original_source": "/root/groot_workspace/run.sh",
+      "original_sha256": "4fdd9416af828d0b9477e86c8b4f95d69fab7d59c9892df28edc48374c87cb4e"
+    },
+    {
+      "target_relative_path": "groot_workspace/run_python.sh",
+      "size": 586,
+      "sha256": "05f3ba6542a99056fe83c80fee35c08c98e3766b3690d99ca46978bd41e75336",
+      "original_source": null,
+      "original_sha256": null
+    },
+    {
+      "target_relative_path": "groot_workspace/train_groot_n17.sh",
+      "size": 177,
+      "sha256": "6731a12466193d6091ff52084df710311ecf0c34929e9c167b70dc458dc7e13f",
+      "original_source": "/root/groot_workspace/train_groot_n17.sh",
+      "original_sha256": "b0122a29627a93f981385ab9088f5ff84617c8a90ea36dd0735c483a91a38f4d"
+    },
+    {
+      "target_relative_path": "groot_workspace/train_groot_n17_3cam_mask_vlm.sh",
+      "size": 173,
+      "sha256": "20266454097d2e7609c1db1154d32ffbd3a161076831acef12fd5016f6b56183",
+      "original_source": "/root/groot_workspace/train_groot_n17_3cam_mask_vlm.sh",
+      "original_sha256": "cb912bce40318f4a86d6e3f19623b5cbd486365805a310f8509b01f036622226"
+    },
+    {
+      "target_relative_path": "groot_workspace/train_groot_n17_726_729_right_arm_only.sh",
+      "size": 177,
+      "sha256": "28c5ddc3d80f3072a9524b8470508ef2e1e173552564b48e7a181d811dd08200",
+      "original_source": "/root/groot_workspace/train_groot_n17_726_729_right_arm_only.sh",
+      "original_sha256": "4d8ac1ff7daa3e64229d736af142585b2b0ec6b93582eb218a84c0608d8b14d7"
+    },
+    {
+      "target_relative_path": "grootn1.7_tune/train_groot_n17_3cam_arms16_h20_basevision.sh",
+      "size": 302,
+      "sha256": "f6b36568aeb6df93e275a5f237e06348ce003911aa26c820d5b724d08b00bf95",
+      "original_source": "/root/grootn1.7_tune/train_groot_n17_3cam_arms16_h20_basevision.sh",
+      "original_sha256": "e48edff3f96601462cc9a47f5aa885536b2d31aeb44113c5b87897a331b36bfd"
+    },
+    {
+      "target_relative_path": "grootn1.7_tune/train_groot_n17_3cam_arms16_h20_stage1vision.sh",
+      "size": 304,
+      "sha256": "dcee8b724b317fec04a3f26cab97123df6bd095ef2f0750666e40d8075fdd9da",
+      "original_source": "/root/grootn1.7_tune/train_groot_n17_3cam_arms16_h20_stage1vision.sh",
+      "original_sha256": "44345672c77aa26a5fcba81dac946efc712eb2cc7c21899b261fe2a0f7bae48a"
+    },
+    {
+      "target_relative_path": "grootn1.7_tune/train_groot_n17_3cam_arms16_h40_stage1vision.sh",
+      "size": 304,
+      "sha256": "df9c9a70495f58ac91e863e5df0d5a39bc31da38567dcd4419cf2ddddeb6cd27",
+      "original_source": "/root/grootn1.7_tune/train_groot_n17_3cam_arms16_h40_stage1vision.sh",
+      "original_sha256": "46da2a0074f5761ee6cd9f753cd93dd49eeda8ecd206631b133e575b275aebb2"
+    }
+  ],
+  "python_environment": "${HERO_ROOT}/Isaac-GR00T/.venv/bin/python; no uv run environment auto-creation or conda activation",
+  "preserved_profiles": [
+    {
+      "script": "groot_workspace/train_groot_n17.sh",
+      "steps": 20000,
+      "batch": 96,
+      "save_steps": 10000,
+      "save_total_limit": 1,
+      "state_dropout": 0.1,
+      "config": "3cam_right_arm_only"
+    },
+    {
+      "script": "groot_workspace/train_groot_n17_726_729_right_arm_only.sh",
+      "steps": 20000,
+      "batch": 96,
+      "save_steps": 10000,
+      "save_total_limit": 1,
+      "state_dropout": 0.1,
+      "config": "3cam_right_arm_only"
+    },
+    {
+      "script": "groot_workspace/train_groot_n17_3cam_mask_vlm.sh",
+      "steps": 100000,
+      "batch": 28,
+      "save_steps": 20000,
+      "save_total_limit": 5,
+      "state_dropout": 0.2,
+      "config": "3cam"
+    },
+    {
+      "script": "grootn1.7_tune/train_groot_n17_3cam_arms16_h20_basevision.sh",
+      "steps": 100000,
+      "batch": 28,
+      "horizon": 20,
+      "vision": "frozen base model"
+    },
+    {
+      "script": "grootn1.7_tune/train_groot_n17_3cam_arms16_h20_stage1vision.sh",
+      "steps": 100000,
+      "batch": 28,
+      "horizon": 20,
+      "vision": "Stage1 blocks12-24 then frozen"
+    },
+    {
+      "script": "grootn1.7_tune/train_groot_n17_3cam_arms16_h40_stage1vision.sh",
+      "steps": 100000,
+      "batch": 28,
+      "horizon": 40,
+      "vision": "Stage1 blocks12-24 then frozen"
+    }
+  ],
+  "changes": [
+    "HERO_ROOT-based primary/tune repository, workspace, .venv, model, output, cache and tmp paths",
+    "All profiles accept dataset, model, output, GPU processes, batch, gradient accumulation, step and logging environment overrides",
+    "Default CUDA process count1; auto uses torch.cuda.device_count() rather than physical/MIG nvidia-smi line counting",
+    "Training uses local model directories and HF_HUB_OFFLINE=1 plus TRANSFORMERS_OFFLINE=1; downloads are a separate restore action",
+    "Resolved tmux arguments explicitly propagate settings to avoid old tmux server environment affecting another training",
+    "Native run.sh train and run_python.sh replace reliance on an untransferred Docker image",
+    "Recovery no longer invokes package_upload_step4000.py; upload is a separate user-invoked action",
+    "Old PID-tied queue is an explanatory disabled execution stub; original preserved separately",
+    "Resume environment recipe delegates to official source plus local-patch restore and no longer requires duplicate source tarball",
+    "Dataset preparer preserves metadata/stats/validation logic and exposes relocated environment defaults",
+    "Qwen3-VL Blackwell patch preserves exact replacement logic and avoids writing already unchanged site-package content",
+    "Python310 runtime bin/lib added to PATH and LD_LIBRARY_PATH for Conda/FFmpeg libraries",
+    "XDG config/data/state paths relocated under hero; PYTHONNOUSERSITE=1 and legacy HF hub cache alias kept consistent",
+    "Writes to output/log/cache/temp/private dataset metadata paths guarded by canonical hero-root containment, including symlink resolution",
+    "Standalone dataset preparation and Qwen patch helpers reject metadata/environment writes outside hero"
+  ],
+  "expected_commands": [
+    "export HERO_ROOT=/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero",
+    "python3 \"$HERO_ROOT/restore_tools/restore.py\" --target-root \"$HERO_ROOT\" --components source,environment --execute",
+    "python3 \"$HERO_ROOT/restore_tools/restore.py\" --target-root \"$HERO_ROOT\" --components models --model-roles base,cosmos --execute",
+    "DATASET_PATH=\"$HERO_ROOT/data/your_dataset\" NUM_GPUS=1 CUDA_VISIBLE_DEVICES=<assigned-GPU-or-MIG-UUID> GLOBAL_BATCH_SIZE=4 GRADIENT_ACCUMULATION_STEPS=24 USE_TMUX=0 \"$HERO_ROOT/groot_workspace/train_groot_n17.sh\" --dry-run",
+    "DATASET_PATH=\"$HERO_ROOT/data/your_dataset\" NUM_GPUS=1 CUDA_VISIBLE_DEVICES=<assigned-GPU-or-MIG-UUID> GLOBAL_BATCH_SIZE=4 GRADIENT_ACCUMULATION_STEPS=24 USE_TMUX=0 \"$HERO_ROOT/groot_workspace/train_groot_n17.sh\"",
+    "DATASET_PATH=\"$HERO_ROOT/data/your_dataset\" NUM_GPUS=1 GLOBAL_BATCH_SIZE=4 GRADIENT_ACCUMULATION_STEPS=7 USE_TMUX=0 \"$HERO_ROOT/groot_workspace/train_groot_n17_3cam_mask_vlm.sh\" --dry-run",
+    "DATASET_PATH=\"$HERO_ROOT/data/your_dataset\" NUM_GPUS=1 GLOBAL_BATCH_SIZE=4 GRADIENT_ACCUMULATION_STEPS=7 USE_TMUX=0 \"$HERO_ROOT/grootn1.7_tune/train_groot_n17_3cam_arms16_h20_basevision.sh\" --dry-run"
+  ],
+  "limitations": [
+    "No real model loading, GPU training, environment installation, downloads, remote transfers, or target-server writes were performed",
+    "Default historical batch96/28 may exceed B200 MIG allocation; example batch4 is illustrative and has not been validated on B200 MIG",
+    "Changing process count/batch/accumulation can change optimization semantics; default knobs are preserved apart from CUDA process count1",
+    "Dataset preparation still writes selected dataset meta/modality.json, per-episode subtask metadata and stats; supply a private writable dataset root inside hero/data with English annotations; videos/parquet may link to external read-only storage",
+    "Action scripts default to base VLM and do not need SAM2; optional VLM/SAM2 preprocessing workflows still need separately restored SAM2 source/assets",
+    "Stage1 .pt weights are excluded and are not known to be publicly downloadable; supply STAGE1_CHECKPOINT_PATH or use the basevision profile",
+    "Optimizer-state resume requires separately supplied native checkpoint-4000 with the original two-rank DeepSpeed state and dataset hashes, plus two usable CUDA ranks",
+    "FFmpeg/torchcodec shared libraries and NVIDIA driver compatibility still require validation on the new server",
+    "The original fixed Qwen3-VL text patch is intended for pinned transformers; a different transformers version may need a reviewed patch"
+  ],
+  "validation": "validation_report.json"
+}

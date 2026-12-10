@@ -1,0 +1,128 @@
+{
+  "prepared_at": "2026-12-10T09:54:26.270256+09:00",
+  "status": "awaiting_approval",
+  "sources": [
+    {
+      "task": 784,
+      "episodes": 100,
+      "frames": 21505,
+      "videos": 400,
+      "camera_keys": [
+        "observation.images.rgb.cam_left_head",
+        "observation.images.rgb.cam_left_wrist",
+        "observation.images.rgb.cam_right_head",
+        "observation.images.rgb.cam_right_wrist"
+      ],
+      "state_dim": 22,
+      "action_dim": 22,
+      "archive_sha256": "8a3ee70b84dfd3fe3ee522c860003643143e63f2e91a681af9cf3cb954011a80"
+    },
+    {
+      "task": 786,
+      "episodes": 100,
+      "frames": 20518,
+      "videos": 400,
+      "camera_keys": [
+        "observation.images.rgb.cam_left_head",
+        "observation.images.rgb.cam_left_wrist",
+        "observation.images.rgb.cam_right_head",
+        "observation.images.rgb.cam_right_wrist"
+      ],
+      "state_dim": 22,
+      "action_dim": 22,
+      "archive_sha256": "dea0f3e9a9f57ddfade14243f7b22ffcd0915783b6bc5e7d0aec0b33ecb21e45"
+    },
+    {
+      "task": 789,
+      "episodes": 100,
+      "frames": 22283,
+      "videos": 400,
+      "camera_keys": [
+        "observation.images.rgb.cam_left_head",
+        "observation.images.rgb.cam_left_wrist",
+        "observation.images.rgb.cam_right_head",
+        "observation.images.rgb.cam_right_wrist"
+      ],
+      "state_dim": 22,
+      "action_dim": 22,
+      "archive_sha256": "fbd65dc0c18fc3ffc7ec08835c4e9f87a33901e3a6f6214e15417255cfa1115f"
+    },
+    {
+      "task": 875,
+      "episodes": 100,
+      "frames": 19003,
+      "videos": 400,
+      "camera_keys": [
+        "observation.images.rgb.cam_left_head",
+        "observation.images.rgb.cam_left_wrist",
+        "observation.images.rgb.cam_right_head",
+        "observation.images.rgb.cam_right_wrist"
+      ],
+      "state_dim": 22,
+      "action_dim": 22,
+      "archive_sha256": "c00bf1c06bb0054bcb0bff6068285ce63608f13f37410760a884fb4904197ae3"
+    },
+    {
+      "task": 876,
+      "episodes": 100,
+      "frames": 18011,
+      "videos": 400,
+      "camera_keys": [
+        "observation.images.rgb.cam_left_head",
+        "observation.images.rgb.cam_left_wrist",
+        "observation.images.rgb.cam_right_head",
+        "observation.images.rgb.cam_right_wrist"
+      ],
+      "state_dim": 22,
+      "action_dim": 22,
+      "archive_sha256": "5880774f4e0de6f417355bf16a593dad6c2541e000c1415c5e9e815b50312777"
+    }
+  ],
+  "prepared_dataset": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/data/taskset_784_786_789_875_876/prepared",
+  "task_instruction": "Insert the paper towel roll onto the holder spindle in smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+  "language_mode": "one prompt per full episode",
+  "train_episodes": 450,
+  "validation_episodes": 50,
+  "validation_windows_per_eval": 150,
+  "training_windows": 60047,
+  "validation_candidate_windows": 6833,
+  "action_chunk": 24,
+  "fps": 15,
+  "state_dim": 8,
+  "action_dim": 8,
+  "cameras": [
+    "cam_left_head",
+    "cam_left_wrist",
+    "cam_right_wrist"
+  ],
+  "base_model": "nvidia/GR00T-N1.7-3B",
+  "vision_and_language_frozen": true,
+  "micro_batch": 128,
+  "effective_batch": 128,
+  "adamw_peak_lr": 0.0001,
+  "warmup_steps": 1250,
+  "scheduler": "cosine",
+  "weight_decay": 1e-05,
+  "precision": "BF16/TF32",
+  "letter_box_transform": false,
+  "square_resize": [
+    256,
+    256
+  ],
+  "crop_fraction": 0.95,
+  "processor_patch_sha256": "fef414a15535297a72953911564842ef36da1f1eb69843fd0c4d2985e254e7a1",
+  "max_steps": 25000,
+  "validation_interval": 2000,
+  "hf_repository_proposal": "Dongkkka/GR00T-N1.7-PaperTowelHolder-784-786-789-875-876-NoLetterbox-25k-20261210",
+  "hf_visibility_proposal": "public",
+  "upload_when": "after training",
+  "upload_roles": [
+    "validation_best",
+    "latest"
+  ],
+  "local_cleanup": "once corresponding immutable Hub commit size/hash checks pass",
+  "tmux_session": "hero_holder_25k",
+  "wandb_entity": "youngwoong95-hanyang-university",
+  "wandb_email": "heroywkim@hanyang.ac.kr",
+  "gpu_training_preflight": "pending approval"
+}

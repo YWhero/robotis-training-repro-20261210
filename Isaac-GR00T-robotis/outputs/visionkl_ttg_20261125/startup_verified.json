@@ -1,0 +1,31 @@
+{
+  "tmux": "ttg_visionkl_20261125",
+  "preflight": {
+    "passed": true,
+    "step": 2,
+    "batch": 128,
+    "gradient_verification": {
+      "step": 1,
+      "ttg_": 0.8194706439971924,
+      "tactile_encoder": 2.5490400730632246e-05,
+      "action_head.model": 0.5443856120109558
+    },
+    "archive_revision": "df93f1f9da99d7b8a4b422201019660d09eb242e"
+  },
+  "wandb": {
+    "id": "visionkl1000-ttg200k-20261125",
+    "url": "https://wandb.ai/donggunkim-kyung-hee-university/sh5-ttg-visionkl/runs/visionkl1000-ttg200k-20261125"
+  },
+  "freeze": {
+    "vlm_sha256": "f2a117bc165a5fdfcb09f10b42b596196ade02c0d2ccabcf52b6947a2a94d44f",
+    "frozen": true,
+    "trainable_parameters": 1620526641,
+    "trainable_groups": [
+      "action_head"
+    ]
+  },
+  "target_steps": 200000,
+  "save_steps": 2000,
+  "checkpoint_upload_and_cleanup_verified": true,
+  "training_completed": false
+}

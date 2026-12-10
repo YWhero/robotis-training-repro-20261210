@@ -1,0 +1,70 @@
+{
+  "saved_processor_settings_by_dataset": {
+    "726_729": {
+      "image_target_size": [
+        256,
+        256
+      ],
+      "image_crop_size": [
+        230,
+        230
+      ],
+      "random_rotation_angle": 0,
+      "color_jitter_params": {
+        "brightness": 0.3,
+        "contrast": 0.4,
+        "saturation": 0.5,
+        "hue": 0.08
+      },
+      "shortest_image_edge": 256,
+      "crop_fraction": 0.95
+    },
+    "730_732_733": {
+      "image_target_size": [
+        256,
+        256
+      ],
+      "image_crop_size": [
+        230,
+        230
+      ],
+      "random_rotation_angle": 0,
+      "color_jitter_params": {
+        "brightness": 0.3,
+        "contrast": 0.4,
+        "saturation": 0.5,
+        "hue": 0.08
+      },
+      "shortest_image_edge": 256,
+      "crop_fraction": 0.95
+    }
+  },
+  "samples": [
+    {
+      "dataset": "726_729",
+      "original_shape": [
+        720,
+        1280,
+        3
+      ],
+      "processed_shape": [
+        256,
+        256,
+        3
+      ]
+    },
+    {
+      "dataset": "730_732_733",
+      "original_shape": [
+        720,
+        1280,
+        3
+      ],
+      "processed_shape": [
+        256,
+        256,
+        3
+      ]
+    }
+  ]
+}

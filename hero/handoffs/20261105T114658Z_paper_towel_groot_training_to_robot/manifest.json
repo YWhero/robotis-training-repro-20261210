@@ -1,0 +1,100 @@
+{
+  "handoff_id": "20261105T114658Z_paper_towel_groot_training_to_robot",
+  "created_utc": "2026-11-05T11:46:58Z",
+  "producer": "robotis-container training server, /NHNHOME/WORKSPACE/26motir001_D/intern_team/hero",
+  "consumer": "robot-side Codex / AI Worker",
+  "acknowledgement": "pending robot-side verification",
+  "highest_authorized_stage": "artifact staging and non-actuating offline or shadow verification; no powered rollout authorization",
+  "training_source_commit": "626af89d3e914ec92eab5323e23b9ed44a7b26c8",
+  "server_inspected_cyclo": {
+    "repository_commit": "d0ac911c0dd555665b2334aca7b9c4d61f3ce45d",
+    "policy_submodule_commit": "56a695669260908f116bf88a8c8843d07bd7bae6",
+    "robot_config": "shared/shared/robot_configs/ffw_sg2_rev1_config.yaml",
+    "robot_config_sha256": "a658a870fec8cc3fd4fa3a251203f1dd40148c77084b8387d266be02aa70deaa",
+    "note": "These are server-side source observations, not a claim about the robot's live source, revision, calibration, or camera modes."
+  },
+  "common_inference_contract": {
+    "robot_type": "ffw_sg2_rev1",
+    "embodiment_tag": "new_embodiment",
+    "embodiment_id": 10,
+    "language_key": "task",
+    "state_keys": ["arm_right"],
+    "state_dim": 8,
+    "action_keys": ["arm_right"],
+    "action_dim": 8,
+    "action_representation": "ABSOLUTE NON_EEF joint positions, right arm joints 1-7 then right gripper",
+    "joint_order": [
+      "arm_r_joint1", "arm_r_joint2", "arm_r_joint3", "arm_r_joint4",
+      "arm_r_joint5", "arm_r_joint6", "arm_r_joint7", "gripper_r_joint1"
+    ],
+    "state_topic_in_server_config": "/joint_states",
+    "action_topic_in_server_config": "/leader/joint_trajectory_command_broadcaster_right/joint_trajectory",
+    "action_fps": 15,
+    "action_chunk": 24,
+    "decoded_action_shape": [1, 24, 8],
+    "input_image_format": "RGB uint8, per camera [batch=1,time=1,height,width,channels=3]",
+    "input_state_format": "float32 [batch=1,time=1,dim=8]",
+    "internal_model_padding": "config.json action_horizon=40 and max_action_dim=132 are internal maxima; use saved processor to decode 24x8",
+    "pre_postprocessing": "Load the candidate directory's processor_config.json, statistics.json, embodiment_id.json and config.json together; do not manually renormalize or reinterpret output as deltas.",
+    "left_arm": "Fixed by an independent robot controller; absent from model state and action.",
+    "unresolved_units_and_limits": "Verify on the live robot against its authoritative controller configuration and demonstration data before commands."
+  },
+  "models": [
+    {
+      "task": "place_paper_towel_roll_on_holder",
+      "source_tasks": [786, 790, 864, 866],
+      "repo_id": "Dongkkka/GR00T-N1.7-PaperTowel-786-790-864-866-Unified-SF-100k-20261029",
+      "revision": "b3d4be9f39a6a3cdd344e923d61c0d380baed104",
+      "sha256sums_json_sha256": "bc8e99557f8299b08fc85ac6aa9acca93662d6bfd631913d4cd1675d77bc03d8",
+      "final_dir": "final/",
+      "final_step": 100000,
+      "best_validation_dir": "best_validation/",
+      "best_validation_step": 44000,
+      "best_validation_action_loss": 0.037596922165740704,
+      "milestone_dirs": ["step_20000/", "step_40000/", "step_60000/", "step_100000/"],
+      "ordered_cameras": ["cam_left_head", "cam_left_wrist", "cam_right_wrist"],
+      "camera_topics_in_server_config": [
+        "/zed/zed_node/left/image_rect_color/compressed",
+        "/camera_left/camera_left/color/image_rect_raw/compressed",
+        "/camera_right/camera_right/color/image_rect_raw/compressed"
+      ],
+      "wrist_rotation_deg_in_server_config": 270,
+      "instruction": "Insert the paper towel roll onto the holder spindle in one smooth attempt, release it, wait until it settles, and retreat the right arm safely.",
+      "spatial_forcing": "Training-only frozen VGGT teacher; no teacher or SF projector is required for inference."
+    },
+    {
+      "task": "extract_empty_paper_towel_core",
+      "source_tasks": [787, 788, 799, 803],
+      "repo_id": "Dongkkka/GR00T-N1.7-EmptyPaperTowel-Core-787-788-799-803-TwoView-100k-20261029",
+      "revision": "059f8bede322623f143dff20ab569996081eb32d",
+      "sha256sums_json_sha256": "317252ec9dee2a583b0e658f3c5f53dd04281a032a39405d174a18cd02c70d5f",
+      "final_dir": "final/",
+      "final_step": 100000,
+      "best_validation_dir": "best_validation/",
+      "best_validation_step": 67000,
+      "best_validation_action_loss": 0.04378927353051646,
+      "milestone_dirs": ["step_20000/", "step_40000/", "step_60000/", "step_100000/"],
+      "ordered_cameras": ["cam_left_head", "cam_right_wrist"],
+      "camera_topics_in_server_config": [
+        "/zed/zed_node/left/image_rect_color/compressed",
+        "/camera_right/camera_right/color/image_rect_raw/compressed"
+      ],
+      "wrist_rotation_deg_in_server_config": 270,
+      "instruction": "Remove the empty paper towel core from the holder and keep holding it.",
+      "spatial_forcing": "Not used."
+    }
+  ],
+  "producer_verification": {
+    "training_steps": 100000,
+    "public_repositories_accessible": true,
+    "remote_revision_matches_local_receipt": true,
+    "remote_files_verified_at_upload": "Remote sizes and LFS SHA256 or Git blob IDs matched the producer manifest.",
+    "each_candidate_has": [
+      "model safetensor shards and index", "config.json", "processor_config.json",
+      "statistics.json", "embodiment_id.json", "inference_contract.json",
+      "optimizer.pt", "scheduler.pt", "rng_state.pth", "trainer_state.json"
+    ],
+    "robot_model_load_or_offline_inference": "not verified on this server for the robot runtime",
+    "powered_robot_success": "not tested or authorized"
+  }
+}

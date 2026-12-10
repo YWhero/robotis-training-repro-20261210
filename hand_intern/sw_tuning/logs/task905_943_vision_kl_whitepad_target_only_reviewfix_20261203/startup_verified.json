@@ -1,0 +1,12 @@
+{
+  "verified_at_kst": "2026-12-03T11:50:19.925551+09:00",
+  "preflight_datasets": 2,
+  "verified_step": 30,
+  "first_logged_optimizer_metrics": {
+    "loss": 3.8927,
+    "grad_norm": 116.7334213256836,
+    "learning_rate": 9.999899907900399e-06
+  },
+  "base": "nvidia/GR00T-N1.7-3B",
+  "vlm_overlay": ""
+}

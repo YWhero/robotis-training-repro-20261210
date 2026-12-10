@@ -1,0 +1,11 @@
+{
+  "task": "808",
+  "dataset_id": "Task_000808_Place_PaperTowelRoll_On_Holder_KJM_MCAP",
+  "category": "rosbag",
+  "archive_sha256": "49eb7bcb5525acd45d74a66dc486b216bc453426f03ef4359c47f47e3be38ab1",
+  "archive_bytes": 3771045645,
+  "uncompressed_bytes": 3770294233,
+  "member_count": 4748,
+  "zip_crc_verified": true,
+  "destination": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/data/taskset_784_809/raw/808"
+}

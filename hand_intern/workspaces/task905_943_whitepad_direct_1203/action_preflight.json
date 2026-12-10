@@ -1,0 +1,71 @@
+{
+  "batch": 128,
+  "optimizer_steps": 2,
+  "vlm_export_sha256": "ac67b2d60f9584191f029e06175e65986970051a36307dfe0598ffb1613f657a",
+  "processor_identical_to_baseline": true,
+  "strict_checkpoint_reload": true,
+  "frozen_backbone_verified": true,
+  "cpu_regression_tests_passed": 93,
+  "gpu": {
+    "step": 2,
+    "target_steps": 2,
+    "batch": 128,
+    "best_validation_loss": 1.5903151388521548,
+    "save_steps": 2,
+    "eval_steps": 2,
+    "keep_best": false,
+    "resumed_from_step": 0,
+    "elapsed_seconds": 19.159717412665486,
+    "eta_seconds": 0.0,
+    "archive_seconds": 0.0,
+    "peak_reserved_gib": 52.572265625,
+    "free_gib": 33.57159423828125
+  },
+  "gradients": {
+    "step": 1,
+    "ttg_": 0.8195232152938843,
+    "tactile_encoder": 2.086706444970332e-05,
+    "action_head.model": 0.5319639444351196,
+    "mode_encoder": 0.009155058301985264,
+    "mode_recovery": 0.020543454214930534,
+    "grounding_encoder": 0.07704639434814453
+  },
+  "validation": {
+    "step": 2,
+    "composite_loss": 1.5903151388521548,
+    "criterion": "action_FM + 0.1 * TTG_Huber + 0.1 * latent_recovery_NLL",
+    "improved": true,
+    "validation/action_loss": 1.511208697601601,
+    "validation/ttg_loss": 0.25361717540632794,
+    "validation/rollout_action_mse": 1.6134151220321655,
+    "validation/vlm_swap_action_rms": 0.0016461944315991177,
+    "validation/mode_change_action_rms": 0.0013845874015332327,
+    "validation/point_swap_action_rms": 0.00011679498964946038,
+    "validation/latent_mi_loss": 0.5374472980146054
+  },
+  "production_steps": 35000,
+  "production_started": false,
+  "source_commit": "a58fb48d005d0a8a35d652a88f1d25239db66dc2",
+  "source_sha256": {
+    "gr00t/configs/model/gr00t_n1d7.py": "6731b67843f839a4cf1fb2bd0d960dc853424f8d695faebdd240f354e28add82",
+    "gr00t/model/gr00t_n1d7/gr00t_n1d7.py": "b89dbd936ba91f0eb94be31533e293f7e8989bdf086fb03824e99eb0beb8e0c5",
+    "gr00t/model/gr00t_n1d7/setup.py": "298277ddda3336a0e80de7ac2d2e023f97ec38c8eda8f3018aaf3d2549614262",
+    "gr00t/model/modules/attention_grounding.py": "a51f403e987ff97fd86876da5ca91d1d142d5c34d9e73d9772849b9859a9b156",
+    "gr00t/model/modules/dit.py": "a5f20ce97deb5fcfe29206b7b3d90cd33731dffb555bb12851485948e993e907",
+    "gr00t/model/modules/qwen3_backbone.py": "782e08685e79772ab11412556ad8bd7f17c1608ecdd414face6b83f910256a4a",
+    "scripts/masked_sequence/action.py": "631f4f0154d4c61cb093e1531c18557d6da843795cf832079700b5e3b0bee840",
+    "scripts/masked_sequence/attention.py": "b6f86df3dab0b0692df7cc195354f528c38475d7b96043ccd6619f55051c0f07",
+    "scripts/masked_sequence/local_retention.py": "e74c7e0846c5fa964d15e84f5e9afc9d7fb6a5cbaa78372e9a5381c24d803da1",
+    "scripts/train_task905_ttg.py": "67ad31c11cb61bab342b44b3e4e3fcd26ea85d1cd606ca0cbeb9fb4a57ca34b2",
+    "scripts/ttg_env.sh": "245b07f349b6f6ddb9229b1f2d17e222ad922412e17aff5193fe872d28938746"
+  },
+  "launcher_sha256": "1b61a7c6e40e58b2e8c2476f512401fde3e6346a35ecdc14cc2e918d9ec534fb",
+  "disposable_checkpoint": {
+    "step": 2,
+    "path": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hand_intern/workspaces/task905_943_whitepad_direct_1203/runs/.direct_preflight_0GnM5G/train/checkpoint-2",
+    "complete": true,
+    "weight_tensors": 1056,
+    "validation_loss": 1.5903151388521548
+  },
+  "disposable_checkpoint_removed": true
+}

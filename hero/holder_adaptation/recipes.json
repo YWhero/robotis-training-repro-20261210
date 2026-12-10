@@ -1,0 +1,6 @@
+{
+  "baseline": {"state_dropout": 0.1, "image_size": 256, "vision_tail_blocks": 0},
+  "state_dropout": {"state_dropout": 0.3, "image_size": 256, "vision_tail_blocks": 0},
+  "vision_tail": {"state_dropout": 0.3, "image_size": 256, "vision_tail_blocks": 4},
+  "vision_tail_384": {"state_dropout": 0.3, "image_size": 384, "vision_tail_blocks": 4}
+}

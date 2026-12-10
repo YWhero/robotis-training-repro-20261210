@@ -1,0 +1,2043 @@
+{
+  "schema_version": 1,
+  "created_at_kst": "2026-10-02T16:48:10.035340+09:00",
+  "scope": "GR00T environment and local training patches; datasets and model/checkpoint payloads are excluded.",
+  "actual_source_environment": "/root/Isaac-GR00T/.venv",
+  "target_root": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero",
+  "platform": {
+    "python": "3.10.20",
+    "architecture": "x86_64",
+    "torch": "2.7.1+cu128",
+    "transformers": "4.57.3",
+    "deepspeed": "0.17.6",
+    "flash_attention": "2.7.4.post1"
+  },
+  "package_indexes": {
+    "pytorch": "https://download.pytorch.org/whl/cu128",
+    "pypi": "https://pypi.org/simple",
+    "nvidia": "https://pypi.nvidia.com"
+  },
+  "download_packages": [
+    {
+      "name": "absl-py",
+      "version": "2.4.0"
+    },
+    {
+      "name": "accelerate",
+      "version": "1.13.0"
+    },
+    {
+      "name": "aiohappyeyeballs",
+      "version": "2.6.1"
+    },
+    {
+      "name": "aiohttp",
+      "version": "3.13.3"
+    },
+    {
+      "name": "aiosignal",
+      "version": "1.4.0"
+    },
+    {
+      "name": "albucore",
+      "version": "0.0.17"
+    },
+    {
+      "name": "albumentations",
+      "version": "1.4.18"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.7.0"
+    },
+    {
+      "name": "antlr4-python3-runtime",
+      "version": "4.9.3"
+    },
+    {
+      "name": "async-timeout",
+      "version": "5.0.1"
+    },
+    {
+      "name": "attrs",
+      "version": "25.4.0"
+    },
+    {
+      "name": "av",
+      "version": "16.1.0"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.2.25"
+    },
+    {
+      "name": "cffi",
+      "version": "2.0.0"
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.4.6"
+    },
+    {
+      "name": "click",
+      "version": "8.1.8"
+    },
+    {
+      "name": "cloudpickle",
+      "version": "3.1.2"
+    },
+    {
+      "name": "contourpy",
+      "version": "1.3.2"
+    },
+    {
+      "name": "cryptography",
+      "version": "48.0.0"
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1"
+    },
+    {
+      "name": "datasets",
+      "version": "3.6.0"
+    },
+    {
+      "name": "deepspeed",
+      "version": "0.17.6"
+    },
+    {
+      "name": "diffusers",
+      "version": "0.35.1"
+    },
+    {
+      "name": "dill",
+      "version": "0.3.8"
+    },
+    {
+      "name": "dm-tree",
+      "version": "0.1.9"
+    },
+    {
+      "name": "docstring_parser",
+      "version": "0.17.0"
+    },
+    {
+      "name": "einops",
+      "version": "0.8.1"
+    },
+    {
+      "name": "eval_type_backport",
+      "version": "0.3.1"
+    },
+    {
+      "name": "Farama-Notifications",
+      "version": "0.0.4"
+    },
+    {
+      "name": "filelock",
+      "version": "3.25.2"
+    },
+    {
+      "name": "flash_attn",
+      "version": "2.7.4.post1",
+      "url": "https://github.com/Dao-AILab/flash-attention/releases/download/v2.7.4.post1/flash_attn-2.7.4.post1+cu12torch2.7cxx11abiFALSE-cp310-cp310-linux_x86_64.whl",
+      "wheel_sha256": "f09928f2c7e4dfbe6efca5a997862898495263c87afe662c18fb1936eb192eab",
+      "wheel_size": 414482391,
+      "installed_binary_sha256": "9a4972861185c964227c80292ab397ea7eb163bd05e5442fbb010080fad755a2",
+      "installed_binary_size": 1439493728,
+      "verification": "Official remote wheel RECORD matches installed RECORD and installed binary SHA256."
+    },
+    {
+      "name": "fonttools",
+      "version": "4.62.1"
+    },
+    {
+      "name": "frozenlist",
+      "version": "1.8.0"
+    },
+    {
+      "name": "fsspec",
+      "version": "2025.3.0"
+    },
+    {
+      "name": "gitdb",
+      "version": "4.0.12"
+    },
+    {
+      "name": "GitPython",
+      "version": "3.1.46"
+    },
+    {
+      "name": "gymnasium",
+      "version": "1.2.2"
+    },
+    {
+      "name": "hf-xet",
+      "version": "1.4.2"
+    },
+    {
+      "name": "hjson",
+      "version": "3.1.0"
+    },
+    {
+      "name": "huggingface_hub",
+      "version": "0.36.2"
+    },
+    {
+      "name": "hydra-core",
+      "version": "1.3.3"
+    },
+    {
+      "name": "idna",
+      "version": "3.11"
+    },
+    {
+      "name": "ImageIO",
+      "version": "2.37.3"
+    },
+    {
+      "name": "importlib_metadata",
+      "version": "8.7.1"
+    },
+    {
+      "name": "inquirerpy",
+      "version": "0.3.4"
+    },
+    {
+      "name": "iopath",
+      "version": "0.1.10"
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.6"
+    },
+    {
+      "name": "jsonlines",
+      "version": "4.0.0"
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.0"
+    },
+    {
+      "name": "lazy-loader",
+      "version": "0.5"
+    },
+    {
+      "name": "lmdb",
+      "version": "1.7.5"
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.0.0"
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.3"
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.10.1"
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2"
+    },
+    {
+      "name": "ml_dtypes",
+      "version": "0.5.4"
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0"
+    },
+    {
+      "name": "msgpack",
+      "version": "1.1.0"
+    },
+    {
+      "name": "msgpack-numpy",
+      "version": "0.4.8"
+    },
+    {
+      "name": "multidict",
+      "version": "6.7.1"
+    },
+    {
+      "name": "multiprocess",
+      "version": "0.70.16"
+    },
+    {
+      "name": "networkx",
+      "version": "3.4.2"
+    },
+    {
+      "name": "ninja",
+      "version": "1.13.0"
+    },
+    {
+      "name": "numpy",
+      "version": "1.26.4"
+    },
+    {
+      "name": "nvidia-cublas-cu12",
+      "version": "12.8.3.14"
+    },
+    {
+      "name": "nvidia-cuda-cupti-cu12",
+      "version": "12.8.57"
+    },
+    {
+      "name": "nvidia-cuda-nvrtc-cu12",
+      "version": "12.8.61"
+    },
+    {
+      "name": "nvidia-cuda-runtime-cu12",
+      "version": "12.8.57"
+    },
+    {
+      "name": "nvidia-cudnn-cu12",
+      "version": "9.7.1.26"
+    },
+    {
+      "name": "nvidia-cufft-cu12",
+      "version": "11.3.3.41"
+    },
+    {
+      "name": "nvidia-cufile-cu12",
+      "version": "1.13.0.11"
+    },
+    {
+      "name": "nvidia-curand-cu12",
+      "version": "10.3.9.55"
+    },
+    {
+      "name": "nvidia-cusolver-cu12",
+      "version": "11.7.2.55"
+    },
+    {
+      "name": "nvidia-cusparse-cu12",
+      "version": "12.5.7.53"
+    },
+    {
+      "name": "nvidia-cusparselt-cu12",
+      "version": "0.6.3"
+    },
+    {
+      "name": "nvidia-nccl-cu12",
+      "version": "2.26.2"
+    },
+    {
+      "name": "nvidia-nvjitlink-cu12",
+      "version": "12.8.61"
+    },
+    {
+      "name": "nvidia-nvtx-cu12",
+      "version": "12.8.55"
+    },
+    {
+      "name": "omegaconf",
+      "version": "2.3.0"
+    },
+    {
+      "name": "onnx",
+      "version": "1.20.1"
+    },
+    {
+      "name": "onnx-ir",
+      "version": "0.2.1"
+    },
+    {
+      "name": "onnxscript",
+      "version": "0.7.0"
+    },
+    {
+      "name": "opencv-python-headless",
+      "version": "4.11.0.86"
+    },
+    {
+      "name": "packaging",
+      "version": "26.0"
+    },
+    {
+      "name": "pandas",
+      "version": "2.2.3"
+    },
+    {
+      "name": "peft",
+      "version": "0.17.1"
+    },
+    {
+      "name": "pfzy",
+      "version": "0.3.4"
+    },
+    {
+      "name": "pillow",
+      "version": "12.1.1"
+    },
+    {
+      "name": "platformdirs",
+      "version": "4.9.4"
+    },
+    {
+      "name": "portalocker",
+      "version": "3.2.0"
+    },
+    {
+      "name": "prompt_toolkit",
+      "version": "3.0.52"
+    },
+    {
+      "name": "propcache",
+      "version": "0.4.1"
+    },
+    {
+      "name": "protobuf",
+      "version": "6.33.5"
+    },
+    {
+      "name": "psutil",
+      "version": "7.2.2"
+    },
+    {
+      "name": "py-cpuinfo",
+      "version": "9.0.0"
+    },
+    {
+      "name": "pyarrow",
+      "version": "23.0.1"
+    },
+    {
+      "name": "pycparser",
+      "version": "3.0"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.12.5"
+    },
+    {
+      "name": "pydantic_core",
+      "version": "2.41.5"
+    },
+    {
+      "name": "Pygments",
+      "version": "2.19.2"
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.2"
+    },
+    {
+      "name": "python-dateutil",
+      "version": "2.9.0.post0"
+    },
+    {
+      "name": "pytz",
+      "version": "2026.1.post1"
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.3"
+    },
+    {
+      "name": "pyzmq",
+      "version": "27.0.1"
+    },
+    {
+      "name": "regex",
+      "version": "2026.2.28"
+    },
+    {
+      "name": "requests",
+      "version": "2.32.5"
+    },
+    {
+      "name": "rich",
+      "version": "14.3.3"
+    },
+    {
+      "name": "safetensors",
+      "version": "0.7.0"
+    },
+    {
+      "name": "scikit-image",
+      "version": "0.25.2"
+    },
+    {
+      "name": "scipy",
+      "version": "1.15.3"
+    },
+    {
+      "name": "sentry-sdk",
+      "version": "2.55.0"
+    },
+    {
+      "name": "setuptools",
+      "version": "82.0.1"
+    },
+    {
+      "name": "shtab",
+      "version": "1.8.0"
+    },
+    {
+      "name": "six",
+      "version": "1.17.0"
+    },
+    {
+      "name": "smmap",
+      "version": "5.0.3"
+    },
+    {
+      "name": "sympy",
+      "version": "1.14.0"
+    },
+    {
+      "name": "tensorrt_cu12",
+      "version": "10.15.1.29"
+    },
+    {
+      "name": "tensorrt_cu12_bindings",
+      "version": "10.15.1.29"
+    },
+    {
+      "name": "tensorrt_cu12_libs",
+      "version": "10.15.1.29"
+    },
+    {
+      "name": "termcolor",
+      "version": "3.2.0"
+    },
+    {
+      "name": "tifffile",
+      "version": "2025.5.10"
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.22.2"
+    },
+    {
+      "name": "torch",
+      "version": "2.7.1+cu128"
+    },
+    {
+      "name": "torchcodec",
+      "version": "0.4.0"
+    },
+    {
+      "name": "torchvision",
+      "version": "0.22.1+cu128"
+    },
+    {
+      "name": "tqdm",
+      "version": "4.67.3"
+    },
+    {
+      "name": "transformers",
+      "version": "4.57.3"
+    },
+    {
+      "name": "triton",
+      "version": "3.3.1"
+    },
+    {
+      "name": "typeguard",
+      "version": "4.5.1"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.2"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.15.0"
+    },
+    {
+      "name": "tyro",
+      "version": "0.9.17"
+    },
+    {
+      "name": "tzdata",
+      "version": "2025.3"
+    },
+    {
+      "name": "urllib3",
+      "version": "2.6.3"
+    },
+    {
+      "name": "wandb",
+      "version": "0.23.0"
+    },
+    {
+      "name": "wcwidth",
+      "version": "0.6.0"
+    },
+    {
+      "name": "wrapt",
+      "version": "2.1.2"
+    },
+    {
+      "name": "xxhash",
+      "version": "3.6.0"
+    },
+    {
+      "name": "yarl",
+      "version": "1.23.0"
+    },
+    {
+      "name": "zipp",
+      "version": "3.23.0"
+    }
+  ],
+  "editable_sources": [
+    {
+      "name": "gr00t",
+      "version": "0.1.0",
+      "source": "file:///root/Isaac-GR00T",
+      "restore_from_pypi": false
+    },
+    {
+      "name": "SAM-2",
+      "version": "1.0",
+      "source": "file:///root/groot_vlm_tuning/third_party/sam2",
+      "restore_from_pypi": false
+    }
+  ],
+  "must_transfer_local_patches": [
+    {
+      "source": "/root/Isaac-GR00T/.venv/lib/python3.10/site-packages/transformers/models/qwen3_vl/modeling_qwen3_vl.py",
+      "relative_path_in_site_packages": "transformers/models/qwen3_vl/modeling_qwen3_vl.py",
+      "size": 71618,
+      "patched_sha256": "b8a5b08316888091621f9330e6281c511b7549b17ba705d9ebaab9012832ad14",
+      "upstream_record": {
+        "record_hash": "sha256=aFsQy8SFVjQ99OFZGZxYhNAtua0idkDw9PvnXd8LKpk",
+        "record_size": "70883"
+      },
+      "action": "Transfer local file; apply after reinstalling pinned Transformers 4.57.3; verify hash.",
+      "payload_relative_path": "patches/site-packages/transformers/models/qwen3_vl/modeling_qwen3_vl.py"
+    },
+    {
+      "source": "/root/Isaac-GR00T/.venv/lib/python3.10/site-packages/transformers/models/grounding_dino/modeling_grounding_dino.py",
+      "relative_path_in_site_packages": "transformers/models/grounding_dino/modeling_grounding_dino.py",
+      "size": 131072,
+      "patched_sha256": "3b349e789aa622a875c7df91825bd30675e259a7da623fa65d64aee7f7214b18",
+      "upstream_record": {
+        "record_hash": "sha256=upjrUqy9in42urWB_Q-bCS_tNXnjfNbmnFXqFTUEsuA",
+        "record_size": "130668"
+      },
+      "action": "Transfer local file; apply after reinstalling pinned Transformers 4.57.3; verify hash.",
+      "payload_relative_path": "patches/site-packages/transformers/models/grounding_dino/modeling_grounding_dino.py"
+    }
+  ],
+  "conda_python_runtime": [
+    {
+      "name": "_libgcc_mutex",
+      "version": "0.1",
+      "build": "main",
+      "subdir": "linux-64",
+      "sha256": "476626712f60e5ef0fe04c354727152b1ee5285d57ccd3575c7be930122bd051",
+      "md5": "c3473ff8bdb3d124ed5ff11ec380d6f9",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/_libgcc_mutex-0.1-main.conda"
+    },
+    {
+      "name": "_openmp_mutex",
+      "version": "5.1",
+      "build": "52_gnu",
+      "subdir": "linux-64",
+      "sha256": "2f2c16a33f51ba032e8d4929b4d2e9173d81931d8d280a4a4a85a2412e8bdaf0",
+      "md5": "8c74a3d91bfc4b484c91ed7201f84fba",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/_openmp_mutex-5.1-52_gnu.conda"
+    },
+    {
+      "name": "bzip2",
+      "version": "1.0.8",
+      "build": "h5eee18b_6",
+      "subdir": "linux-64",
+      "sha256": "235f266d5f9c3c61748bb1af0eff21bc7ed2a2a356b97ff28d9c1135039b08b0",
+      "md5": "f21a3ff51c1b271977f53ce956a69297",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/bzip2-1.0.8-h5eee18b_6.conda"
+    },
+    {
+      "name": "ca-certificates",
+      "version": "2026.5.14",
+      "build": "h06a4308_0",
+      "subdir": "linux-64",
+      "sha256": "5950470e038010db93938a18891cacf9878e2b0929396754529b01485213f9aa",
+      "md5": "16c8384e6e546a181720f7f2f2da717b",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/ca-certificates-2026.5.14-h06a4308_0.conda"
+    },
+    {
+      "name": "ld_impl_linux-64",
+      "version": "2.44",
+      "build": "h9e0c5a2_3",
+      "subdir": "linux-64",
+      "sha256": "4a4875ab4354d4a1bf1695850efad8787d7063387ed6b5aec5ecb659869e2590",
+      "md5": "c563bb71f4df90fc3b92cde204827564",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/ld_impl_linux-64-2.44-h9e0c5a2_3.conda"
+    },
+    {
+      "name": "libexpat",
+      "version": "2.8.1",
+      "build": "h7354ed3_0",
+      "subdir": "linux-64",
+      "sha256": "57a21ae2dba96d6418a06c0631d36ba16d290840bed8fade3b5feeb527cfc3d2",
+      "md5": "b9cac11f36e352a3c78662310d88ee91",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libexpat-2.8.1-h7354ed3_0.conda"
+    },
+    {
+      "name": "libffi",
+      "version": "3.4.8",
+      "build": "hc5d346e_2",
+      "subdir": "linux-64",
+      "sha256": "e3fbc1100922e09b9e472ae1e92d0b83438e559f4817a55da34288890e56a087",
+      "md5": "f87fb1388f53485d805e355356566519",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libffi-3.4.8-hc5d346e_2.conda"
+    },
+    {
+      "name": "libgcc",
+      "version": "15.2.0",
+      "build": "h69a1729_8",
+      "subdir": "linux-64",
+      "sha256": "10fbca6e0cc0da1018f82f3c92e3841e734e704dbfee5df88ae652a49d8b402f",
+      "md5": "44a53b93cf0953bde4b0f4e610cef1c3",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libgcc-15.2.0-h69a1729_8.conda"
+    },
+    {
+      "name": "libgcc-ng",
+      "version": "15.2.0",
+      "build": "h166f726_8",
+      "subdir": "linux-64",
+      "sha256": "3b4b734309a58b3ded42e01aecfbb91b029ad22d768a4c9f0f4f0006a3172203",
+      "md5": "b3f01816cd1e046648fff257be7b0248",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libgcc-ng-15.2.0-h166f726_8.conda"
+    },
+    {
+      "name": "libnsl",
+      "version": "2.0.0",
+      "build": "h5eee18b_0",
+      "subdir": "linux-64",
+      "sha256": "34fbadc1e86ee37b19b98799b4f806d8be205e9c0220bdb76598f0295961812e",
+      "md5": "55e3f1b0c2a70454cdf1a5d64fb44752",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libnsl-2.0.0-h5eee18b_0.conda"
+    },
+    {
+      "name": "libstdcxx",
+      "version": "15.2.0",
+      "build": "h39759b7_8",
+      "subdir": "linux-64",
+      "sha256": "30b7a96c0f1f527d16ec9ec7f80404f34d4b916332cca0634111ed077d7fc870",
+      "md5": "157776d72d1eba48854127f461b729cc",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libstdcxx-15.2.0-h39759b7_8.conda"
+    },
+    {
+      "name": "libstdcxx-ng",
+      "version": "15.2.0",
+      "build": "hc03a8fd_8",
+      "subdir": "linux-64",
+      "sha256": "35c3aff92b054a79655da09d4435faefcd7b23303d225b327065db9d263766ed",
+      "md5": "1b632358fe0c3badbd77b81ac05a48c2",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libstdcxx-ng-15.2.0-hc03a8fd_8.conda"
+    },
+    {
+      "name": "libuuid",
+      "version": "1.41.5",
+      "build": "h5eee18b_0",
+      "subdir": "linux-64",
+      "sha256": "2a401aafabac51b7736cfe12d2ab205d29052640ea8183253c9d0a8e7ed0d49a",
+      "md5": "4a6a2354414c9080327274aa514e5299",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libuuid-1.41.5-h5eee18b_0.conda"
+    },
+    {
+      "name": "libxcb",
+      "version": "1.17.0",
+      "build": "h9b100fa_0",
+      "subdir": "linux-64",
+      "sha256": "f9cd1564fc83261ddba7496404f18143d4f8fda52e42c040005c1b1ad3e47f56",
+      "md5": "fdf0d380fa3809a301e2dbc0d5183883",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libxcb-1.17.0-h9b100fa_0.conda"
+    },
+    {
+      "name": "libzlib",
+      "version": "1.3.1",
+      "build": "h47b2149_1",
+      "subdir": "linux-64",
+      "sha256": "45de7095ec747c8d0e3e47af6f74ff9cbb208473f42b940a284e1998c248b173",
+      "md5": "7623ef4b77936f7670f6f906c6af4f3a",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libzlib-1.3.1-h47b2149_1.conda"
+    },
+    {
+      "name": "ncurses",
+      "version": "6.5",
+      "build": "h7934f7d_0",
+      "subdir": "linux-64",
+      "sha256": "5ab33c1e90efbb3507116ae00d1f6740ec74104bb7028dc017f5f76796cee154",
+      "md5": "0abfc090299da4bb031b84c64309757b",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/ncurses-6.5-h7934f7d_0.conda"
+    },
+    {
+      "name": "openssl",
+      "version": "3.5.6",
+      "build": "h1b28b03_0",
+      "subdir": "linux-64",
+      "sha256": "2ab27b5fe0a8d348262386d36a17c50bb688dc83a8443fe39ef561ea5fc09a7d",
+      "md5": "5341b8a62a122529fc2083c6ed4174f6",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/openssl-3.5.6-h1b28b03_0.conda"
+    },
+    {
+      "name": "packaging",
+      "version": "26.0",
+      "build": "py310h06a4308_0",
+      "subdir": "linux-64",
+      "sha256": "b4dbda8b969f3186b06b3aff8bba04261c6be20d5ce80a78b0fd4924115749b7",
+      "md5": "6b2b3b3da01e7f9b21e3f073cb7ff350",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/packaging-26.0-py310h06a4308_0.conda"
+    },
+    {
+      "name": "pip",
+      "version": "26.1.1",
+      "build": "pyhc872135_1",
+      "subdir": "noarch",
+      "sha256": "8f7683045e014f7e819b9959cdc3ad9aa6ad3a60ef4e8130e6a458744ec700ab",
+      "md5": "6b81e4154564f502d0524da09d19fc2f",
+      "url": "https://repo.anaconda.com/pkgs/main/noarch/pip-26.1.1-pyhc872135_1.conda"
+    },
+    {
+      "name": "pthread-stubs",
+      "version": "0.3",
+      "build": "h0ce48e5_1",
+      "subdir": "linux-64",
+      "sha256": "119c5ad43fb92b2f14a25c53276072ee77ff6b40c72e6617b523b9de0eb0822a",
+      "md5": "973a642312d2a28927aaf5b477c67250",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/pthread-stubs-0.3-h0ce48e5_1.conda"
+    },
+    {
+      "name": "python",
+      "version": "3.10.20",
+      "build": "h741d88c_0",
+      "subdir": "linux-64",
+      "sha256": "1dcee71dc5cd23b1dfa47c10f7fcd1962b51428a24279f04303852cf10c2a2de",
+      "md5": "f563f9b7d8cd22edc6205ef5be67e057",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/python-3.10.20-h741d88c_0.conda"
+    },
+    {
+      "name": "readline",
+      "version": "8.3",
+      "build": "hc2a1206_0",
+      "subdir": "linux-64",
+      "sha256": "0a438fa74f2776bde137017d6c18214b5da65b557f6a59f877fa4e091582f789",
+      "md5": "8578e006d4ef5cb98a6cda232b3490f6",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/readline-8.3-hc2a1206_0.conda"
+    },
+    {
+      "name": "sqlite",
+      "version": "3.51.2",
+      "build": "h3e8d24a_0",
+      "subdir": "linux-64",
+      "sha256": "af5dcb4809daf5ab309df062dbdb5df46575743775da9bf1939dae6f61ca36b4",
+      "md5": "c7b847a43363d2d77724b9ea04881088",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/sqlite-3.51.2-h3e8d24a_0.conda"
+    },
+    {
+      "name": "tk",
+      "version": "8.6.15",
+      "build": "h54e0aa7_0",
+      "subdir": "linux-64",
+      "sha256": "a3bcd301ddd0bdb2f52f9bd3274fabe3c33d43ed61e58ee657efeac01b4be157",
+      "md5": "1fa91e0c4fc9c9435eda3f1a25a676fd",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/tk-8.6.15-h54e0aa7_0.conda"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026b",
+      "build": "he532380_0",
+      "subdir": "noarch",
+      "sha256": "88f1c183adaf24df340d03ef5df510447973b0e80641ab1538e2d66db689c34b",
+      "md5": "805dd0dbe5ecde428f3c6c1afb6d94e2",
+      "url": "https://repo.anaconda.com/pkgs/main/noarch/tzdata-2026b-he532380_0.conda"
+    },
+    {
+      "name": "wheel",
+      "version": "0.46.3",
+      "build": "py310h06a4308_0",
+      "subdir": "linux-64",
+      "sha256": "a0c5617c4786eafbc0673fd9af656b68c6083e186a58730f56ac19dbb3b623c4",
+      "md5": "5097ab51ca79b233026197da6d873dbf",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/wheel-0.46.3-py310h06a4308_0.conda"
+    },
+    {
+      "name": "xorg-libx11",
+      "version": "1.8.12",
+      "build": "h9b100fa_1",
+      "subdir": "linux-64",
+      "sha256": "e9e6228687c03d1c1318f6d7434e6c54f1a5e821def15d4926a5ce4c0a01a17e",
+      "md5": "6298b27afae6f49f03765b2a03df2fcb",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/xorg-libx11-1.8.12-h9b100fa_1.conda"
+    },
+    {
+      "name": "xorg-libxau",
+      "version": "1.0.12",
+      "build": "h9b100fa_0",
+      "subdir": "linux-64",
+      "sha256": "68acf87da69a0237d5083798a9cc9b89d2887a84a5323aa740006b53cd5159ef",
+      "md5": "a8005a9f6eb903e113cd5363e8a11459",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/xorg-libxau-1.0.12-h9b100fa_0.conda"
+    },
+    {
+      "name": "xorg-libxdmcp",
+      "version": "1.1.5",
+      "build": "h9b100fa_0",
+      "subdir": "linux-64",
+      "sha256": "459c8497d1c22b020404b481fa12011abeb27d8eefde37dd4ac9f5a443fd5ac7",
+      "md5": "c284a09ddfba81d9c4e740110f09ea06",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/xorg-libxdmcp-1.1.5-h9b100fa_0.conda"
+    },
+    {
+      "name": "xorg-xorgproto",
+      "version": "2024.1",
+      "build": "h5eee18b_1",
+      "subdir": "linux-64",
+      "sha256": "aa6d3ab9be5b43d3e8ac0c7e23f2a83c3959f8f30ec758e2fcae91f87a9b23b4",
+      "md5": "412a0d97a7a51d23326e57226189da92",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/xorg-xorgproto-2024.1-h5eee18b_1.conda"
+    },
+    {
+      "name": "xz",
+      "version": "5.8.2",
+      "build": "h448239c_0",
+      "subdir": "linux-64",
+      "sha256": "6394c59cbb6ff035f3a5e4d599a32214cb304b362299fd40be39d7ed20bef9d1",
+      "md5": "3cf8f0b9f45cd775a7ee57ede84f827f",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/xz-5.8.2-h448239c_0.conda"
+    },
+    {
+      "name": "zlib",
+      "version": "1.3.1",
+      "build": "h47b2149_1",
+      "subdir": "linux-64",
+      "sha256": "a31e7df4e55a0040e533095c09275a9d58747fb19e5cf9825820af20d4d55c02",
+      "md5": "b987e8069100421df3350e8662d6a96a",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/zlib-1.3.1-h47b2149_1.conda"
+    }
+  ],
+  "conda_python_runtime_with_ffmpeg": [
+    {
+      "name": "_libgcc_mutex",
+      "version": "0.1",
+      "build": "main",
+      "subdir": "linux-64",
+      "sha256": "476626712f60e5ef0fe04c354727152b1ee5285d57ccd3575c7be930122bd051",
+      "md5": "c3473ff8bdb3d124ed5ff11ec380d6f9",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/_libgcc_mutex-0.1-main.conda"
+    },
+    {
+      "name": "_openmp_mutex",
+      "version": "5.1",
+      "build": "52_gnu",
+      "subdir": "linux-64",
+      "sha256": "2f2c16a33f51ba032e8d4929b4d2e9173d81931d8d280a4a4a85a2412e8bdaf0",
+      "md5": "8c74a3d91bfc4b484c91ed7201f84fba",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/_openmp_mutex-5.1-52_gnu.conda"
+    },
+    {
+      "name": "alsa-lib",
+      "version": "1.2.15.3",
+      "build": "h47b2149_0",
+      "subdir": "linux-64",
+      "sha256": "7d4a670f4a08fbf66088afa8bebc17a9c3afaa35451e59cb9e3c5d20ee848f97",
+      "md5": "d16bd4878f40482f0119c2719e218ab5",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/alsa-lib-1.2.15.3-h47b2149_0.conda"
+    },
+    {
+      "name": "aom",
+      "version": "3.13.2",
+      "build": "h664349e_0",
+      "subdir": "linux-64",
+      "sha256": "f5e9ea5e4d71552c099cfa96ec7a83268a9e2ef66ec3767c401c4bb341798cf6",
+      "md5": "4f2cc8ca478ae166f181f477af513d4e",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/aom-3.13.2-h664349e_0.conda"
+    },
+    {
+      "name": "attr",
+      "version": "2.5.2",
+      "build": "h47b2149_0",
+      "subdir": "linux-64",
+      "sha256": "39728b386f236827d39c62f5519ac5d5b8af6081563c685fd4e21aa6e7c1bff2",
+      "md5": "a5feb5787afdef7ca7949ea8487d99d6",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/attr-2.5.2-h47b2149_0.conda"
+    },
+    {
+      "name": "bzip2",
+      "version": "1.0.8",
+      "build": "h5eee18b_6",
+      "subdir": "linux-64",
+      "sha256": "235f266d5f9c3c61748bb1af0eff21bc7ed2a2a356b97ff28d9c1135039b08b0",
+      "md5": "f21a3ff51c1b271977f53ce956a69297",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/bzip2-1.0.8-h5eee18b_6.conda"
+    },
+    {
+      "name": "ca-certificates",
+      "version": "2026.5.14",
+      "build": "h06a4308_0",
+      "subdir": "linux-64",
+      "sha256": "5950470e038010db93938a18891cacf9878e2b0929396754529b01485213f9aa",
+      "md5": "16c8384e6e546a181720f7f2f2da717b",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/ca-certificates-2026.5.14-h06a4308_0.conda"
+    },
+    {
+      "name": "cairo",
+      "version": "1.18.4",
+      "build": "h44eff21_0",
+      "subdir": "linux-64",
+      "sha256": "7a03277064ec986813b979f1e7af41ac23fbc36f02cff7c295383185ab255896",
+      "md5": "0daa45e9fbc7b32c0ab8362209fddfc7",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/cairo-1.18.4-h44eff21_0.conda"
+    },
+    {
+      "name": "dav1d",
+      "version": "1.5.3",
+      "build": "h3e43c27_0",
+      "subdir": "linux-64",
+      "sha256": "e540a14c454a8115610cf0d967796dffee943d0cf2b00e011bb2ec37da7ba3fa",
+      "md5": "e879d2bba1dace8395eb71ea8458caf8",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/dav1d-1.5.3-h3e43c27_0.conda"
+    },
+    {
+      "name": "dbus",
+      "version": "1.16.2",
+      "build": "h5bd4931_0",
+      "subdir": "linux-64",
+      "sha256": "ff936d58ce18451f18cba16a8ade9365199a6321d4eb1c60c1eb1d8e3932c65b",
+      "md5": "4c4aef417b613e7111d90cf2348b231a",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/dbus-1.16.2-h5bd4931_0.conda"
+    },
+    {
+      "name": "expat",
+      "version": "2.8.1",
+      "build": "h7354ed3_0",
+      "subdir": "linux-64",
+      "sha256": "e878cbb8688295d31fbae7980505e404fc93dda7da53b83272b0252d461f4338",
+      "md5": "45f62162756790fa5fc2ccb7b4efa1ad",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/expat-2.8.1-h7354ed3_0.conda"
+    },
+    {
+      "name": "ffmpeg",
+      "version": "8.0.1",
+      "build": "heee01a6_5",
+      "subdir": "linux-64",
+      "sha256": "d611ae3695d20a86dc858125431c5756e0d8c9dc901c61446cb0cfba1c91bf06",
+      "md5": "c5977ce0f7c6531268ae58391e86bbf5",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/ffmpeg-8.0.1-heee01a6_5.conda"
+    },
+    {
+      "name": "fftw",
+      "version": "3.3.10",
+      "build": "hbd630f4_0",
+      "subdir": "linux-64",
+      "sha256": "a559f6291bb8acd98c7fbdc0b3f52ea811b257cc063b794c37cd3294c96cb849",
+      "md5": "9445df11e70431e1c85560abeb146d4f",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/fftw-3.3.10-hbd630f4_0.conda"
+    },
+    {
+      "name": "fontconfig",
+      "version": "2.17.1",
+      "build": "h062c814_0",
+      "subdir": "linux-64",
+      "sha256": "dec5707358b4e46006d2b30ec2b80d999c142a9b81674393cbed4dca022c6c25",
+      "md5": "fb157442dbba2d82af7aa8826882cca1",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/fontconfig-2.17.1-h062c814_0.conda"
+    },
+    {
+      "name": "freetype",
+      "version": "2.14.1",
+      "build": "hf5b9546_0",
+      "subdir": "linux-64",
+      "sha256": "f037be7ebf39d52add8d10679174b3a5af68cad2b0db8a6de5ea69d0adde98c8",
+      "md5": "b997027be979f75a9f8614e57643a272",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/freetype-2.14.1-hf5b9546_0.conda"
+    },
+    {
+      "name": "fribidi",
+      "version": "1.0.16",
+      "build": "h10f3c28_1",
+      "subdir": "linux-64",
+      "sha256": "b9ac08851013efd114f1780e384e951ee4f68a48d975a435cc6bcf2a9d6d72a0",
+      "md5": "c2067d027938a6ef0753d61789137cae",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/fribidi-1.0.16-h10f3c28_1.conda"
+    },
+    {
+      "name": "gdk-pixbuf",
+      "version": "2.44.6",
+      "build": "h8a2e0e6_0",
+      "subdir": "linux-64",
+      "sha256": "f6bbe3aca4f9e114d4cfbcc530680167fb55558c72a4652a827254b602a65034",
+      "md5": "2bd31132325a288ee2906b2fa7a30e5e",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/gdk-pixbuf-2.44.6-h8a2e0e6_0.conda"
+    },
+    {
+      "name": "gettext",
+      "version": "0.25.1",
+      "build": "h92eb808_0",
+      "subdir": "linux-64",
+      "sha256": "1a83e26f502a98bce1348b67f61e8ada17304080be574e743a434ccbefc8c142",
+      "md5": "df53b928c3a9dd53c7f4e87cc03e03d2",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/gettext-0.25.1-h92eb808_0.conda"
+    },
+    {
+      "name": "gettext-tools",
+      "version": "0.25.1",
+      "build": "h6a67909_0",
+      "subdir": "linux-64",
+      "sha256": "040af24b30b7928def70ffc1fb0deb502156796993a26d95aeb3df90b92b755c",
+      "md5": "ac944526cc2d27ffa3c44a42cd86f46d",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/gettext-tools-0.25.1-h6a67909_0.conda"
+    },
+    {
+      "name": "giflib",
+      "version": "5.2.2",
+      "build": "h5eee18b_0",
+      "subdir": "linux-64",
+      "sha256": "fa00bee0ca3316c01f9d17f9de879eef467ea548830592e6e4beaa5c5a716924",
+      "md5": "84681deb36959af994f92c8fde99167d",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/giflib-5.2.2-h5eee18b_0.conda"
+    },
+    {
+      "name": "glib",
+      "version": "2.86.3",
+      "build": "h617169b_0",
+      "subdir": "linux-64",
+      "sha256": "7c437f0350029a2277ab0985106f2767dfd275b7e11786cbcd58bb24f1724575",
+      "md5": "6154b4c21341359c4857abf399f81f15",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/glib-2.86.3-h617169b_0.conda"
+    },
+    {
+      "name": "glib-tools",
+      "version": "2.86.3",
+      "build": "h9fad118_0",
+      "subdir": "linux-64",
+      "sha256": "1e8188c683bc89e834cb27bd3098d993b88cbf431d442fe09b303d1a46366968",
+      "md5": "467494f762c9e0011ec65887a7f0a80b",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/glib-tools-2.86.3-h9fad118_0.conda"
+    },
+    {
+      "name": "glslang",
+      "version": "15.3.0",
+      "build": "h24f8bec_1",
+      "subdir": "linux-64",
+      "sha256": "2b8b9fbd599f841b41273d6c7ddcbf7a7c66e53f6da32496d17085abd0f4d7d9",
+      "md5": "1add265c5fbf77575f2de37a2b4f68c8",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/glslang-15.3.0-h24f8bec_1.conda"
+    },
+    {
+      "name": "graphite2",
+      "version": "1.3.15",
+      "build": "h9ba177b_0",
+      "subdir": "linux-64",
+      "sha256": "198c09f6affff4416ee08ee84e036c7f318edabdfc54a47b3768f3924fa1feb1",
+      "md5": "40f4169b9ea80fd07c6fb3874804d885",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/graphite2-1.3.15-h9ba177b_0.conda"
+    },
+    {
+      "name": "gstreamer-orc",
+      "version": "0.4.42",
+      "build": "h59a7e29_0",
+      "subdir": "linux-64",
+      "sha256": "e49f12a18cf996924a75ace655759c681523911e6a6063e652747088e02fbc8d",
+      "md5": "8cf664c9fd000e9f4d23d8192cd1120f",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/gstreamer-orc-0.4.42-h59a7e29_0.conda"
+    },
+    {
+      "name": "gtest",
+      "version": "1.17.0",
+      "build": "h5f83a47_0",
+      "subdir": "linux-64",
+      "sha256": "db9dda32daf2d76829eae190bf4ac304f296cb905410abe3bc1f05d0bafd572e",
+      "md5": "4d4afa4a16e38777ebfd91688b0bc553",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/gtest-1.17.0-h5f83a47_0.conda"
+    },
+    {
+      "name": "harfbuzz",
+      "version": "12.3.0",
+      "build": "h572a7f1_2",
+      "subdir": "linux-64",
+      "sha256": "7872f2b817d147955b923bf3e157bedb58cac03a3cfb432cb4ca989305bfe44a",
+      "md5": "f482f9a5fac3ad0eb9e770b7eabf3d54",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/harfbuzz-12.3.0-h572a7f1_2.conda"
+    },
+    {
+      "name": "icu",
+      "version": "78.3",
+      "build": "h84d19a5_0",
+      "subdir": "linux-64",
+      "sha256": "b4a4f7bbc3722e658cd1d21c37c4d7b4c7e89a48233bc2b90d430c9ce4a65859",
+      "md5": "b3cca90607d3b176e49048756e89296e",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/icu-78.3-h84d19a5_0.conda"
+    },
+    {
+      "name": "intel-gmmlib",
+      "version": "22.9.0",
+      "build": "h24d9097_0",
+      "subdir": "linux-64",
+      "sha256": "8540545f7007b713aa8ff13de769dd2129da3393a17def05981437b83c20e983",
+      "md5": "d3d133d4054bd6f6072087ccb4a51eab",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/intel-gmmlib-22.9.0-h24d9097_0.conda"
+    },
+    {
+      "name": "intel-media-driver",
+      "version": "26.1.0",
+      "build": "h7354ed3_0",
+      "subdir": "linux-64",
+      "sha256": "04563adb22c50498816a34837b5cd381825b16791ce1c6764b2ea35faca443fa",
+      "md5": "a0ad45f249747258f25bddf0fbb55207",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/intel-media-driver-26.1.0-h7354ed3_0.conda"
+    },
+    {
+      "name": "jack",
+      "version": "1.9.22",
+      "build": "h8fd242f_0",
+      "subdir": "linux-64",
+      "sha256": "1f0a0bb553ddf5c860024c063da9b4eee0f00d5e49bf3f5f309ff8d8fb8d7ca0",
+      "md5": "c8c455adda0ea60da58999ba59f03709",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/jack-1.9.22-h8fd242f_0.conda"
+    },
+    {
+      "name": "jpeg",
+      "version": "9f",
+      "build": "h5ce9db8_0",
+      "subdir": "linux-64",
+      "sha256": "9fdb55f6f4f1df01794f1df0e83f9d5b997435142bde569f73b73aae5a423d11",
+      "md5": "0855a1b71f974bb7e026b268db851983",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/jpeg-9f-h5ce9db8_0.conda"
+    },
+    {
+      "name": "lame",
+      "version": "3.100",
+      "build": "hbd0596d_1",
+      "subdir": "linux-64",
+      "sha256": "fffef8deab7147bfe5a239323eafed69f62d09168db2521046dad60b24cf5cb5",
+      "md5": "43b0ff381cb9af1ff93af1a3e7635117",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/lame-3.100-hbd0596d_1.conda"
+    },
+    {
+      "name": "lcms2",
+      "version": "2.19",
+      "build": "he283960_0",
+      "subdir": "linux-64",
+      "sha256": "d07e328537db2be8b1ea81f234e607b9f13b231c4325100eae8e489915ed3ecd",
+      "md5": "99caac4fede3226fa0677b9905af04d0",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/lcms2-2.19-he283960_0.conda"
+    },
+    {
+      "name": "ld_impl_linux-64",
+      "version": "2.44",
+      "build": "h9e0c5a2_3",
+      "subdir": "linux-64",
+      "sha256": "4a4875ab4354d4a1bf1695850efad8787d7063387ed6b5aec5ecb659869e2590",
+      "md5": "c563bb71f4df90fc3b92cde204827564",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/ld_impl_linux-64-2.44-h9e0c5a2_3.conda"
+    },
+    {
+      "name": "leptonica",
+      "version": "1.87.0",
+      "build": "h3b8441c_0",
+      "subdir": "linux-64",
+      "sha256": "e95aea12ec2df3c0e89a1879ef110f7bbb7068e8a0dc709eec96232cbdff5f26",
+      "md5": "27b96684a1cf9388cc7938e241321c28",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/leptonica-1.87.0-h3b8441c_0.conda"
+    },
+    {
+      "name": "lerc",
+      "version": "4.1.0",
+      "build": "h7354ed3_2",
+      "subdir": "linux-64",
+      "sha256": "1e1080b38160d95e6d16bd1932b3a56d2dd27be0a5ef7ffc1191cc4fc1efe268",
+      "md5": "8a13dd1135e463f5106977ae6f9830fa",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/lerc-4.1.0-h7354ed3_2.conda"
+    },
+    {
+      "name": "libarchive",
+      "version": "3.8.7",
+      "build": "hb3cce40_0",
+      "subdir": "linux-64",
+      "sha256": "b53751f828019d420954c263c600f18658990cdb70808db407d710a26d5fb697",
+      "md5": "6c2434e636c663e6cd532d44143588d0",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libarchive-3.8.7-hb3cce40_0.conda"
+    },
+    {
+      "name": "libasprintf",
+      "version": "0.25.1",
+      "build": "hf2ab22a_0",
+      "subdir": "linux-64",
+      "sha256": "b2f3a2a452022b990a76205957145a567b5aba86910fc20c4e2f853b4687132c",
+      "md5": "9fe17fea3f12a5dcc483b89f48e361da",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libasprintf-0.25.1-hf2ab22a_0.conda"
+    },
+    {
+      "name": "libasprintf-devel",
+      "version": "0.25.1",
+      "build": "hf2ab22a_0",
+      "subdir": "linux-64",
+      "sha256": "a2652c79b33be9f2d2ea0a98dbb5f0b63b16598b4b16600f15f89d98655a1a6f",
+      "md5": "114f7a7ae6d01b7f5d568439769857f7",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libasprintf-devel-0.25.1-hf2ab22a_0.conda"
+    },
+    {
+      "name": "libass",
+      "version": "0.17.4",
+      "build": "h682e061_2",
+      "subdir": "linux-64",
+      "sha256": "6b30383227eec8352de758f3b9cb1a2bf017ee01209186946b7de75dca938f5f",
+      "md5": "343b4c6e5d318eae96900f4de1e03fd5",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libass-0.17.4-h682e061_2.conda"
+    },
+    {
+      "name": "libcap",
+      "version": "2.78",
+      "build": "h2f14ded_0",
+      "subdir": "linux-64",
+      "sha256": "99a0f13f8a44ae7120c86419acd4514a5bef7394b1f9fdf83d229693a0f30bdf",
+      "md5": "bc3887dec7c17b8de72784f3934da247",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libcap-2.78-h2f14ded_0.conda"
+    },
+    {
+      "name": "libdeflate",
+      "version": "1.22",
+      "build": "h5eee18b_0",
+      "subdir": "linux-64",
+      "sha256": "887659602662b765acf0ed4b973f43e0a86e67d20b0f0f29f8a50455da739eeb",
+      "md5": "51297c5e50c5a5ecc8d5eb0883ff04bc",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libdeflate-1.22-h5eee18b_0.conda"
+    },
+    {
+      "name": "libdrm",
+      "version": "2.4.124",
+      "build": "h5eee18b_0",
+      "subdir": "linux-64",
+      "sha256": "8f8593ea3f3bb38661a1a67b96478815d4fe0b8a7958f014b80dd14e29187587",
+      "md5": "bc0b730361c5dba0f15bdc2797e0f94d",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libdrm-2.4.124-h5eee18b_0.conda"
+    },
+    {
+      "name": "libegl",
+      "version": "1.7.0",
+      "build": "h5eee18b_2",
+      "subdir": "linux-64",
+      "sha256": "9196ce73810d14f1d8e966941151eb2a452da2e910a1b44ef276c3c24324ddc2",
+      "md5": "0eadce0a2d6fb311004306f75266b0d3",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libegl-1.7.0-h5eee18b_2.conda"
+    },
+    {
+      "name": "libexpat",
+      "version": "2.8.1",
+      "build": "h7354ed3_0",
+      "subdir": "linux-64",
+      "sha256": "57a21ae2dba96d6418a06c0631d36ba16d290840bed8fade3b5feeb527cfc3d2",
+      "md5": "b9cac11f36e352a3c78662310d88ee91",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libexpat-2.8.1-h7354ed3_0.conda"
+    },
+    {
+      "name": "libffi",
+      "version": "3.4.8",
+      "build": "hc5d346e_2",
+      "subdir": "linux-64",
+      "sha256": "e3fbc1100922e09b9e472ae1e92d0b83438e559f4817a55da34288890e56a087",
+      "md5": "f87fb1388f53485d805e355356566519",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libffi-3.4.8-hc5d346e_2.conda"
+    },
+    {
+      "name": "libflac",
+      "version": "1.5.0",
+      "build": "hb705b29_1",
+      "subdir": "linux-64",
+      "sha256": "a358c1effa699a5928838205fbfb3efef809187fcbc7104fd83b6d95922ed9b8",
+      "md5": "79447d12160d0b199738f3464a3d9dec",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libflac-1.5.0-hb705b29_1.conda"
+    },
+    {
+      "name": "libgcc",
+      "version": "15.2.0",
+      "build": "h69a1729_8",
+      "subdir": "linux-64",
+      "sha256": "10fbca6e0cc0da1018f82f3c92e3841e734e704dbfee5df88ae652a49d8b402f",
+      "md5": "44a53b93cf0953bde4b0f4e610cef1c3",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libgcc-15.2.0-h69a1729_8.conda"
+    },
+    {
+      "name": "libgcc-ng",
+      "version": "15.2.0",
+      "build": "h166f726_8",
+      "subdir": "linux-64",
+      "sha256": "3b4b734309a58b3ded42e01aecfbb91b029ad22d768a4c9f0f4f0006a3172203",
+      "md5": "b3f01816cd1e046648fff257be7b0248",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libgcc-ng-15.2.0-h166f726_8.conda"
+    },
+    {
+      "name": "libgettextpo",
+      "version": "0.25.1",
+      "build": "hf2ab22a_0",
+      "subdir": "linux-64",
+      "sha256": "c1585ccdee3503c2e055014197f63b99ac47a7493c612beef2162cbdd9f5528c",
+      "md5": "775a5698ec2a0aa6e2435b86418b563f",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libgettextpo-0.25.1-hf2ab22a_0.conda"
+    },
+    {
+      "name": "libgettextpo-devel",
+      "version": "0.25.1",
+      "build": "hf2ab22a_0",
+      "subdir": "linux-64",
+      "sha256": "dcf5a9cf369a65a01367967177721b943a2927fa4305c4b4d04d80764d943f8c",
+      "md5": "5766eead346251db288d5b13c3dffd6f",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libgettextpo-devel-0.25.1-hf2ab22a_0.conda"
+    },
+    {
+      "name": "libgl",
+      "version": "1.7.0",
+      "build": "h5eee18b_2",
+      "subdir": "linux-64",
+      "sha256": "7b2fe943d73e19f61805863f6c4d2b9308a5bd3876ca60ac815edbe608f99469",
+      "md5": "a24ab3a87b7dddb3dd9502b44d2c5238",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libgl-1.7.0-h5eee18b_2.conda"
+    },
+    {
+      "name": "libglib",
+      "version": "2.86.3",
+      "build": "h8b17d9a_0",
+      "subdir": "linux-64",
+      "sha256": "081bbe82ef09200d431c4e6740ec73ead45625b6d98ec7fc9e4ad54d3691b851",
+      "md5": "6d6f053817d35cefc017eb3992059af2",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libglib-2.86.3-h8b17d9a_0.conda"
+    },
+    {
+      "name": "libglvnd",
+      "version": "1.7.0",
+      "build": "h5eee18b_2",
+      "subdir": "linux-64",
+      "sha256": "5da32dd1ee10af978e6f67048b78ee80895ca46e2b40430809ee983ec99eee91",
+      "md5": "f3eba19681d6f166f02a4004a8dac7d8",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libglvnd-1.7.0-h5eee18b_2.conda"
+    },
+    {
+      "name": "libglx",
+      "version": "1.7.0",
+      "build": "h5eee18b_2",
+      "subdir": "linux-64",
+      "sha256": "b3d6bc46a1c7895cb5effe590f09d497aa02d92e3494b3db630595454ad2500f",
+      "md5": "b6abf858983a525781ca1c16d10c102f",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libglx-1.7.0-h5eee18b_2.conda"
+    },
+    {
+      "name": "libgomp",
+      "version": "15.2.0",
+      "build": "h4751f2c_8",
+      "subdir": "linux-64",
+      "sha256": "16d77d9066ea6b9ffb28e58823d47bb380e36bfd0d351272eca144ddf451e7f3",
+      "md5": "67c92d7c75a4401323201f9355f3656f",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libgomp-15.2.0-h4751f2c_8.conda"
+    },
+    {
+      "name": "libiconv",
+      "version": "1.18",
+      "build": "h75a1612_0",
+      "subdir": "linux-64",
+      "sha256": "8852881ce7522ad4b9eb45ba94cd353f6b381ffd3f9fb5d31426ce2abd8c3ab0",
+      "md5": "14e4ca2d3797abc3c78ca0ce0e3d9c17",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libiconv-1.18-h75a1612_0.conda"
+    },
+    {
+      "name": "libltdl",
+      "version": "2.6.0",
+      "build": "h47b2149_0",
+      "subdir": "linux-64",
+      "sha256": "47526f271aca29b5cf586cd4f028d316e28eaf87eb9cc2ef4c4d8837a355d93e",
+      "md5": "7e9fd74cfee7480dd948b4e1612daf4e",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libltdl-2.6.0-h47b2149_0.conda"
+    },
+    {
+      "name": "libnsl",
+      "version": "2.0.0",
+      "build": "h5eee18b_0",
+      "subdir": "linux-64",
+      "sha256": "34fbadc1e86ee37b19b98799b4f806d8be205e9c0220bdb76598f0295961812e",
+      "md5": "55e3f1b0c2a70454cdf1a5d64fb44752",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libnsl-2.0.0-h5eee18b_0.conda"
+    },
+    {
+      "name": "libogg",
+      "version": "1.3.5",
+      "build": "h27cfd23_1",
+      "subdir": "linux-64",
+      "sha256": "152640cb85a760721ffdf419bbb33d838885a855c7deb89177c9a263bcdfff6a",
+      "md5": "710ee7fdb0ddf7591a5af7ca7eb4d73d",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libogg-1.3.5-h27cfd23_1.conda"
+    },
+    {
+      "name": "libopenjpeg",
+      "version": "2.5.4",
+      "build": "hee96239_1",
+      "subdir": "linux-64",
+      "sha256": "6e5e8718f3ee5a0900a7531eef9b1a4c3201e1909cff40a4f2cada25a31795e4",
+      "md5": "9bd858f798e2a84044a47c461c107908",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libopenjpeg-2.5.4-hee96239_1.conda"
+    },
+    {
+      "name": "libopus",
+      "version": "1.6.1",
+      "build": "h9f10d21_0",
+      "subdir": "linux-64",
+      "sha256": "4aa3bdb1bf3c5ace381e3bf6650161fc4f87226103a98a91b0b5ad96c78d2398",
+      "md5": "3e212a92f00ab4ab9edf55548296f188",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libopus-1.6.1-h9f10d21_0.conda"
+    },
+    {
+      "name": "libpciaccess",
+      "version": "0.18",
+      "build": "h5eee18b_0",
+      "subdir": "linux-64",
+      "sha256": "a6ec2d37b449f2babb8e66833289305101e7677a2de7bb317eb4fd5142e93da6",
+      "md5": "3fb177eab9ddfb4e4b94f2bef551e92a",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libpciaccess-0.18-h5eee18b_0.conda"
+    },
+    {
+      "name": "libpng",
+      "version": "1.6.56",
+      "build": "h22898a0_0",
+      "subdir": "linux-64",
+      "sha256": "7867bd2bad88ec8d329644a2850887fbb996a2f5a69a46736ca96dda29a3b3b4",
+      "md5": "6706ba6e0968c5bb1759e80e0e06de38",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libpng-1.6.56-h22898a0_0.conda"
+    },
+    {
+      "name": "librsvg",
+      "version": "2.62.1",
+      "build": "h4367520_0",
+      "subdir": "linux-64",
+      "sha256": "6c0063e5c4ba22d265c914d000b84c059bbb7db1a6e7e8ab9932f3099f56e024",
+      "md5": "dfd469ef6777773000319e1239fe4913",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/librsvg-2.62.1-h4367520_0.conda"
+    },
+    {
+      "name": "libsndfile",
+      "version": "1.2.2",
+      "build": "ha54c36a_1",
+      "subdir": "linux-64",
+      "sha256": "cdd0471e639c3c88a5b3af8bfb521bb8d1c42af34bb9b4d3f87f434a3a1f97aa",
+      "md5": "a02d1d950fb5bb55db49534973e2c399",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libsndfile-1.2.2-ha54c36a_1.conda"
+    },
+    {
+      "name": "libstdcxx",
+      "version": "15.2.0",
+      "build": "h39759b7_8",
+      "subdir": "linux-64",
+      "sha256": "30b7a96c0f1f527d16ec9ec7f80404f34d4b916332cca0634111ed077d7fc870",
+      "md5": "157776d72d1eba48854127f461b729cc",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libstdcxx-15.2.0-h39759b7_8.conda"
+    },
+    {
+      "name": "libstdcxx-ng",
+      "version": "15.2.0",
+      "build": "hc03a8fd_8",
+      "subdir": "linux-64",
+      "sha256": "35c3aff92b054a79655da09d4435faefcd7b23303d225b327065db9d263766ed",
+      "md5": "1b632358fe0c3badbd77b81ac05a48c2",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libstdcxx-ng-15.2.0-hc03a8fd_8.conda"
+    },
+    {
+      "name": "libtheora",
+      "version": "1.2.0",
+      "build": "h32ad74f_1",
+      "subdir": "linux-64",
+      "sha256": "ab8a59591e4b049405a46d30f59640a32176d9850a6c900d88fb02f1a1c78415",
+      "md5": "0d5bb1727883fd3fb0d4e7bedaa8d0b0",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libtheora-1.2.0-h32ad74f_1.conda"
+    },
+    {
+      "name": "libtiff",
+      "version": "4.7.1",
+      "build": "h029b1ac_0",
+      "subdir": "linux-64",
+      "sha256": "36e2b0f160389eef58393742f2332894e5cb70a31b8a6e52fee6475710618cfd",
+      "md5": "7d759d6ff8fd3887c4da4885d7013f11",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libtiff-4.7.1-h029b1ac_0.conda"
+    },
+    {
+      "name": "libuuid",
+      "version": "1.41.5",
+      "build": "h5eee18b_0",
+      "subdir": "linux-64",
+      "sha256": "2a401aafabac51b7736cfe12d2ab205d29052640ea8183253c9d0a8e7ed0d49a",
+      "md5": "4a6a2354414c9080327274aa514e5299",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libuuid-1.41.5-h5eee18b_0.conda"
+    },
+    {
+      "name": "libva",
+      "version": "2.23.0",
+      "build": "h80f46ad_0",
+      "subdir": "linux-64",
+      "sha256": "25ebeab2a18e1f6247e9441cbed3e51d6e235f269faaa9d4513f44917c93b0d3",
+      "md5": "cfb73c732b04aa062bd95e1d0988c255",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libva-2.23.0-h80f46ad_0.conda"
+    },
+    {
+      "name": "libvorbis",
+      "version": "1.3.7",
+      "build": "h536e056_1",
+      "subdir": "linux-64",
+      "sha256": "a123a8db6db03b89b73fa64463f4a39a8467fcb0f758ec0da27e5eb6671cf815",
+      "md5": "b77fc469de0f3efec457b86c4ded8473",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libvorbis-1.3.7-h536e056_1.conda"
+    },
+    {
+      "name": "libvpl",
+      "version": "2.15.0",
+      "build": "h7354ed3_0",
+      "subdir": "linux-64",
+      "sha256": "f07aa3e7a2d7c20409caeada4d64e62a4deb47de1f6c2ef913b6ceead8349553",
+      "md5": "d5662a5b86bcfeb5bafde843b34425f9",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libvpl-2.15.0-h7354ed3_0.conda"
+    },
+    {
+      "name": "libvpx",
+      "version": "1.16.0",
+      "build": "h4b463fa_0",
+      "subdir": "linux-64",
+      "sha256": "51473ff769870de32fb152c6b01e5612e998b96864107d3b461ed6f5fc05903e",
+      "md5": "a659c59c28f0070cb0146c54fc6d975c",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libvpx-1.16.0-h4b463fa_0.conda"
+    },
+    {
+      "name": "libwebp",
+      "version": "1.6.0",
+      "build": "h089d785_0",
+      "subdir": "linux-64",
+      "sha256": "c0e151e957d138509d9c1052073c09a09849ebe7c3dfd4416b28fd74143e7220",
+      "md5": "95d421ffb8f5371efc07f5664cb21698",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libwebp-1.6.0-h089d785_0.conda"
+    },
+    {
+      "name": "libwebp-base",
+      "version": "1.6.0",
+      "build": "hb7bb969_0",
+      "subdir": "linux-64",
+      "sha256": "90883cdc14bbfef9b6857f2c37f052d777a3fb468cecad94e23111683b6d38c7",
+      "md5": "e98a67dc007d32ae5c9a21108778e0d1",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libwebp-base-1.6.0-hb7bb969_0.conda"
+    },
+    {
+      "name": "libxcb",
+      "version": "1.17.0",
+      "build": "h9b100fa_0",
+      "subdir": "linux-64",
+      "sha256": "f9cd1564fc83261ddba7496404f18143d4f8fda52e42c040005c1b1ad3e47f56",
+      "md5": "fdf0d380fa3809a301e2dbc0d5183883",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libxcb-1.17.0-h9b100fa_0.conda"
+    },
+    {
+      "name": "libxml2",
+      "version": "2.14.6",
+      "build": "hf2a51f9_1",
+      "subdir": "linux-64",
+      "sha256": "459abeddcd64df95b09e2d9d2d92bbe980ad20ef7294a36928977d94742a93ec",
+      "md5": "dffa9db432bf2a7be752498a5d4fa1ac",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libxml2-2.14.6-hf2a51f9_1.conda"
+    },
+    {
+      "name": "libzlib",
+      "version": "1.3.1",
+      "build": "h47b2149_1",
+      "subdir": "linux-64",
+      "sha256": "45de7095ec747c8d0e3e47af6f74ff9cbb208473f42b940a284e1998c248b173",
+      "md5": "7623ef4b77936f7670f6f906c6af4f3a",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/libzlib-1.3.1-h47b2149_1.conda"
+    },
+    {
+      "name": "lz4-c",
+      "version": "1.9.4",
+      "build": "h6a678d5_1",
+      "subdir": "linux-64",
+      "sha256": "cc19d62a7f2c0af8e1f0e5bf643cf34475a35d5dc82733d679e575daa7b863aa",
+      "md5": "2ee58861f2b92b868ce761abb831819d",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/lz4-c-1.9.4-h6a678d5_1.conda"
+    },
+    {
+      "name": "mpg123",
+      "version": "1.33.4",
+      "build": "h7354ed3_0",
+      "subdir": "linux-64",
+      "sha256": "5a5dc9d9b32016fc71e938f766cb27628093f84c45049235df2b4c82f41fa788",
+      "md5": "f63ae134a4188b3adff0de2a75286a06",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/mpg123-1.33.4-h7354ed3_0.conda"
+    },
+    {
+      "name": "ncurses",
+      "version": "6.5",
+      "build": "h7934f7d_0",
+      "subdir": "linux-64",
+      "sha256": "5ab33c1e90efbb3507116ae00d1f6740ec74104bb7028dc017f5f76796cee154",
+      "md5": "0abfc090299da4bb031b84c64309757b",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/ncurses-6.5-h7934f7d_0.conda"
+    },
+    {
+      "name": "openh264",
+      "version": "2.6.0",
+      "build": "ha05cbb4_1",
+      "subdir": "linux-64",
+      "sha256": "ebd7035d11cbdef25c9d9e3cfe99575a064f119448d2ade29d61a5dea994f960",
+      "md5": "aed92fa3b90f791fc79c2db9fb1cd519",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/openh264-2.6.0-ha05cbb4_1.conda"
+    },
+    {
+      "name": "openjpeg",
+      "version": "2.5.4",
+      "build": "h4e0627c_1",
+      "subdir": "linux-64",
+      "sha256": "d05519791a3220a40d3a98332dcb9ea564947646ec7649641376ac9cc5e7036e",
+      "md5": "8b55a0132c0973ab9d4bdb12459562e5",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/openjpeg-2.5.4-h4e0627c_1.conda"
+    },
+    {
+      "name": "openssl",
+      "version": "3.5.6",
+      "build": "h1b28b03_0",
+      "subdir": "linux-64",
+      "sha256": "2ab27b5fe0a8d348262386d36a17c50bb688dc83a8443fe39ef561ea5fc09a7d",
+      "md5": "5341b8a62a122529fc2083c6ed4174f6",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/openssl-3.5.6-h1b28b03_0.conda"
+    },
+    {
+      "name": "packaging",
+      "version": "26.0",
+      "build": "py310h06a4308_0",
+      "subdir": "linux-64",
+      "sha256": "b4dbda8b969f3186b06b3aff8bba04261c6be20d5ce80a78b0fd4924115749b7",
+      "md5": "6b2b3b3da01e7f9b21e3f073cb7ff350",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/packaging-26.0-py310h06a4308_0.conda"
+    },
+    {
+      "name": "pango",
+      "version": "1.56.4",
+      "build": "h026457f_0",
+      "subdir": "linux-64",
+      "sha256": "cd1e52428e7a59ba8936b8040258f5a521948b84085222d7e9e68a25f9b90955",
+      "md5": "1fcf9bbaf1bbe8f3cae2c5c16557aab0",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/pango-1.56.4-h026457f_0.conda"
+    },
+    {
+      "name": "pcre2",
+      "version": "10.46",
+      "build": "hf426167_0",
+      "subdir": "linux-64",
+      "sha256": "c817569288774a61a8081a9e3aa13de5b24f2fd7c971618c7593c4f1764ad0f8",
+      "md5": "49c2031dcebd085e49c3aff84479e314",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/pcre2-10.46-hf426167_0.conda"
+    },
+    {
+      "name": "pip",
+      "version": "26.1.1",
+      "build": "pyhc872135_1",
+      "subdir": "noarch",
+      "sha256": "8f7683045e014f7e819b9959cdc3ad9aa6ad3a60ef4e8130e6a458744ec700ab",
+      "md5": "6b81e4154564f502d0524da09d19fc2f",
+      "url": "https://repo.anaconda.com/pkgs/main/noarch/pip-26.1.1-pyhc872135_1.conda"
+    },
+    {
+      "name": "pixman",
+      "version": "0.46.4",
+      "build": "h7934f7d_0",
+      "subdir": "linux-64",
+      "sha256": "5f5ecc14752e64691c0c95381dbd253bf018026eb742e9b304cd630769983860",
+      "md5": "29bd118201b0e870691383553c2baf14",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/pixman-0.46.4-h7934f7d_0.conda"
+    },
+    {
+      "name": "pthread-stubs",
+      "version": "0.3",
+      "build": "h0ce48e5_1",
+      "subdir": "linux-64",
+      "sha256": "119c5ad43fb92b2f14a25c53276072ee77ff6b40c72e6617b523b9de0eb0822a",
+      "md5": "973a642312d2a28927aaf5b477c67250",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/pthread-stubs-0.3-h0ce48e5_1.conda"
+    },
+    {
+      "name": "pulseaudio",
+      "version": "17.0",
+      "build": "h7354ed3_1",
+      "subdir": "linux-64",
+      "sha256": "e304e1e669cae5f2a2a0ffb89013c7d0fda9c952f10ca4f7957b8a795c68d711",
+      "md5": "bd6aee00b633265eda22420144d1142b",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/pulseaudio-17.0-h7354ed3_1.conda"
+    },
+    {
+      "name": "pulseaudio-client",
+      "version": "17.0",
+      "build": "hec24eaf_1",
+      "subdir": "linux-64",
+      "sha256": "63b4dbcb73e63370ed509d96a6d3e8fe0a0b6bc25893ef167c9af1071a71c0f1",
+      "md5": "4eef71bab2e129a3e49e4e5b5af647f5",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/pulseaudio-client-17.0-hec24eaf_1.conda"
+    },
+    {
+      "name": "pulseaudio-daemon",
+      "version": "17.0",
+      "build": "h68d7d8d_1",
+      "subdir": "linux-64",
+      "sha256": "b80ec0ddfb980dc69acfa120caee9261fef984714f3945cefe1c953ae4836c50",
+      "md5": "628c5d995144e24c6d89d60bfa6c33ca",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/pulseaudio-daemon-17.0-h68d7d8d_1.conda"
+    },
+    {
+      "name": "python",
+      "version": "3.10.20",
+      "build": "h741d88c_0",
+      "subdir": "linux-64",
+      "sha256": "1dcee71dc5cd23b1dfa47c10f7fcd1962b51428a24279f04303852cf10c2a2de",
+      "md5": "f563f9b7d8cd22edc6205ef5be67e057",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/python-3.10.20-h741d88c_0.conda"
+    },
+    {
+      "name": "readline",
+      "version": "8.3",
+      "build": "hc2a1206_0",
+      "subdir": "linux-64",
+      "sha256": "0a438fa74f2776bde137017d6c18214b5da65b557f6a59f877fa4e091582f789",
+      "md5": "8578e006d4ef5cb98a6cda232b3490f6",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/readline-8.3-hc2a1206_0.conda"
+    },
+    {
+      "name": "shaderc",
+      "version": "2025.5",
+      "build": "hf5cb0ee_1",
+      "subdir": "linux-64",
+      "sha256": "e17e1f136c78919c27679bb9b8596467cb4644743bc85dc85ff9a03ddf9bd240",
+      "md5": "f6e70feb7456baff0547c9ee1d9af215",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/shaderc-2025.5-hf5cb0ee_1.conda"
+    },
+    {
+      "name": "soxr",
+      "version": "0.1.3",
+      "build": "h6d1b9b4_1",
+      "subdir": "linux-64",
+      "sha256": "3faefe616c9232b9eebf4d5bbc1b7e34c349018e9637f30f224ecd119a0b0593",
+      "md5": "7618db47e19d7e77f4b6ad17694c1b96",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/soxr-0.1.3-h6d1b9b4_1.conda"
+    },
+    {
+      "name": "spirv-tools",
+      "version": "2026.1",
+      "build": "h24d9097_0",
+      "subdir": "linux-64",
+      "sha256": "15232d91af83cf4571ff8d55cf15e90417366585b28682cb64b3ac37e7f9e37b",
+      "md5": "d009c4090b09032f43b0452f1d522440",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/spirv-tools-2026.1-h24d9097_0.conda"
+    },
+    {
+      "name": "sqlite",
+      "version": "3.51.2",
+      "build": "h3e8d24a_0",
+      "subdir": "linux-64",
+      "sha256": "af5dcb4809daf5ab309df062dbdb5df46575743775da9bf1939dae6f61ca36b4",
+      "md5": "c7b847a43363d2d77724b9ea04881088",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/sqlite-3.51.2-h3e8d24a_0.conda"
+    },
+    {
+      "name": "svt-av1",
+      "version": "3.1.2",
+      "build": "h7354ed3_0",
+      "subdir": "linux-64",
+      "sha256": "a6fce739d4fca0351827ad8a448507d2bdf07ab1b5dc42b6d24d9ae4bc664650",
+      "md5": "59fa309920c8849dd16a122bf01240de",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/svt-av1-3.1.2-h7354ed3_0.conda"
+    },
+    {
+      "name": "tesseract",
+      "version": "5.2.0",
+      "build": "hc7272f1_5",
+      "subdir": "linux-64",
+      "sha256": "cba6ecb86a78f6d0fb63e5cbf2424a36c54fd90c5f24e5830390a087a1f20367",
+      "md5": "67868a291bbb9927ef7bea078b07d3c0",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/tesseract-5.2.0-hc7272f1_5.conda"
+    },
+    {
+      "name": "tk",
+      "version": "8.6.15",
+      "build": "h54e0aa7_0",
+      "subdir": "linux-64",
+      "sha256": "a3bcd301ddd0bdb2f52f9bd3274fabe3c33d43ed61e58ee657efeac01b4be157",
+      "md5": "1fa91e0c4fc9c9435eda3f1a25a676fd",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/tk-8.6.15-h54e0aa7_0.conda"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026b",
+      "build": "he532380_0",
+      "subdir": "noarch",
+      "sha256": "88f1c183adaf24df340d03ef5df510447973b0e80641ab1538e2d66db689c34b",
+      "md5": "805dd0dbe5ecde428f3c6c1afb6d94e2",
+      "url": "https://repo.anaconda.com/pkgs/main/noarch/tzdata-2026b-he532380_0.conda"
+    },
+    {
+      "name": "wayland",
+      "version": "1.24.0",
+      "build": "hdac8c69_0",
+      "subdir": "linux-64",
+      "sha256": "19f31bed92584ca354bbf0ab79512b48c6afc639253c3bf029b82c104c179c23",
+      "md5": "66d1382c147be8c4592522c4e17f3b3f",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/wayland-1.24.0-hdac8c69_0.conda"
+    },
+    {
+      "name": "wayland-protocols",
+      "version": "1.47",
+      "build": "h51f6af0_0",
+      "subdir": "linux-64",
+      "sha256": "3f7f88acaa2c021ff77b594185620cad995e6c2f817852f28439dc9635f94511",
+      "md5": "4e874fb101a4218bd85f588df83d6510",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/wayland-protocols-1.47-h51f6af0_0.conda"
+    },
+    {
+      "name": "wheel",
+      "version": "0.46.3",
+      "build": "py310h06a4308_0",
+      "subdir": "linux-64",
+      "sha256": "a0c5617c4786eafbc0673fd9af656b68c6083e186a58730f56ac19dbb3b623c4",
+      "md5": "5097ab51ca79b233026197da6d873dbf",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/wheel-0.46.3-py310h06a4308_0.conda"
+    },
+    {
+      "name": "xorg-libice",
+      "version": "1.1.2",
+      "build": "h9b100fa_0",
+      "subdir": "linux-64",
+      "sha256": "e83e369e26f364615e54e09559c2e21a5942e5123fa06f99a2f521e22c72350e",
+      "md5": "7a684ffa744044240b3061ad28531930",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/xorg-libice-1.1.2-h9b100fa_0.conda"
+    },
+    {
+      "name": "xorg-libsm",
+      "version": "1.2.6",
+      "build": "h9b100fa_0",
+      "subdir": "linux-64",
+      "sha256": "6758861c2da82b77bc8b7bc3abe804450a3aa2c7380ab2d78cf22f733f9a523c",
+      "md5": "a1bf3d2a2c2e8d073f6e7524263a2dcb",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/xorg-libsm-1.2.6-h9b100fa_0.conda"
+    },
+    {
+      "name": "xorg-libx11",
+      "version": "1.8.12",
+      "build": "h9b100fa_1",
+      "subdir": "linux-64",
+      "sha256": "e9e6228687c03d1c1318f6d7434e6c54f1a5e821def15d4926a5ce4c0a01a17e",
+      "md5": "6298b27afae6f49f03765b2a03df2fcb",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/xorg-libx11-1.8.12-h9b100fa_1.conda"
+    },
+    {
+      "name": "xorg-libxau",
+      "version": "1.0.12",
+      "build": "h9b100fa_0",
+      "subdir": "linux-64",
+      "sha256": "68acf87da69a0237d5083798a9cc9b89d2887a84a5323aa740006b53cd5159ef",
+      "md5": "a8005a9f6eb903e113cd5363e8a11459",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/xorg-libxau-1.0.12-h9b100fa_0.conda"
+    },
+    {
+      "name": "xorg-libxdmcp",
+      "version": "1.1.5",
+      "build": "h9b100fa_0",
+      "subdir": "linux-64",
+      "sha256": "459c8497d1c22b020404b481fa12011abeb27d8eefde37dd4ac9f5a443fd5ac7",
+      "md5": "c284a09ddfba81d9c4e740110f09ea06",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/xorg-libxdmcp-1.1.5-h9b100fa_0.conda"
+    },
+    {
+      "name": "xorg-libxext",
+      "version": "1.3.6",
+      "build": "h9b100fa_0",
+      "subdir": "linux-64",
+      "sha256": "3752508e5432138309facb103965554bf785152e48882dbd881513badd0ed2b8",
+      "md5": "d810521a7b4a177fb3d1152cf84a778d",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/xorg-libxext-1.3.6-h9b100fa_0.conda"
+    },
+    {
+      "name": "xorg-libxfixes",
+      "version": "6.0.1",
+      "build": "h9b100fa_0",
+      "subdir": "linux-64",
+      "sha256": "14f7006aa1b384374b361e5b05d3b06e311c2ca64d735b0b36b951471e4f0343",
+      "md5": "fa64eda9f118bbea3cd862ec85b0e630",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/xorg-libxfixes-6.0.1-h9b100fa_0.conda"
+    },
+    {
+      "name": "xorg-libxi",
+      "version": "1.8.2",
+      "build": "h9b100fa_0",
+      "subdir": "linux-64",
+      "sha256": "adfa19cbef8257e5a515080897bb67a736a868ce44b2e644a5272cbbc09d8911",
+      "md5": "c7962d91b34aac3bd38e5e24ff31d255",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/xorg-libxi-1.8.2-h9b100fa_0.conda"
+    },
+    {
+      "name": "xorg-libxrender",
+      "version": "0.9.12",
+      "build": "h9b100fa_0",
+      "subdir": "linux-64",
+      "sha256": "f1b44031166029b616f370ccc1a7ce3f1c015baa53a5faeecbd78c98f028d13f",
+      "md5": "0556e5009c0a289293cffc9ad001809c",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/xorg-libxrender-0.9.12-h9b100fa_0.conda"
+    },
+    {
+      "name": "xorg-libxtst",
+      "version": "1.2.5",
+      "build": "h9b100fa_3",
+      "subdir": "linux-64",
+      "sha256": "879de7151023403fb35bf467fa25aaa028b96357d90f1c23cf64bde58e966afe",
+      "md5": "1eebd355b989b0be01fef6b6a2e527a1",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/xorg-libxtst-1.2.5-h9b100fa_3.conda"
+    },
+    {
+      "name": "xorg-xorgproto",
+      "version": "2024.1",
+      "build": "h5eee18b_1",
+      "subdir": "linux-64",
+      "sha256": "aa6d3ab9be5b43d3e8ac0c7e23f2a83c3959f8f30ec758e2fcae91f87a9b23b4",
+      "md5": "412a0d97a7a51d23326e57226189da92",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/xorg-xorgproto-2024.1-h5eee18b_1.conda"
+    },
+    {
+      "name": "xz",
+      "version": "5.8.2",
+      "build": "h448239c_0",
+      "subdir": "linux-64",
+      "sha256": "6394c59cbb6ff035f3a5e4d599a32214cb304b362299fd40be39d7ed20bef9d1",
+      "md5": "3cf8f0b9f45cd775a7ee57ede84f827f",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/xz-5.8.2-h448239c_0.conda"
+    },
+    {
+      "name": "zlib",
+      "version": "1.3.1",
+      "build": "h47b2149_1",
+      "subdir": "linux-64",
+      "sha256": "a31e7df4e55a0040e533095c09275a9d58747fb19e5cf9825820af20d4d55c02",
+      "md5": "b987e8069100421df3350e8662d6a96a",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/zlib-1.3.1-h47b2149_1.conda"
+    },
+    {
+      "name": "zstd",
+      "version": "1.5.7",
+      "build": "h11fc155_0",
+      "subdir": "linux-64",
+      "sha256": "5d1b1c5041b80b47d2ff06c0ebda0c334f53f521efac824fc79a139cfd9fc4f5",
+      "md5": "93b0e546434bfb874aeefd6bb6cf40bb",
+      "url": "https://repo.anaconda.com/pkgs/main/linux-64/zstd-1.5.7-h11fc155_0.conda"
+    }
+  ],
+  "constraints": [
+    "Create new environment inside target_root; do not reuse destination existing environments.",
+    "All install/cache/tmp/log/output paths must be inside target_root.",
+    "Environment directory itself is excluded from transfer; pinned packages must be installed and local patches applied.",
+    "SAM2 editable source is missing locally; do not substitute an arbitrary latest version.",
+    "No secrets or authentication tokens are included.",
+    "Environment rebuilding does not run training or download datasets/models. Use the separate models command for pinned official pretrained resources."
+  ],
+  "validation_status": "Pins and installation origins recorded; local patch hashes rechecked. Target environment has not been installed or validated; source settings have not been rewritten for target paths/hardware.",
+  "updated_at_kst": "2026-10-02T17:15:04.853360+09:00",
+  "target_environment_relative_directory": "Isaac-GR00T/.venv",
+  "target_python_runtime_relative_directory": "runtimes/python310"
+}

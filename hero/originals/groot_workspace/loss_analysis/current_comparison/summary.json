@@ -1,0 +1,45 @@
+{
+  "moving_average_window": 50,
+  "runs": [
+    {
+      "name": "low_table",
+      "path": "/root/groot_workspace/checkpoints/Groot-n17-dispose_general_waste_low_table_1_groot",
+      "state_file_count": 5,
+      "point_count": 6000,
+      "first_step": 10,
+      "last_step": 60000,
+      "first_loss": 1.5122,
+      "latest_loss": 0.0076,
+      "minimum_loss": 0.0056,
+      "minimum_loss_step": 58870,
+      "recent_mean_loss": 0.007668,
+      "recent_median_loss": 0.0075,
+      "recent_smoothed_loss": 0.007667999999999989,
+      "overall_improvement_percent": 99.22205516225445,
+      "loss_p95": 0.061905000000000016,
+      "latest_learning_rate": 3.7727328523752215e-05,
+      "maximum_grad_norm": 2.7455027103424072,
+      "non_finite_points": 0
+    },
+    {
+      "name": "general_waste",
+      "path": "/root/groot_workspace/checkpoints/Groot-n17-dispose_general_waste_1",
+      "state_file_count": 1,
+      "point_count": 9000,
+      "first_step": 10,
+      "last_step": 90000,
+      "first_loss": 1.5965,
+      "latest_loss": 0.0044,
+      "minimum_loss": 0.0026,
+      "minimum_loss_step": 88830,
+      "recent_mean_loss": 0.003914,
+      "recent_median_loss": 0.00375,
+      "recent_smoothed_loss": 0.003913999999999889,
+      "overall_improvement_percent": 99.6117864567629,
+      "loss_p95": 0.0519,
+      "latest_learning_rate": 2.7096748215986013e-06,
+      "maximum_grad_norm": 2.5992724895477295,
+      "non_finite_points": 0
+    }
+  ]
+}

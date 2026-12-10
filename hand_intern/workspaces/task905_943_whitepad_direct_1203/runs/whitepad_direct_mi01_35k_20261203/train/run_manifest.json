@@ -1,0 +1,53 @@
+{
+  "run": "whitepad_direct_mi01_35k_20261203",
+  "created_at_kst": "2026-12-03T14:23:00.821266+09:00",
+  "archive": {
+    "repo_id": "Dongkkka/Task905-943-GR00T-WhitePad-Direct-AdaLN-MI01-35k-20261203",
+    "visibility": "public",
+    "validation_and_latest_steps": 5000,
+    "milestone_steps": 10000,
+    "final_step": 35000,
+    "cleanup": "Remove local checkpoint only after remote file size and SHA-256 verification"
+  },
+  "training": {
+    "source_commit": "a58fb48d005d0a8a35d652a88f1d25239db66dc2",
+    "base_model": "nvidia/GR00T-N1.7-3B",
+    "base_revision": "2fc962b973bccdd5d8ce4f67cc63b264d6886495",
+    "pad_only_vlm_overlay_sha256": "ac67b2d60f9584191f029e06175e65986970051a36307dfe0598ffb1613f657a",
+    "tasks": [
+      905,
+      943
+    ],
+    "train_episodes": 156,
+    "validation_episodes": 18,
+    "rgb": "cam_left_head, 256x256, no letterbox",
+    "attention_grounding": {
+      "llm_layer_index": 15,
+      "mlp_dims": [
+        2,
+        256,
+        1536
+      ]
+    },
+    "loss": "action FM + 0.1 TTG Huber + 0.1 latent recovery NLL",
+    "batch": 128,
+    "steps": 35000,
+    "learning_rate": 2e-05,
+    "warmup_steps": 1000
+  },
+  "sources_sha256": {
+    "gr00t/configs/model/gr00t_n1d7.py": "6731b67843f839a4cf1fb2bd0d960dc853424f8d695faebdd240f354e28add82",
+    "gr00t/model/gr00t_n1d7/gr00t_n1d7.py": "b89dbd936ba91f0eb94be31533e293f7e8989bdf086fb03824e99eb0beb8e0c5",
+    "gr00t/model/gr00t_n1d7/setup.py": "298277ddda3336a0e80de7ac2d2e023f97ec38c8eda8f3018aaf3d2549614262",
+    "gr00t/model/modules/attention_grounding.py": "a51f403e987ff97fd86876da5ca91d1d142d5c34d9e73d9772849b9859a9b156",
+    "gr00t/model/modules/dit.py": "a5f20ce97deb5fcfe29206b7b3d90cd33731dffb555bb12851485948e993e907",
+    "gr00t/model/modules/qwen3_backbone.py": "782e08685e79772ab11412556ad8bd7f17c1608ecdd414face6b83f910256a4a",
+    "scripts/masked_sequence/action.py": "278f2f11ccc37efb1e7de2a07aa9458a5ba682a2f6db93879db3348652b66b4f",
+    "scripts/masked_sequence/archive_index.py": "b1ca95cb74c49a10d35d042c5f7f62a3db7d12ca351475108d0a7da04f95345a",
+    "scripts/masked_sequence/attention.py": "b6f86df3dab0b0692df7cc195354f528c38475d7b96043ccd6619f55051c0f07",
+    "scripts/masked_sequence/local_retention.py": "e74c7e0846c5fa964d15e84f5e9afc9d7fb6a5cbaa78372e9a5381c24d803da1",
+    "scripts/train_task905_ttg.py": "67ad31c11cb61bab342b44b3e4e3fcd26ea85d1cd606ca0cbeb9fb4a57ca34b2",
+    "scripts/ttg_env.sh": "245b07f349b6f6ddb9229b1f2d17e222ad922412e17aff5193fe872d28938746"
+  },
+  "launcher_sha256": "4ba57a1083457b95af9af1c040513429309ddfb952d636b2f91b6f7d418a44e6"
+}

@@ -1,0 +1,1 @@
+{"steps": 8, "throughput_valid": true, "note": "Eight finite optimizer steps completed. Corrected processor validator to read processor_kwargs nesting; complete saved bundle validated."}

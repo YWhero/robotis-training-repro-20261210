@@ -1,0 +1,15 @@
+HTTP/2 200 
+date: Thu, 15 Oct 2026 01:45:22 GMT
+content-type: application/json; charset=utf-8
+content-length: 2030
+access-control-allow-origin: *
+cache-control: no-store
+content-disposition: attachment; filename="Task_000784_Place_PaperTowelRoll_On_Holder_KJM_lerobot_download_manifest.json"
+access-control-allow-headers: content-type
+access-control-allow-methods: GET, OPTIONS
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2F%2BjfnProwhe89Ehhc7ypELpAqtDSp6xdhBLsGKXsI1HYmfUhsEieWICj3DpZUoNYOo5gGrjrLH73m0i%2Fo5Nu27Hg8PpdGQmkuxZ6VUzWc5USNj9uvHSdkzxioJFefqzCiVLa4cSnEYwz23hpZZD4Bowkt4MRr78YKvIShmnopoJexaHXtWvJrAA4QQ%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a4ab24d3c9462907-HKG
+alt-svc: h3=":443"; ma=86400
+

@@ -1,0 +1,10 @@
+{
+  "phase": "interrupted",
+  "completed": false,
+  "last_logged_step": 138850,
+  "last_verified_checkpoint_step": 120000,
+  "best_step": 10000,
+  "reason": "KeyboardInterrupt",
+  "checkpoint_cleanup_receipt": "checkpoint_cleanup_20261130.json",
+  "remote_revision": "3cb82ec5695e1b7849e86687a1dd6445ec029039"
+}

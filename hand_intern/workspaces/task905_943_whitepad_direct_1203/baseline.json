@@ -1,0 +1,43 @@
+{
+  "purpose": "Reference inputs and previous run settings for the next Task 905/943 training setup",
+  "vlm": {
+    "weights": "inputs/whitepad_vlm.safetensors",
+    "metadata": "inputs/whitepad_vlm_metadata.json",
+    "sha256": "2680af55116bdcb578c00f009c6ce107d5e2b3f0f63c74126e06e868b1e51218",
+    "instructions_by_task": {
+      "905": "Use the right hand to pick up a white sanitary pad from the box and hold it.",
+      "943": "Use the left hand to pick up a white sanitary pad from the box and hold it."
+    }
+  },
+  "raw_data": {
+    "905": "inputs/task905_raw",
+    "943": "inputs/task943_raw"
+  },
+  "action_data": {
+    "masked_sequence_work": "inputs",
+    "train": {
+      "path": "inputs/data/train",
+      "episodes": 156,
+      "frames": 70217
+    },
+    "validation": {
+      "path": "inputs/data/validation",
+      "episodes": 18,
+      "frames": 7643
+    }
+  },
+  "previous_run": {
+    "launcher": "../../../Isaac-GR00T-robotis/scripts/train_whitepad_latent_mi01_35k.sh",
+    "launch_manifest": "reference/previous_run/launch_manifest.json",
+    "effective_config": "reference/previous_run/train/experiment_cfg/config.yaml",
+    "source_snapshot": "reference/previous_run/source_snapshot.tar.gz",
+    "model_initialization": "fresh original action weights; same frozen whitepad KL1000 VLM; not resume",
+    "loss": "action FM + 0.1 TTG Huber + 0.1 latent recovery NLL"
+  },
+  "runtime_reference": {
+    "trainer": "../../../Isaac-GR00T-robotis/scripts/masked_sequence/action.py",
+    "python": "../../../Isaac-GR00T/.venv/bin/python",
+    "ttg_support_root": "../../../Isaac-GR00T-robotis/outputs/visionkl_ttg_20261125/runtime_support"
+  },
+  "future_runs": "runs"
+}

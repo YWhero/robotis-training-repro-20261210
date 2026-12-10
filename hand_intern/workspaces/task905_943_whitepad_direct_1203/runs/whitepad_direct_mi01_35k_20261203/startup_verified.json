@@ -1,0 +1,29 @@
+{
+  "verified_at_kst": "2026-12-03T14:24:47.895316+09:00",
+  "tmux": "whitepad-direct-mi01-35k-1203",
+  "startup_step": 20,
+  "first_logged_loss": 1.59,
+  "gradients": {
+    "step": 3,
+    "ttg_": 0.7869403958320618,
+    "tactile_encoder": 1.8850654669222422e-05,
+    "action_head.model": 0.57370525598526,
+    "mode_encoder": 0.006537572015076876,
+    "mode_recovery": 0.021519068628549576,
+    "grounding_encoder": 0.07985132187604904
+  },
+  "frozen_vlm": true,
+  "wandb": {
+    "id": "whitepad-direct-mi01-35k-20261203",
+    "url": "https://wandb.ai/donggunkim-kyung-hee-university/sh5-latent-flow-matching/runs/whitepad-direct-mi01-35k-20261203"
+  },
+  "archive": {
+    "repo_id": "Dongkkka/Task905-943-GR00T-WhitePad-Direct-AdaLN-MI01-35k-20261203",
+    "visibility": "public",
+    "validation_and_latest_steps": 5000,
+    "milestone_steps": 10000,
+    "final_step": 35000,
+    "cleanup": "Remove local checkpoint only after remote file size and SHA-256 verification"
+  },
+  "first_upload_completed": false
+}

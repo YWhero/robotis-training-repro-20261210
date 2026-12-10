@@ -1,0 +1,19 @@
+{
+  "default_task": "task001072",
+  "tasks": [
+    {
+      "id": "task001072",
+      "label": "Task 1072 · 왼손으로 땅콩 봉지 집기",
+      "dataset": "data/Task_001072_BGF_left_hand_peanut_SH5_head_tactile_lerobot_v21",
+      "labels": [],
+      "cameras": [
+        {
+          "key": "head",
+          "camera": "cam_left_head",
+          "label": "왼쪽 헤드캠",
+          "port": 8821
+        }
+      ]
+    }
+  ]
+}

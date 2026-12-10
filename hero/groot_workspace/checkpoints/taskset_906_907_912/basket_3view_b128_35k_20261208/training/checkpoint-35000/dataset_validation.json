@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "sources": [
+    "906",
+    "907",
+    "912"
+  ],
+  "train_episodes": 268,
+  "validation_episodes": 30,
+  "duplicates_removed": 0,
+  "train_safe_windows": 42962,
+  "validation_safe_windows": 4846,
+  "representative_frames_decoded": 54
+}

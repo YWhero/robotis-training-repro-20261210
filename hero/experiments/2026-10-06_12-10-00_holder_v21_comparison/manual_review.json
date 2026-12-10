@@ -1,0 +1,9 @@
+{
+  "rejected_tip_detections": [
+    {"dataset": "730_732_733", "episode": 212, "reason": "Connected-component heuristic selected the holder base, not the spindle tip."},
+    {"dataset": "730_732_733", "episode": 275, "reason": "Connected-component heuristic selected the holder base, not the spindle tip."},
+    {"dataset": "730_732_733", "episode": 276, "reason": "Connected-component heuristic selected the holder base, not the spindle tip."},
+    {"dataset": "730_732_733", "episode": 280, "reason": "Connected-component heuristic selected the holder base, not the spindle tip."}
+  ],
+  "review": "Representative task starts and x/y extreme samples were visually inspected. This is sparse manual validation of analysis proxies, not a calibrated annotation set. All initial images remain available for review."
+}

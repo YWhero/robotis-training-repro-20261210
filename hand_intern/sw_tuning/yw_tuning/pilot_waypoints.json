@@ -1,0 +1,55 @@
+{
+  "scope": "pilot",
+  "coordinate_space": "normalized_input_frame",
+  "notes": "Approximate grasp-gap positions from visually reviewed head-camera frames with stationary box landmarks. Closure phase estimates use the video and working-hand command/tactile traces. Pilot coverage only, without calibrated fingertips.",
+  "episodes": [
+    {
+      "task": 905, "episode": 0, "samples": [
+        {
+          "start": 95, "stop": 360, "stride": 3, "static_head_view_reviewed": true,
+          "events": {
+            "approach": {"frame": 165, "x": 0.77, "y": 0.57},
+            "close": {"frame": 222, "x": 0.70, "y": 0.66},
+            "lift": {"frame": 300, "x": 0.69, "y": 0.55}
+          }
+        }
+      ]
+    },
+    {
+      "task": 943, "episode": 0, "samples": [
+        {
+          "start": 225, "stop": 435, "stride": 3, "static_head_view_reviewed": true,
+          "events": {
+            "approach": {"frame": 300, "x": 0.22, "y": 0.49},
+            "close": {"frame": 336, "x": 0.24, "y": 0.63},
+            "lift": {"frame": 390, "x": 0.24, "y": 0.48}
+          }
+        }
+      ]
+    },
+    {
+      "task": 905, "episode": 1, "samples": [
+        {
+          "start": 135, "stop": 425, "stride": 3, "static_head_view_reviewed": true,
+          "events": {
+            "approach": {"frame": 210, "x": 0.73, "y": 0.62},
+            "close": {"frame": 269, "x": 0.69, "y": 0.66},
+            "lift": {"frame": 350, "x": 0.69, "y": 0.56}
+          }
+        }
+      ]
+    },
+    {
+      "task": 943, "episode": 4, "samples": [
+        {
+          "start": 245, "stop": 508, "stride": 3, "static_head_view_reviewed": true,
+          "events": {
+            "approach": {"frame": 325, "x": 0.25, "y": 0.52},
+            "close": {"frame": 373, "x": 0.25, "y": 0.64},
+            "lift": {"frame": 445, "x": 0.24, "y": 0.52}
+          }
+        }
+      ]
+    }
+  ]
+}

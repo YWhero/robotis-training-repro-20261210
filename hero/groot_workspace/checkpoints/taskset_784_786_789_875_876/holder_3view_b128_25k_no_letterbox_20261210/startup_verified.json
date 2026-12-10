@@ -1,0 +1,16 @@
+{
+  "verified_at": "2026-12-10T10:13:38.830564+09:00",
+  "step": 30,
+  "effective_batch": 128,
+  "wandb": "https://wandb.ai/youngwoong95-hanyang-university/hero-groot-paper-towel/runs/62baf9751d5b",
+  "letter_box_transform": false,
+  "max_steps": 25000,
+  "peak_reserved_GiB": 54.34765625,
+  "restored_base_asset": {
+    "repo": "nvidia/Cosmos-Reason2-2B",
+    "revision": "9ce19a195e423419c349abfc86fd07178b230561",
+    "file": "model.safetensors",
+    "bytes": 4877470304,
+    "sha256": "fa5a6e6ef4fce40216b185cc48a3b24d31637ac3e2ba69c107ed1f389c1e6ede"
+  }
+}

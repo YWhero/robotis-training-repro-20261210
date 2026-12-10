@@ -1,0 +1,21 @@
+{
+  "raw_episode_counts": {
+    "784": 100,
+    "789": 100,
+    "790": 98,
+    "808": 101,
+    "809": 99
+  },
+  "raw_episodes": 498,
+  "original_video_streams_audited": 1988,
+  "task809_length_mismatched_episodes": 77,
+  "short_video_streams": 144,
+  "max_missing_frames": 65,
+  "selected_episodes": 419,
+  "train_episodes": 377,
+  "validation_episodes": 42,
+  "selected_video_streams": 1676,
+  "quality_action": "Task809 raw episodes20-98 quarantined. Task8090-19 and all other four sources retained. No guessed remapping or tail trimming. Source files preserved.",
+  "language": "native language.sub_task; three contiguous spans per episode; 12-frame boundary anticipation retained",
+  "left_arm_decision": "Omit left state and left action because user fixes left pose; measured within-source maximum left-arm-joint ptp0.0004434rad. Three cameras retained."
+}

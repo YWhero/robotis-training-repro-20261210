@@ -1,0 +1,6 @@
+{
+  "dataset": "Task_000932_Refilling_Dispenser_PTW_lerobot",
+  "archive_bytes": 917870115,
+  "archive_sha256": "647efd591859007e6af2cab50a374d133c567870a96dffd0a65875e71b957632",
+  "method": "HTTP byte-range ZIP reads; only metadata extracted"
+}

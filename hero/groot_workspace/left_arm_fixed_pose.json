@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "description": "Canonical fixed left-arm pose shared by the filtered Tasks 726-729 dataset and the current Tasks 730/732/733 dataset.",
+  "source_dataset": "/root/groot_workspace/datasets/groot_paper_towel_roll_726_729/after_filter/Task_Place_PaperTowelRoll_On_Holder_726_729_merge_lerobot_right_arm_filtered",
+  "joint_names": [
+    "arm_l_joint1",
+    "arm_l_joint2",
+    "arm_l_joint3",
+    "arm_l_joint4",
+    "arm_l_joint5",
+    "arm_l_joint6",
+    "arm_l_joint7",
+    "gripper_l_joint1"
+  ],
+  "positions": [
+    -0.6273861527442932,
+    0.5307453870773315,
+    -0.6734175682067871,
+    -0.7148230671882629,
+    1.3759567737579346,
+    1.2678231000900269,
+    -1.5642493963241577,
+    0.0
+  ],
+  "units": {
+    "arm_l_joint1_to_arm_l_joint7": "radians",
+    "gripper_l_joint1": "dataset_native_joint_position"
+  },
+  "training_contract": {
+    "left_arm_state_is_model_input": true,
+    "left_wrist_camera_is_model_input": true,
+    "left_arm_is_model_action_target": false,
+    "model_action_output": "arm_right"
+  },
+  "inference_contract": {
+    "command_left_pose_every_control_tick": true,
+    "note": "The GR00T policy returns only arm_right. The robot-side controller must hold this left-arm pose independently."
+  }
+}

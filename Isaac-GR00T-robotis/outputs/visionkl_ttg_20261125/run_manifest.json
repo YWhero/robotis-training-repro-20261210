@@ -1,0 +1,61 @@
+{
+  "created_at_kst": "2026-11-25T21:07:52.754846+09:00",
+  "run_type": "frozen_visionkl1000_action_ttg",
+  "single_stage": true,
+  "base_action_model": "nvidia/GR00T-N1.7-3B",
+  "base_action_revision": "2fc962b973bccdd5d8ce4f67cc63b264d6886495",
+  "optimizer_start": "fresh",
+  "vlm_source": {
+    "repo_id": "RobotisSW/Task905-943-GR00T-VisionKL-Tactile",
+    "revision": "cef0653dbca86b05997cfb9f76e4f9308eb1425c",
+    "path_in_repo": "task905_943_vision_kl/checkpoint-1000",
+    "export_sha256": "2c41b2d644f57c3b07026d79658c63b6697c4254ac1748c234b4d3f89e2e6684",
+    "exact_tensor_count": 493
+  },
+  "vlm_frozen": true,
+  "trainable": [
+    "action_head",
+    "ttg_token",
+    "ttg_decoder",
+    "finger_mlp"
+  ],
+  "max_steps": 200000,
+  "batch_size": 128,
+  "gradient_accumulation": 1,
+  "learning_rate": 2e-05,
+  "warmup_steps": 1000,
+  "action_horizon": 40,
+  "action_dimensions": 54,
+  "action_representation": "absolute",
+  "tactile_shape": [
+    2,
+    5,
+    9
+  ],
+  "tactile_embedding_dim": 32,
+  "ttg_target": "episode_length - 1 - frame_index",
+  "ttg_loss": {
+    "type": "smooth_l1",
+    "scale": 1000,
+    "beta": 0.1,
+    "weight": 0.1
+  },
+  "save_steps": 20000,
+  "save_policy": "Every20000 and final plus improving composite-best at evaluations every2000; verified upload then local removal; remote periodic checkpoints plus one best",
+  "save_only_model": false,
+  "expected_production_checkpoints": 10,
+  "tasks": [
+    "000905",
+    "000943"
+  ],
+  "train_episodes": 156,
+  "validation_episodes": 18,
+  "validation_caveat": "Action-held-out episodes were included in earlier VLM vision tuning; validation is not fully unseen end to end.",
+  "source_archive_sha256": "06be9bf883cfb3ee238f74195e60208ebfaa17317c8b58c0e82a963e8891d91c",
+  "evaluation_steps": 2000,
+  "best_checkpoint_count": 1,
+  "best_criterion": "min held-out mean(action flow MSE + 0.1 * normalized TTG SmoothL1)",
+  "resume_from_step": 20000,
+  "sampling_resume_note": "Native sharded dataset resets sampling seed at resumed global_step; optimizer/scheduler/RNG restored, sample order is not bitwise-continuous.",
+  "optimizer_resume_order": "Match original post-base tactile/TTG module attachment; validate moment shapes and persist parameter names"
+}

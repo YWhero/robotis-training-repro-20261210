@@ -1,0 +1,443 @@
+[
+  {
+    "episode": 9,
+    "frame": 0,
+    "bbox_xyxy": [
+      779.898,
+      371.977,
+      886.521,
+      548.176
+    ],
+    "source": "keyframe",
+    "candidates": [
+      {
+        "index": 0,
+        "predicted_iou_score": 0.8806519508361816,
+        "mask_pixels": 13332,
+        "bbox_pixels": 19224,
+        "mask_to_bbox_area": 0.6935081148564295,
+        "outside_bbox_fraction": 0.07223222322232223,
+        "temporal_mask_iou": null
+      },
+      {
+        "index": 1,
+        "predicted_iou_score": 0.9111682176589966,
+        "mask_pixels": 10965,
+        "bbox_pixels": 19224,
+        "mask_to_bbox_area": 0.5703807740324595,
+        "outside_bbox_fraction": 0.0,
+        "temporal_mask_iou": null
+      },
+      {
+        "index": 2,
+        "predicted_iou_score": 0.9466485977172852,
+        "mask_pixels": 11881,
+        "bbox_pixels": 19224,
+        "mask_to_bbox_area": 0.6180295464003329,
+        "outside_bbox_fraction": 0.00042083999663328003,
+        "temporal_mask_iou": null
+      }
+    ],
+    "union": {
+      "predicted_iou_score": 0.9466485977172852,
+      "mask_pixels": 13373,
+      "bbox_pixels": 19224,
+      "mask_to_bbox_area": 0.6956408655846859,
+      "outside_bbox_fraction": 0.07201076796530323,
+      "temporal_mask_iou": null
+    },
+    "output": "/root/grootn1.7_tune/artifacts/sam2_multimask_candidates_same_episodes/ep000009_f000000.jpg"
+  },
+  {
+    "episode": 9,
+    "frame": 77,
+    "bbox_xyxy": [
+      743.948,
+      419.56,
+      1026.324,
+      712.506
+    ],
+    "source": "keyframe",
+    "candidates": [
+      {
+        "index": 0,
+        "predicted_iou_score": 0.8697996735572815,
+        "mask_pixels": 41689,
+        "bbox_pixels": 83496,
+        "mask_to_bbox_area": 0.49929337932356044,
+        "outside_bbox_fraction": 0.009091127155844467,
+        "temporal_mask_iou": null
+      },
+      {
+        "index": 1,
+        "predicted_iou_score": 0.8409592509269714,
+        "mask_pixels": 27462,
+        "bbox_pixels": 83496,
+        "mask_to_bbox_area": 0.3289019833285427,
+        "outside_bbox_fraction": 0.01361881873133785,
+        "temporal_mask_iou": null
+      },
+      {
+        "index": 2,
+        "predicted_iou_score": 0.9193528890609741,
+        "mask_pixels": 35590,
+        "bbox_pixels": 83496,
+        "mask_to_bbox_area": 0.42624796397432213,
+        "outside_bbox_fraction": 0.009974711997752178,
+        "temporal_mask_iou": null
+      }
+    ],
+    "union": {
+      "predicted_iou_score": 0.9193528890609741,
+      "mask_pixels": 41699,
+      "bbox_pixels": 83496,
+      "mask_to_bbox_area": 0.4994131455399061,
+      "outside_bbox_fraction": 0.009184872538909806,
+      "temporal_mask_iou": null
+    },
+    "output": "/root/grootn1.7_tune/artifacts/sam2_multimask_candidates_same_episodes/ep000009_f000077.jpg"
+  },
+  {
+    "episode": 9,
+    "frame": 91,
+    "bbox_xyxy": [
+      816.016,
+      425.686,
+      1092.859,
+      716.839
+    ],
+    "source": "keyframe",
+    "candidates": [
+      {
+        "index": 0,
+        "predicted_iou_score": 0.908012866973877,
+        "mask_pixels": 45352,
+        "bbox_pixels": 80884,
+        "mask_to_bbox_area": 0.5607042183868256,
+        "outside_bbox_fraction": 0.011532016228611748,
+        "temporal_mask_iou": null
+      },
+      {
+        "index": 1,
+        "predicted_iou_score": 0.8643614649772644,
+        "mask_pixels": 33191,
+        "bbox_pixels": 80884,
+        "mask_to_bbox_area": 0.4103530982641808,
+        "outside_bbox_fraction": 0.009611039137115484,
+        "temporal_mask_iou": null
+      },
+      {
+        "index": 2,
+        "predicted_iou_score": 0.9445974230766296,
+        "mask_pixels": 38035,
+        "bbox_pixels": 80884,
+        "mask_to_bbox_area": 0.47024133326739526,
+        "outside_bbox_fraction": 0.010674378861574865,
+        "temporal_mask_iou": null
+      }
+    ],
+    "union": {
+      "predicted_iou_score": 0.9445974230766296,
+      "mask_pixels": 45352,
+      "bbox_pixels": 80884,
+      "mask_to_bbox_area": 0.5607042183868256,
+      "outside_bbox_fraction": 0.011532016228611748,
+      "temporal_mask_iou": null
+    },
+    "output": "/root/grootn1.7_tune/artifacts/sam2_multimask_candidates_same_episodes/ep000009_f000091.jpg"
+  },
+  {
+    "episode": 76,
+    "frame": 0,
+    "bbox_xyxy": [
+      708.607,
+      389.929,
+      789.001,
+      537.907
+    ],
+    "source": "keyframe",
+    "candidates": [
+      {
+        "index": 0,
+        "predicted_iou_score": 0.950388491153717,
+        "mask_pixels": 8777,
+        "bbox_pixels": 12218,
+        "mask_to_bbox_area": 0.7183663447372729,
+        "outside_bbox_fraction": 0.0003418024381907258,
+        "temporal_mask_iou": null
+      },
+      {
+        "index": 1,
+        "predicted_iou_score": 0.9555153846740723,
+        "mask_pixels": 8144,
+        "bbox_pixels": 12218,
+        "mask_to_bbox_area": 0.6665575380586021,
+        "outside_bbox_fraction": 0.0,
+        "temporal_mask_iou": null
+      },
+      {
+        "index": 2,
+        "predicted_iou_score": 0.9612515568733215,
+        "mask_pixels": 8425,
+        "bbox_pixels": 12218,
+        "mask_to_bbox_area": 0.6895563922082174,
+        "outside_bbox_fraction": 0.0,
+        "temporal_mask_iou": null
+      }
+    ],
+    "union": {
+      "predicted_iou_score": 0.9612515568733215,
+      "mask_pixels": 8777,
+      "bbox_pixels": 12218,
+      "mask_to_bbox_area": 0.7183663447372729,
+      "outside_bbox_fraction": 0.0003418024381907258,
+      "temporal_mask_iou": null
+    },
+    "output": "/root/grootn1.7_tune/artifacts/sam2_multimask_candidates_same_episodes/ep000076_f000000.jpg"
+  },
+  {
+    "episode": 76,
+    "frame": 64,
+    "bbox_xyxy": [
+      706.654,
+      355.66,
+      1276.119,
+      716.774
+    ],
+    "source": "keyframe",
+    "candidates": [
+      {
+        "index": 0,
+        "predicted_iou_score": 0.8982855081558228,
+        "mask_pixels": 110714,
+        "bbox_pixels": 206702,
+        "mask_to_bbox_area": 0.535621329256611,
+        "outside_bbox_fraction": 0.01709810864028036,
+        "temporal_mask_iou": null
+      },
+      {
+        "index": 1,
+        "predicted_iou_score": 0.8707594275474548,
+        "mask_pixels": 61240,
+        "bbox_pixels": 206702,
+        "mask_to_bbox_area": 0.29627192770268307,
+        "outside_bbox_fraction": 0.00034291312867406926,
+        "temporal_mask_iou": null
+      },
+      {
+        "index": 2,
+        "predicted_iou_score": 0.9278637170791626,
+        "mask_pixels": 94778,
+        "bbox_pixels": 206702,
+        "mask_to_bbox_area": 0.4585248328511577,
+        "outside_bbox_fraction": 0.016944860621663255,
+        "temporal_mask_iou": null
+      }
+    ],
+    "union": {
+      "predicted_iou_score": 0.9278637170791626,
+      "mask_pixels": 110714,
+      "bbox_pixels": 206702,
+      "mask_to_bbox_area": 0.535621329256611,
+      "outside_bbox_fraction": 0.01709810864028036,
+      "temporal_mask_iou": null
+    },
+    "output": "/root/grootn1.7_tune/artifacts/sam2_multimask_candidates_same_episodes/ep000076_f000064.jpg"
+  },
+  {
+    "episode": 76,
+    "frame": 81,
+    "bbox_xyxy": [
+      838.501,
+      393.261,
+      1276.618,
+      716.07
+    ],
+    "source": "keyframe",
+    "candidates": [
+      {
+        "index": 0,
+        "predicted_iou_score": 0.9263155460357666,
+        "mask_pixels": 83596,
+        "bbox_pixels": 142236,
+        "mask_to_bbox_area": 0.5877274389043562,
+        "outside_bbox_fraction": 0.014869132494377721,
+        "temporal_mask_iou": null
+      },
+      {
+        "index": 1,
+        "predicted_iou_score": 0.840368926525116,
+        "mask_pixels": 58955,
+        "bbox_pixels": 142236,
+        "mask_to_bbox_area": 0.41448719030343933,
+        "outside_bbox_fraction": 0.0025951997286065643,
+        "temporal_mask_iou": null
+      },
+      {
+        "index": 2,
+        "predicted_iou_score": 0.9275086522102356,
+        "mask_pixels": 74619,
+        "bbox_pixels": 142236,
+        "mask_to_bbox_area": 0.5246140217666414,
+        "outside_bbox_fraction": 0.014848765059837307,
+        "temporal_mask_iou": null
+      }
+    ],
+    "union": {
+      "predicted_iou_score": 0.9275086522102356,
+      "mask_pixels": 83596,
+      "bbox_pixels": 142236,
+      "mask_to_bbox_area": 0.5877274389043562,
+      "outside_bbox_fraction": 0.014869132494377721,
+      "temporal_mask_iou": null
+    },
+    "output": "/root/grootn1.7_tune/artifacts/sam2_multimask_candidates_same_episodes/ep000076_f000081.jpg"
+  },
+  {
+    "episode": 86,
+    "frame": 0,
+    "bbox_xyxy": [
+      718.744,
+      247.531,
+      811.956,
+      438.16
+    ],
+    "source": "keyframe",
+    "candidates": [
+      {
+        "index": 0,
+        "predicted_iou_score": 0.9586886167526245,
+        "mask_pixels": 11118,
+        "bbox_pixels": 18048,
+        "mask_to_bbox_area": 0.6160239361702128,
+        "outside_bbox_fraction": 0.0,
+        "temporal_mask_iou": null
+      },
+      {
+        "index": 1,
+        "predicted_iou_score": 0.9613410234451294,
+        "mask_pixels": 10592,
+        "bbox_pixels": 18048,
+        "mask_to_bbox_area": 0.5868794326241135,
+        "outside_bbox_fraction": 0.0,
+        "temporal_mask_iou": null
+      },
+      {
+        "index": 2,
+        "predicted_iou_score": 0.9691541790962219,
+        "mask_pixels": 10809,
+        "bbox_pixels": 18048,
+        "mask_to_bbox_area": 0.5989029255319149,
+        "outside_bbox_fraction": 0.0,
+        "temporal_mask_iou": null
+      }
+    ],
+    "union": {
+      "predicted_iou_score": 0.9691541790962219,
+      "mask_pixels": 11118,
+      "bbox_pixels": 18048,
+      "mask_to_bbox_area": 0.6160239361702128,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": null
+    },
+    "output": "/root/grootn1.7_tune/artifacts/sam2_multimask_candidates_same_episodes/ep000086_f000000.jpg"
+  },
+  {
+    "episode": 86,
+    "frame": 78,
+    "bbox_xyxy": [
+      700.075,
+      249.944,
+      1245.511,
+      716.204
+    ],
+    "source": "keyframe",
+    "candidates": [
+      {
+        "index": 0,
+        "predicted_iou_score": 0.9103422164916992,
+        "mask_pixels": 94378,
+        "bbox_pixels": 255528,
+        "mask_to_bbox_area": 0.3693450424219655,
+        "outside_bbox_fraction": 0.006039543113861281,
+        "temporal_mask_iou": null
+      },
+      {
+        "index": 1,
+        "predicted_iou_score": 0.9228373169898987,
+        "mask_pixels": 72847,
+        "bbox_pixels": 255528,
+        "mask_to_bbox_area": 0.2850842177765255,
+        "outside_bbox_fraction": 0.001002100292393647,
+        "temporal_mask_iou": null
+      },
+      {
+        "index": 2,
+        "predicted_iou_score": 0.9588561058044434,
+        "mask_pixels": 89754,
+        "bbox_pixels": 255528,
+        "mask_to_bbox_area": 0.3512491781722551,
+        "outside_bbox_fraction": 0.006328408761726497,
+        "temporal_mask_iou": null
+      }
+    ],
+    "union": {
+      "predicted_iou_score": 0.9588561058044434,
+      "mask_pixels": 94431,
+      "bbox_pixels": 255528,
+      "mask_to_bbox_area": 0.36955245609091764,
+      "outside_bbox_fraction": 0.006067922610159799,
+      "temporal_mask_iou": null
+    },
+    "output": "/root/grootn1.7_tune/artifacts/sam2_multimask_candidates_same_episodes/ep000086_f000078.jpg"
+  },
+  {
+    "episode": 86,
+    "frame": 192,
+    "bbox_xyxy": [
+      79.661,
+      395.685,
+      508.917,
+      716.348
+    ],
+    "source": "keyframe",
+    "candidates": [
+      {
+        "index": 0,
+        "predicted_iou_score": 0.8936492800712585,
+        "mask_pixels": 59206,
+        "bbox_pixels": 138460,
+        "mask_to_bbox_area": 0.4276036400404449,
+        "outside_bbox_fraction": 0.01454244502246394,
+        "temporal_mask_iou": null
+      },
+      {
+        "index": 1,
+        "predicted_iou_score": 0.8780770301818848,
+        "mask_pixels": 23201,
+        "bbox_pixels": 138460,
+        "mask_to_bbox_area": 0.16756463960710674,
+        "outside_bbox_fraction": 0.03284341192189992,
+        "temporal_mask_iou": null
+      },
+      {
+        "index": 2,
+        "predicted_iou_score": 0.9450327754020691,
+        "mask_pixels": 53777,
+        "bbox_pixels": 138460,
+        "mask_to_bbox_area": 0.3883937599306659,
+        "outside_bbox_fraction": 0.014002268627852055,
+        "temporal_mask_iou": null
+      }
+    ],
+    "union": {
+      "predicted_iou_score": 0.9450327754020691,
+      "mask_pixels": 59206,
+      "bbox_pixels": 138460,
+      "mask_to_bbox_area": 0.4276036400404449,
+      "outside_bbox_fraction": 0.01454244502246394,
+      "temporal_mask_iou": null
+    },
+    "output": "/root/grootn1.7_tune/artifacts/sam2_multimask_candidates_same_episodes/ep000086_f000192.jpg"
+  }
+]

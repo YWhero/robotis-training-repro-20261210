@@ -1,0 +1,10 @@
+{
+  "step": 2,
+  "complete": true,
+  "weight_tensors": 1043,
+  "validation_loss": 1.536261624760098,
+  "repo_id": "RobotisSW/Task905-943-GR00T-VisionKL-TTG-20261125",
+  "revision": "df93f1f9da99d7b8a4b422201019660d09eb242e",
+  "path_in_repo": "preflight/checkpoint-2",
+  "local_removed": true
+}

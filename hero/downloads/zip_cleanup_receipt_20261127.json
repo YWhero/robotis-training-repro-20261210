@@ -1,0 +1,39 @@
+{
+  "deleted_at_utc": "2026-11-27T01:16:55.934183+00:00",
+  "authorization": "User explicitly listed these seven ZIP archives for deletion",
+  "files": [
+    {
+      "path": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/downloads/datasets/Task_Place_PaperTowelRoll_On_Holder_726_729_merge_lerobot.zip",
+      "bytes": 4110530637
+    },
+    {
+      "path": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/downloads/datasets/Task_Place_PaperTowelRoll_On_Holder_Merged_730_732_733_lerobot.zip",
+      "bytes": 3096608175
+    },
+    {
+      "path": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/downloads/taskset_784_809/784_dataset.zip",
+      "bytes": 741026572
+    },
+    {
+      "path": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/downloads/taskset_784_809/789_dataset.zip",
+      "bytes": 851672346
+    },
+    {
+      "path": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/downloads/taskset_784_809/790_dataset.zip",
+      "bytes": 776512232
+    },
+    {
+      "path": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/downloads/taskset_784_809/808_dataset.zip",
+      "bytes": 3771045645
+    },
+    {
+      "path": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/downloads/taskset_784_809/809_dataset.zip",
+      "bytes": 719089547
+    }
+  ],
+  "logical_bytes": 14066485154,
+  "available_bytes_before": 115075145728,
+  "available_bytes_after": 129141669888,
+  "deletions_verified": true,
+  "measured_freed_bytes": 14066524160
+}

@@ -1,0 +1,118 @@
+[
+  {
+    "dataset": "726_729",
+    "split": "train",
+    "episodes": 287,
+    "frames": 61486,
+    "decoded_camera_frames": 6,
+    "decoded_shapes": {
+      "cam_left_head": [
+        2,
+        720,
+        1280,
+        3
+      ],
+      "cam_left_wrist": [
+        2,
+        640,
+        480,
+        3
+      ],
+      "cam_right_wrist": [
+        2,
+        640,
+        480,
+        3
+      ]
+    },
+    "instruction": "1. Align the paper towel roll hole with the holder spindle and insert the roll.  2. Open the right gripper and wait for the roll to slide down and settle on the holder.  3. Retreat the right arm safely away from the holder and the fixed left arm.",
+    "checks": "passed"
+  },
+  {
+    "dataset": "726_729",
+    "split": "validation",
+    "episodes": 97,
+    "frames": 19863,
+    "decoded_camera_frames": 6,
+    "decoded_shapes": {
+      "cam_left_head": [
+        2,
+        720,
+        1280,
+        3
+      ],
+      "cam_left_wrist": [
+        2,
+        640,
+        480,
+        3
+      ],
+      "cam_right_wrist": [
+        2,
+        640,
+        480,
+        3
+      ]
+    },
+    "instruction": "1. Align the paper towel roll hole with the holder spindle and insert the roll.  2. Open the right gripper and wait for the roll to slide down and settle on the holder.  3. Retreat the right arm safely away from the holder and the fixed left arm.",
+    "checks": "passed"
+  },
+  {
+    "dataset": "730_732_733",
+    "split": "train",
+    "episodes": 221,
+    "frames": 42162,
+    "decoded_camera_frames": 6,
+    "decoded_shapes": {
+      "cam_left_head": [
+        2,
+        720,
+        1280,
+        3
+      ],
+      "cam_left_wrist": [
+        2,
+        640,
+        480,
+        3
+      ],
+      "cam_right_wrist": [
+        2,
+        640,
+        480,
+        3
+      ]
+    },
+    "instruction": "Align the paper towel roll hole with the holder spindle and position it approximately 3\u20135 cm above the spindle without making contact. Open the right gripper and allow the roll to fall naturally onto the spindle and settle on the holder. Retreat the right arm safely away from the holder and the fixed left arm.",
+    "checks": "passed"
+  },
+  {
+    "dataset": "730_732_733",
+    "split": "validation",
+    "episodes": 102,
+    "frames": 17672,
+    "decoded_camera_frames": 6,
+    "decoded_shapes": {
+      "cam_left_head": [
+        2,
+        720,
+        1280,
+        3
+      ],
+      "cam_left_wrist": [
+        2,
+        640,
+        480,
+        3
+      ],
+      "cam_right_wrist": [
+        2,
+        640,
+        480,
+        3
+      ]
+    },
+    "instruction": "Align the paper towel roll hole with the holder spindle and position it approximately 3\u20135 cm above the spindle without making contact. Open the right gripper and allow the roll to fall naturally onto the spindle and settle on the holder. Retreat the right arm safely away from the holder and the fixed left arm.",
+    "checks": "passed"
+  }
+]

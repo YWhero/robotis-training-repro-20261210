@@ -1,0 +1,50 @@
+{
+  "README.md": {
+    "size": 1546,
+    "sha256": "7df52be4c536f16904ef81aef28f7d768c94899fd2ca181f0376a54709fac2ef"
+  },
+  "config.json": {
+    "size": 2624,
+    "sha256": "cf4fcedf1de5a098e8319380d37883d56e2f4a7595b1c00f73f06cbe12f36a8b"
+  },
+  "embodiment_id.json": {
+    "size": 2226,
+    "sha256": "c8af3d61fe9ca5508c4a5b9e8be6ad4d0d1eb2c68cec76620ea089b894a3ee22"
+  },
+  "exit.json": {
+    "size": 16,
+    "sha256": "124fd50cb6d223cdd18fedc166d00af7254199b6e6dedf9be82f71db87af6d01"
+  },
+  "input_receipt.json": {
+    "size": 2357,
+    "sha256": "9cb03259f8f3e416a8a8c9b246a9baf33178a74dfa8708fdf40f504f0e211a9d"
+  },
+  "launch_plan.json": {
+    "size": 2107,
+    "sha256": "d2439e8185a33187c14256cd9bf5fa9aa29e303c51678e83723a580fe8220123"
+  },
+  "processor_config.json": {
+    "size": 26974,
+    "sha256": "77bb3681b2da6e075b6da27d03a57a72b2fd9cdeb33affc74e9879bdda2fe196"
+  },
+  "source_comparison.json": {
+    "size": 2764,
+    "sha256": "9e4e2fc32339571d06167138b9ca4537174b34a0d4830dcf7fae5b1d520ae639"
+  },
+  "source_snapshot.tar.gz": {
+    "size": 55052,
+    "sha256": "e7d97ac10a075cda52f92f6a0395bf62a754ba26f14db177a591cd8cf804099c"
+  },
+  "statistics.json": {
+    "size": 4313583,
+    "sha256": "50b7474a92de2ff6d0faf75b6bac4b09fb253298eccd6dda1e4b44a36a369535"
+  },
+  "vlm.safetensors": {
+    "size": 6094066080,
+    "sha256": "2680af55116bdcb578c00f009c6ce107d5e2b3f0f63c74126e06e868b1e51218"
+  },
+  "vlm_metadata.json": {
+    "size": 35627,
+    "sha256": "b2ea012b97b0d8e66c698235362d8b56f861d9d6413d8f13b3a66e5b9585c63d"
+  }
+}

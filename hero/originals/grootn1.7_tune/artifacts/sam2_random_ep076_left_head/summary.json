@@ -1,0 +1,4221 @@
+{
+  "dataset": "/root/groot_workspace/datasets/Task_000462_dispose_all_waste_Intern_lerobot",
+  "video": "/root/groot_workspace/datasets/Task_000462_dispose_all_waste_Intern_lerobot/videos/chunk-000/observation.images.rgb.cam_left_head/episode_000076.mp4",
+  "label_member": "labels/chunk-000/episode_000076/sub_task_00_plastic_bottle_keyframe_linear_000000_000246/cam_left_head.json",
+  "model": "facebook/sam2.1-hiera-tiny",
+  "device": "cpu",
+  "frames": 247,
+  "fps": 15.0,
+  "method": "independent per-frame SAM2.1 box prompt; best of three masks by predicted IoU",
+  "output_video": "/root/grootn1.7_tune/artifacts/sam2_random_ep076_left_head/sam2_bbox_ep000076_cam_left_head.mp4",
+  "mask_npz": "/root/grootn1.7_tune/artifacts/sam2_random_ep076_left_head/sam2_masks_ep000076_cam_left_head.npz",
+  "contact_sheet": "/root/grootn1.7_tune/artifacts/sam2_random_ep076_left_head/contact_sheet.jpg",
+  "elapsed_seconds": 274.52754831314087,
+  "means": {
+    "predicted_iou_score": 0.8544377632031919,
+    "mask_to_bbox_area": 0.45102548510799667,
+    "outside_bbox_fraction": 0.024366653527263187,
+    "temporal_mask_iou": 0.8322951983367426
+  },
+  "records": [
+    {
+      "frame": 0,
+      "bbox_xyxy": [
+        708.607,
+        389.929,
+        789.001,
+        537.907
+      ],
+      "source": "keyframe",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9612515568733215,
+      "mask_pixels": 8425,
+      "bbox_pixels": 12218,
+      "mask_to_bbox_area": 0.6895563922082174,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": null
+    },
+    {
+      "frame": 1,
+      "bbox_xyxy": [
+        708.6,
+        389.93,
+        788.992,
+        537.906
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9621373414993286,
+      "mask_pixels": 8427,
+      "bbox_pixels": 12069,
+      "mask_to_bbox_area": 0.6982351478995774,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.9976292081555239
+    },
+    {
+      "frame": 2,
+      "bbox_xyxy": [
+        708.593,
+        389.931,
+        788.984,
+        537.905
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9617727398872375,
+      "mask_pixels": 8427,
+      "bbox_pixels": 12069,
+      "mask_to_bbox_area": 0.6982351478995774,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.9995254478585834
+    },
+    {
+      "frame": 3,
+      "bbox_xyxy": [
+        708.586,
+        389.932,
+        788.975,
+        537.905
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9608331918716431,
+      "mask_pixels": 8431,
+      "bbox_pixels": 12069,
+      "mask_to_bbox_area": 0.69856657552407,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.99952556043174
+    },
+    {
+      "frame": 4,
+      "bbox_xyxy": [
+        708.579,
+        389.933,
+        788.966,
+        537.904
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.961433470249176,
+      "mask_pixels": 8427,
+      "bbox_pixels": 12069,
+      "mask_to_bbox_area": 0.6982351478995774,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.9992884250474383
+    },
+    {
+      "frame": 5,
+      "bbox_xyxy": [
+        708.572,
+        389.934,
+        788.957,
+        537.903
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9618346095085144,
+      "mask_pixels": 8424,
+      "bbox_pixels": 12069,
+      "mask_to_bbox_area": 0.697986577181208,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.999406739439962
+    },
+    {
+      "frame": 6,
+      "bbox_xyxy": [
+        708.565,
+        389.935,
+        788.949,
+        537.902
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9602407217025757,
+      "mask_pixels": 8428,
+      "bbox_pixels": 12069,
+      "mask_to_bbox_area": 0.6983180048057006,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.9992881717878752
+    },
+    {
+      "frame": 7,
+      "bbox_xyxy": [
+        708.558,
+        389.936,
+        788.94,
+        537.901
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9603022336959839,
+      "mask_pixels": 8428,
+      "bbox_pixels": 12069,
+      "mask_to_bbox_area": 0.6983180048057006,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.9990512333965844
+    },
+    {
+      "frame": 8,
+      "bbox_xyxy": [
+        708.551,
+        389.937,
+        788.931,
+        537.901
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9602460861206055,
+      "mask_pixels": 8428,
+      "bbox_pixels": 12069,
+      "mask_to_bbox_area": 0.6983180048057006,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 1.0
+    },
+    {
+      "frame": 9,
+      "bbox_xyxy": [
+        708.544,
+        389.938,
+        788.923,
+        537.9
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.960813045501709,
+      "mask_pixels": 8427,
+      "bbox_pixels": 12069,
+      "mask_to_bbox_area": 0.6982351478995774,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.9996440858939376
+    },
+    {
+      "frame": 10,
+      "bbox_xyxy": [
+        708.537,
+        389.939,
+        788.914,
+        537.899
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9604411125183105,
+      "mask_pixels": 8429,
+      "bbox_pixels": 12069,
+      "mask_to_bbox_area": 0.6984008617118237,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.9995255041518387
+    },
+    {
+      "frame": 11,
+      "bbox_xyxy": [
+        708.53,
+        389.94,
+        788.905,
+        537.898
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.960448682308197,
+      "mask_pixels": 8430,
+      "bbox_pixels": 12069,
+      "mask_to_bbox_area": 0.6984837186179468,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.9998813760379597
+    },
+    {
+      "frame": 12,
+      "bbox_xyxy": [
+        708.523,
+        389.941,
+        788.896,
+        537.898
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9603063464164734,
+      "mask_pixels": 8430,
+      "bbox_pixels": 12069,
+      "mask_to_bbox_area": 0.6984837186179468,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.99976278021587
+    },
+    {
+      "frame": 13,
+      "bbox_xyxy": [
+        708.516,
+        389.942,
+        788.888,
+        537.897
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9605016112327576,
+      "mask_pixels": 8435,
+      "bbox_pixels": 12069,
+      "mask_to_bbox_area": 0.6988980031485624,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.9989332701197108
+    },
+    {
+      "frame": 14,
+      "bbox_xyxy": [
+        708.509,
+        389.943,
+        788.879,
+        537.896
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9606727361679077,
+      "mask_pixels": 8437,
+      "bbox_pixels": 12069,
+      "mask_to_bbox_area": 0.6990637169608087,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.9997629489154913
+    },
+    {
+      "frame": 15,
+      "bbox_xyxy": [
+        708.502,
+        389.944,
+        788.87,
+        537.895
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9605051279067993,
+      "mask_pixels": 8438,
+      "bbox_pixels": 12069,
+      "mask_to_bbox_area": 0.6991465738669318,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.9991707143703352
+    },
+    {
+      "frame": 16,
+      "bbox_xyxy": [
+        708.495,
+        389.945,
+        788.861,
+        537.895
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9605129361152649,
+      "mask_pixels": 8442,
+      "bbox_pixels": 12069,
+      "mask_to_bbox_area": 0.6994780014914244,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.9995261786306563
+    },
+    {
+      "frame": 17,
+      "bbox_xyxy": [
+        708.489,
+        389.946,
+        788.853,
+        537.894
+      ],
+      "source": "keyframe",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9604899287223816,
+      "mask_pixels": 8440,
+      "bbox_pixels": 12069,
+      "mask_to_bbox_area": 0.6993122876791781,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.9997630893153281
+    },
+    {
+      "frame": 18,
+      "bbox_xyxy": [
+        708.449,
+        389.216,
+        799.22,
+        541.7
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9605844020843506,
+      "mask_pixels": 8483,
+      "bbox_pixels": 14076,
+      "mask_to_bbox_area": 0.6026570048309179,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.9949310385476836
+    },
+    {
+      "frame": 19,
+      "bbox_xyxy": [
+        708.41,
+        388.487,
+        809.587,
+        545.506
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9595691561698914,
+      "mask_pixels": 8534,
+      "bbox_pixels": 16116,
+      "mask_to_bbox_area": 0.5295358649789029,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.9940239043824701
+    },
+    {
+      "frame": 20,
+      "bbox_xyxy": [
+        708.371,
+        387.757,
+        819.955,
+        549.312
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9577321410179138,
+      "mask_pixels": 8618,
+      "bbox_pixels": 18256,
+      "mask_to_bbox_area": 0.4720639789658195,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.990252958923184
+    },
+    {
+      "frame": 21,
+      "bbox_xyxy": [
+        708.332,
+        387.028,
+        830.322,
+        553.118
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9477132558822632,
+      "mask_pixels": 8726,
+      "bbox_pixels": 20541,
+      "mask_to_bbox_area": 0.42480891874787013,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.987623195049278
+    },
+    {
+      "frame": 22,
+      "bbox_xyxy": [
+        708.293,
+        386.298,
+        840.689,
+        556.924
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.927251935005188,
+      "mask_pixels": 8958,
+      "bbox_pixels": 22743,
+      "mask_to_bbox_area": 0.393879435430682,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.971900089206066
+    },
+    {
+      "frame": 23,
+      "bbox_xyxy": [
+        708.254,
+        385.569,
+        851.057,
+        560.73
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9143975377082825,
+      "mask_pixels": 9088,
+      "bbox_pixels": 25344,
+      "mask_to_bbox_area": 0.35858585858585856,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.9741822557707034
+    },
+    {
+      "frame": 24,
+      "bbox_xyxy": [
+        708.215,
+        384.839,
+        861.424,
+        564.536
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8936293721199036,
+      "mask_pixels": 11646,
+      "bbox_pixels": 27874,
+      "mask_to_bbox_area": 0.4178087106263902,
+      "outside_bbox_fraction": 0.0006010647432594882,
+      "temporal_mask_iou": 0.7769969146383271
+    },
+    {
+      "frame": 25,
+      "bbox_xyxy": [
+        708.176,
+        384.11,
+        871.792,
+        568.341
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9090617299079895,
+      "mask_pixels": 12817,
+      "bbox_pixels": 30340,
+      "mask_to_bbox_area": 0.4224456163480554,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.8806119311193112
+    },
+    {
+      "frame": 26,
+      "bbox_xyxy": [
+        708.137,
+        383.38,
+        882.159,
+        572.147
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9008475542068481,
+      "mask_pixels": 8862,
+      "bbox_pixels": 33250,
+      "mask_to_bbox_area": 0.26652631578947367,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.6856387528185989
+    },
+    {
+      "frame": 27,
+      "bbox_xyxy": [
+        708.098,
+        382.651,
+        892.526,
+        575.953
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.904330313205719,
+      "mask_pixels": 9163,
+      "bbox_pixels": 35890,
+      "mask_to_bbox_area": 0.2553078852047924,
+      "outside_bbox_fraction": 0.0005456728145803776,
+      "temporal_mask_iou": 0.9247197010144154
+    },
+    {
+      "frame": 28,
+      "bbox_xyxy": [
+        708.059,
+        381.921,
+        902.894,
+        579.759
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8964257836341858,
+      "mask_pixels": 9240,
+      "bbox_pixels": 38805,
+      "mask_to_bbox_area": 0.23811364514882102,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.8919502415955588
+    },
+    {
+      "frame": 29,
+      "bbox_xyxy": [
+        708.02,
+        381.192,
+        913.261,
+        583.565
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8702308535575867,
+      "mask_pixels": 9209,
+      "bbox_pixels": 41818,
+      "mask_to_bbox_area": 0.22021617485293415,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.902743399339934
+    },
+    {
+      "frame": 30,
+      "bbox_xyxy": [
+        707.981,
+        380.463,
+        923.628,
+        587.371
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.7988684177398682,
+      "mask_pixels": 9179,
+      "bbox_pixels": 45136,
+      "mask_to_bbox_area": 0.20336316908897553,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.9130253849354973
+    },
+    {
+      "frame": 31,
+      "bbox_xyxy": [
+        707.942,
+        379.733,
+        933.996,
+        591.177
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.7935069799423218,
+      "mask_pixels": 8641,
+      "bbox_pixels": 48351,
+      "mask_to_bbox_area": 0.17871398730119337,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.9239904988123515
+    },
+    {
+      "frame": 32,
+      "bbox_xyxy": [
+        707.903,
+        379.004,
+        944.363,
+        594.983
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.7351773977279663,
+      "mask_pixels": 8535,
+      "bbox_pixels": 51408,
+      "mask_to_bbox_area": 0.16602474323062558,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.9370700349610916
+    },
+    {
+      "frame": 33,
+      "bbox_xyxy": [
+        707.864,
+        378.274,
+        954.73,
+        598.789
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.6960153579711914,
+      "mask_pixels": 8992,
+      "bbox_pixels": 54808,
+      "mask_to_bbox_area": 0.16406364034447526,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.8729429365248985
+    },
+    {
+      "frame": 34,
+      "bbox_xyxy": [
+        707.825,
+        377.545,
+        965.098,
+        602.595
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.7644877433776855,
+      "mask_pixels": 32558,
+      "bbox_pixels": 58534,
+      "mask_to_bbox_area": 0.5562237332148836,
+      "outside_bbox_fraction": 0.03716444499047853,
+      "temporal_mask_iou": 0.2520717191502185
+    },
+    {
+      "frame": 35,
+      "bbox_xyxy": [
+        707.786,
+        376.815,
+        975.465,
+        606.401
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.7012946009635925,
+      "mask_pixels": 21612,
+      "bbox_pixels": 62139,
+      "mask_to_bbox_area": 0.3478008979867716,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.620546264995363
+    },
+    {
+      "frame": 36,
+      "bbox_xyxy": [
+        707.747,
+        376.086,
+        985.832,
+        610.207
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8920008540153503,
+      "mask_pixels": 35250,
+      "bbox_pixels": 65565,
+      "mask_to_bbox_area": 0.5376344086021505,
+      "outside_bbox_fraction": 0.09517730496453901,
+      "temporal_mask_iou": 0.5799827725138237
+    },
+    {
+      "frame": 37,
+      "bbox_xyxy": [
+        707.708,
+        375.356,
+        996.2,
+        614.013
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8939889669418335,
+      "mask_pixels": 28299,
+      "bbox_pixels": 69600,
+      "mask_to_bbox_area": 0.4065948275862069,
+      "outside_bbox_fraction": 0.024983214954592034,
+      "temporal_mask_iou": 0.7784898690249636
+    },
+    {
+      "frame": 38,
+      "bbox_xyxy": [
+        707.669,
+        374.627,
+        1006.567,
+        617.819
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9013309478759766,
+      "mask_pixels": 29815,
+      "bbox_pixels": 73200,
+      "mask_to_bbox_area": 0.4073087431693989,
+      "outside_bbox_fraction": 0.0003689418078148583,
+      "temporal_mask_iou": 0.8972902383284361
+    },
+    {
+      "frame": 39,
+      "bbox_xyxy": [
+        707.63,
+        373.897,
+        1016.935,
+        621.625
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9060666561126709,
+      "mask_pixels": 30708,
+      "bbox_pixels": 77190,
+      "mask_to_bbox_area": 0.39782355227361055,
+      "outside_bbox_fraction": 0.00022795362771916113,
+      "temporal_mask_iou": 0.9048563245522928
+    },
+    {
+      "frame": 40,
+      "bbox_xyxy": [
+        707.591,
+        373.168,
+        1027.302,
+        625.431
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8923860192298889,
+      "mask_pixels": 31797,
+      "bbox_pixels": 81213,
+      "mask_to_bbox_area": 0.391525987218795,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.8832479662548961
+    },
+    {
+      "frame": 41,
+      "bbox_xyxy": [
+        707.552,
+        372.438,
+        1037.669,
+        629.237
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8749909996986389,
+      "mask_pixels": 34331,
+      "bbox_pixels": 85398,
+      "mask_to_bbox_area": 0.40201175671561395,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.8574237402393124
+    },
+    {
+      "frame": 42,
+      "bbox_xyxy": [
+        707.513,
+        371.709,
+        1048.037,
+        633.043
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8772147297859192,
+      "mask_pixels": 37093,
+      "bbox_pixels": 89946,
+      "mask_to_bbox_area": 0.41239187957218776,
+      "outside_bbox_fraction": 0.010568031704095112,
+      "temporal_mask_iou": 0.873268988669744
+    },
+    {
+      "frame": 43,
+      "bbox_xyxy": [
+        707.474,
+        370.979,
+        1058.404,
+        636.849
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8882648348808289,
+      "mask_pixels": 36334,
+      "bbox_pixels": 93984,
+      "mask_to_bbox_area": 0.3865977187606401,
+      "outside_bbox_fraction": 0.0031375571090438707,
+      "temporal_mask_iou": 0.8713237168051379
+    },
+    {
+      "frame": 44,
+      "bbox_xyxy": [
+        707.435,
+        370.25,
+        1068.771,
+        640.655
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.903584361076355,
+      "mask_pixels": 37907,
+      "bbox_pixels": 98102,
+      "mask_to_bbox_area": 0.3864039469123973,
+      "outside_bbox_fraction": 0.00021104281531115625,
+      "temporal_mask_iou": 0.869626533027777
+    },
+    {
+      "frame": 45,
+      "bbox_xyxy": [
+        707.395,
+        369.52,
+        1079.139,
+        644.461
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9025363922119141,
+      "mask_pixels": 39442,
+      "bbox_pixels": 102948,
+      "mask_to_bbox_area": 0.3831254613979873,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.8897412718966065
+    },
+    {
+      "frame": 46,
+      "bbox_xyxy": [
+        707.356,
+        368.791,
+        1089.506,
+        648.267
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9156373739242554,
+      "mask_pixels": 41159,
+      "bbox_pixels": 107623,
+      "mask_to_bbox_area": 0.3824368397089841,
+      "outside_bbox_fraction": 0.0,
+      "temporal_mask_iou": 0.8737882134139254
+    },
+    {
+      "frame": 47,
+      "bbox_xyxy": [
+        707.317,
+        368.061,
+        1099.873,
+        652.073
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8941779732704163,
+      "mask_pixels": 39601,
+      "bbox_pixels": 112005,
+      "mask_to_bbox_area": 0.3535645730101335,
+      "outside_bbox_fraction": 7.57556627357895e-05,
+      "temporal_mask_iou": 0.8777028598000465
+    },
+    {
+      "frame": 48,
+      "bbox_xyxy": [
+        707.278,
+        367.332,
+        1110.241,
+        655.879
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9138891100883484,
+      "mask_pixels": 40385,
+      "bbox_pixels": 116756,
+      "mask_to_bbox_area": 0.3458922881907568,
+      "outside_bbox_fraction": 9.904667574594527e-05,
+      "temporal_mask_iou": 0.8993185002255836
+    },
+    {
+      "frame": 49,
+      "bbox_xyxy": [
+        707.239,
+        366.602,
+        1120.608,
+        659.685
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9170712232589722,
+      "mask_pixels": 40371,
+      "bbox_pixels": 121716,
+      "mask_to_bbox_area": 0.3316819481415755,
+      "outside_bbox_fraction": 0.0014119045849743629,
+      "temporal_mask_iou": 0.917693714231436
+    },
+    {
+      "frame": 50,
+      "bbox_xyxy": [
+        707.2,
+        365.873,
+        1130.976,
+        663.491
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8737547397613525,
+      "mask_pixels": 39122,
+      "bbox_pixels": 126776,
+      "mask_to_bbox_area": 0.30859153152016155,
+      "outside_bbox_fraction": 0.0031951331731506567,
+      "temporal_mask_iou": 0.8921498619442064
+    },
+    {
+      "frame": 51,
+      "bbox_xyxy": [
+        707.161,
+        365.143,
+        1141.343,
+        667.297
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8865141272544861,
+      "mask_pixels": 47553,
+      "bbox_pixels": 131805,
+      "mask_to_bbox_area": 0.36078297484920907,
+      "outside_bbox_fraction": 0.005614787710554539,
+      "temporal_mask_iou": 0.7971179763632594
+    },
+    {
+      "frame": 52,
+      "bbox_xyxy": [
+        707.122,
+        364.414,
+        1151.71,
+        671.103
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8850732445716858,
+      "mask_pixels": 49553,
+      "bbox_pixels": 137060,
+      "mask_to_bbox_area": 0.3615423901940756,
+      "outside_bbox_fraction": 0.005811958912679354,
+      "temporal_mask_iou": 0.9335736046673703
+    },
+    {
+      "frame": 53,
+      "bbox_xyxy": [
+        707.083,
+        363.684,
+        1162.078,
+        674.909
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8771694302558899,
+      "mask_pixels": 49543,
+      "bbox_pixels": 142272,
+      "mask_to_bbox_area": 0.34822733918128657,
+      "outside_bbox_fraction": 0.003713945461518277,
+      "temporal_mask_iou": 0.960666376478968
+    },
+    {
+      "frame": 54,
+      "bbox_xyxy": [
+        707.044,
+        362.955,
+        1172.445,
+        678.715
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.890735924243927,
+      "mask_pixels": 50525,
+      "bbox_pixels": 147722,
+      "mask_to_bbox_area": 0.34202759236945074,
+      "outside_bbox_fraction": 0.0029688273132112814,
+      "temporal_mask_iou": 0.9633495526604928
+    },
+    {
+      "frame": 55,
+      "bbox_xyxy": [
+        707.005,
+        362.225,
+        1182.812,
+        682.52
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9000688195228577,
+      "mask_pixels": 51797,
+      "bbox_pixels": 152796,
+      "mask_to_bbox_area": 0.33899447629519097,
+      "outside_bbox_fraction": 0.0037453906596907156,
+      "temporal_mask_iou": 0.946358258355367
+    },
+    {
+      "frame": 56,
+      "bbox_xyxy": [
+        706.966,
+        361.496,
+        1193.18,
+        686.326
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8808927536010742,
+      "mask_pixels": 56353,
+      "bbox_pixels": 159088,
+      "mask_to_bbox_area": 0.35422533440611487,
+      "outside_bbox_fraction": 0.002129434102887158,
+      "temporal_mask_iou": 0.8978678599631482
+    },
+    {
+      "frame": 57,
+      "bbox_xyxy": [
+        706.927,
+        360.766,
+        1203.547,
+        690.132
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8885505199432373,
+      "mask_pixels": 63543,
+      "bbox_pixels": 164838,
+      "mask_to_bbox_area": 0.38548756961380265,
+      "outside_bbox_fraction": 0.002942889067245802,
+      "temporal_mask_iou": 0.8534217564037162
+    },
+    {
+      "frame": 58,
+      "bbox_xyxy": [
+        706.888,
+        360.037,
+        1213.914,
+        693.938
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8935841917991638,
+      "mask_pixels": 68850,
+      "bbox_pixels": 169672,
+      "mask_to_bbox_area": 0.4057829223442878,
+      "outside_bbox_fraction": 0.0077995642701525056,
+      "temporal_mask_iou": 0.8913015528349595
+    },
+    {
+      "frame": 59,
+      "bbox_xyxy": [
+        706.849,
+        359.307,
+        1224.282,
+        697.744
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9019861221313477,
+      "mask_pixels": 71614,
+      "bbox_pixels": 175941,
+      "mask_to_bbox_area": 0.4070341762295315,
+      "outside_bbox_fraction": 0.009970117574775882,
+      "temporal_mask_iou": 0.927888112655952
+    },
+    {
+      "frame": 60,
+      "bbox_xyxy": [
+        706.81,
+        358.578,
+        1234.649,
+        701.55
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9020600318908691,
+      "mask_pixels": 78821,
+      "bbox_pixels": 181976,
+      "mask_to_bbox_area": 0.4331395348837209,
+      "outside_bbox_fraction": 0.03501604902246863,
+      "temporal_mask_iou": 0.8778085680047933
+    },
+    {
+      "frame": 61,
+      "bbox_xyxy": [
+        706.771,
+        357.848,
+        1245.017,
+        705.356
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9206904768943787,
+      "mask_pixels": 83234,
+      "bbox_pixels": 188460,
+      "mask_to_bbox_area": 0.4416534012522551,
+      "outside_bbox_fraction": 0.0462311074801163,
+      "temporal_mask_iou": 0.9299384296585644
+    },
+    {
+      "frame": 62,
+      "bbox_xyxy": [
+        706.732,
+        357.119,
+        1255.384,
+        709.162
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9353882670402527,
+      "mask_pixels": 87281,
+      "bbox_pixels": 194150,
+      "mask_to_bbox_area": 0.4495544681946948,
+      "outside_bbox_fraction": 0.04601230508358062,
+      "temporal_mask_iou": 0.9342415717591542
+    },
+    {
+      "frame": 63,
+      "bbox_xyxy": [
+        706.693,
+        356.389,
+        1265.751,
+        712.968
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9327288866043091,
+      "mask_pixels": 87085,
+      "bbox_pixels": 199920,
+      "mask_to_bbox_area": 0.4355992396958783,
+      "outside_bbox_fraction": 0.03454096572314405,
+      "temporal_mask_iou": 0.9499446438755997
+    },
+    {
+      "frame": 64,
+      "bbox_xyxy": [
+        706.654,
+        355.66,
+        1276.119,
+        716.774
+      ],
+      "source": "keyframe",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9278637170791626,
+      "mask_pixels": 94778,
+      "bbox_pixels": 206702,
+      "mask_to_bbox_area": 0.4585248328511577,
+      "outside_bbox_fraction": 0.016944860621663255,
+      "temporal_mask_iou": 0.8714806124969128
+    },
+    {
+      "frame": 65,
+      "bbox_xyxy": [
+        714.409,
+        357.871,
+        1276.148,
+        716.733
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.919532299041748,
+      "mask_pixels": 93527,
+      "bbox_pixels": 202680,
+      "mask_to_bbox_area": 0.46145154924018156,
+      "outside_bbox_fraction": 0.013183358816170731,
+      "temporal_mask_iou": 0.880886979973031
+    },
+    {
+      "frame": 66,
+      "bbox_xyxy": [
+        722.165,
+        360.083,
+        1276.177,
+        716.691
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9266034960746765,
+      "mask_pixels": 92194,
+      "bbox_pixels": 198135,
+      "mask_to_bbox_area": 0.4653090064854771,
+      "outside_bbox_fraction": 0.016909994142785864,
+      "temporal_mask_iou": 0.9091385690789474
+    },
+    {
+      "frame": 67,
+      "bbox_xyxy": [
+        729.921,
+        362.295,
+        1276.207,
+        716.65
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9317486882209778,
+      "mask_pixels": 90510,
+      "bbox_pixels": 194540,
+      "mask_to_bbox_area": 0.4652513621877249,
+      "outside_bbox_fraction": 0.020318196884322175,
+      "temporal_mask_iou": 0.9320263096673223
+    },
+    {
+      "frame": 68,
+      "bbox_xyxy": [
+        737.677,
+        364.507,
+        1276.236,
+        716.609
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9436956644058228,
+      "mask_pixels": 91146,
+      "bbox_pixels": 190620,
+      "mask_to_bbox_area": 0.47815549260308465,
+      "outside_bbox_fraction": 0.024170012946262042,
+      "temporal_mask_iou": 0.9323050739283055
+    },
+    {
+      "frame": 69,
+      "bbox_xyxy": [
+        745.432,
+        366.719,
+        1276.265,
+        716.567
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9288723468780518,
+      "mask_pixels": 90096,
+      "bbox_pixels": 186732,
+      "mask_to_bbox_area": 0.48248827196195615,
+      "outside_bbox_fraction": 0.02610548748002131,
+      "temporal_mask_iou": 0.9168702604943364
+    },
+    {
+      "frame": 70,
+      "bbox_xyxy": [
+        753.188,
+        368.931,
+        1276.295,
+        716.526
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8989611864089966,
+      "mask_pixels": 87493,
+      "bbox_pixels": 182876,
+      "mask_to_bbox_area": 0.4784280058618955,
+      "outside_bbox_fraction": 0.027693644062953608,
+      "temporal_mask_iou": 0.8998759013201532
+    },
+    {
+      "frame": 71,
+      "bbox_xyxy": [
+        760.944,
+        371.143,
+        1276.324,
+        716.484
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.887168288230896,
+      "mask_pixels": 86143,
+      "bbox_pixels": 178882,
+      "mask_to_bbox_area": 0.4815632651692177,
+      "outside_bbox_fraction": 0.030124328152026283,
+      "temporal_mask_iou": 0.8924079604158947
+    },
+    {
+      "frame": 72,
+      "bbox_xyxy": [
+        768.7,
+        373.354,
+        1276.354,
+        716.443
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8318988084793091,
+      "mask_pixels": 79266,
+      "bbox_pixels": 175096,
+      "mask_to_bbox_area": 0.45270023301503176,
+      "outside_bbox_fraction": 0.028738677364822243,
+      "temporal_mask_iou": 0.7975722141320176
+    },
+    {
+      "frame": 73,
+      "bbox_xyxy": [
+        776.455,
+        375.566,
+        1276.383,
+        716.402
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.7780516743659973,
+      "mask_pixels": 72333,
+      "bbox_pixels": 171342,
+      "mask_to_bbox_area": 0.4221556886227545,
+      "outside_bbox_fraction": 0.026060027926395973,
+      "temporal_mask_iou": 0.8306625931337625
+    },
+    {
+      "frame": 74,
+      "bbox_xyxy": [
+        784.211,
+        377.778,
+        1276.412,
+        716.36
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.857491672039032,
+      "mask_pixels": 76428,
+      "bbox_pixels": 167620,
+      "mask_to_bbox_area": 0.45595990931869707,
+      "outside_bbox_fraction": 0.020816978070864082,
+      "temporal_mask_iou": 0.7857605877268798
+    },
+    {
+      "frame": 75,
+      "bbox_xyxy": [
+        791.967,
+        379.99,
+        1276.442,
+        716.319
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9275546669960022,
+      "mask_pixels": 82276,
+      "bbox_pixels": 164268,
+      "mask_to_bbox_area": 0.5008644410353812,
+      "outside_bbox_fraction": 0.024745976955612814,
+      "temporal_mask_iou": 0.8436374619548802
+    },
+    {
+      "frame": 76,
+      "bbox_xyxy": [
+        799.722,
+        382.202,
+        1276.471,
+        716.277
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9253303408622742,
+      "mask_pixels": 82893,
+      "bbox_pixels": 160130,
+      "mask_to_bbox_area": 0.517660650721289,
+      "outside_bbox_fraction": 0.02189569686221997,
+      "temporal_mask_iou": 0.8553728291882905
+    },
+    {
+      "frame": 77,
+      "bbox_xyxy": [
+        807.478,
+        384.414,
+        1276.5,
+        716.236
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9086781740188599,
+      "mask_pixels": 80208,
+      "bbox_pixels": 156510,
+      "mask_to_bbox_area": 0.5124784358826912,
+      "outside_bbox_fraction": 0.021681129064432477,
+      "temporal_mask_iou": 0.8772703206648097
+    },
+    {
+      "frame": 78,
+      "bbox_xyxy": [
+        815.234,
+        386.625,
+        1276.53,
+        716.195
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9193518161773682,
+      "mask_pixels": 79074,
+      "bbox_pixels": 152922,
+      "mask_to_bbox_area": 0.5170871424647859,
+      "outside_bbox_fraction": 0.02056301692085894,
+      "temporal_mask_iou": 0.8633178526724612
+    },
+    {
+      "frame": 79,
+      "bbox_xyxy": [
+        822.99,
+        388.837,
+        1276.559,
+        716.153
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9219719767570496,
+      "mask_pixels": 77571,
+      "bbox_pixels": 149695,
+      "mask_to_bbox_area": 0.5181936604429006,
+      "outside_bbox_fraction": 0.01757099947145196,
+      "temporal_mask_iou": 0.8445750217846966
+    },
+    {
+      "frame": 80,
+      "bbox_xyxy": [
+        830.745,
+        391.049,
+        1276.589,
+        716.112
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9102783203125,
+      "mask_pixels": 74425,
+      "bbox_pixels": 145722,
+      "mask_to_bbox_area": 0.5107327651281207,
+      "outside_bbox_fraction": 0.01589519650655022,
+      "temporal_mask_iou": 0.8125618612638181
+    },
+    {
+      "frame": 81,
+      "bbox_xyxy": [
+        838.501,
+        393.261,
+        1276.618,
+        716.07
+      ],
+      "source": "keyframe",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9275086522102356,
+      "mask_pixels": 74619,
+      "bbox_pixels": 142236,
+      "mask_to_bbox_area": 0.5246140217666414,
+      "outside_bbox_fraction": 0.014848765059837307,
+      "temporal_mask_iou": 0.810500230801001
+    },
+    {
+      "frame": 82,
+      "bbox_xyxy": [
+        846.005,
+        399.051,
+        1269.335,
+        708.897
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8977586030960083,
+      "mask_pixels": 82560,
+      "bbox_pixels": 131440,
+      "mask_to_bbox_area": 0.628119293974437,
+      "outside_bbox_fraction": 0.05132025193798449,
+      "temporal_mask_iou": 0.8016230528523779
+    },
+    {
+      "frame": 83,
+      "bbox_xyxy": [
+        853.509,
+        404.841,
+        1262.052,
+        701.723
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8498020768165588,
+      "mask_pixels": 65532,
+      "bbox_pixels": 122180,
+      "mask_to_bbox_area": 0.5363561957767229,
+      "outside_bbox_fraction": 0.04249832143075139,
+      "temporal_mask_iou": 0.7716049382716049
+    },
+    {
+      "frame": 84,
+      "bbox_xyxy": [
+        861.012,
+        410.631,
+        1254.77,
+        694.549
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8496267795562744,
+      "mask_pixels": 65100,
+      "bbox_pixels": 112290,
+      "mask_to_bbox_area": 0.5797488645471547,
+      "outside_bbox_fraction": 0.07150537634408602,
+      "temporal_mask_iou": 0.90681380276756
+    },
+    {
+      "frame": 85,
+      "bbox_xyxy": [
+        868.516,
+        416.422,
+        1247.487,
+        687.376
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8183234333992004,
+      "mask_pixels": 49255,
+      "bbox_pixels": 103360,
+      "mask_to_bbox_area": 0.47653831269349844,
+      "outside_bbox_fraction": 0.02271850573545833,
+      "temporal_mask_iou": 0.7109279152577875
+    },
+    {
+      "frame": 86,
+      "bbox_xyxy": [
+        876.02,
+        422.212,
+        1240.204,
+        680.202
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8410176634788513,
+      "mask_pixels": 42620,
+      "bbox_pixels": 94535,
+      "mask_to_bbox_area": 0.4508383138520125,
+      "outside_bbox_fraction": 0.010159549507273581,
+      "temporal_mask_iou": 0.8447313468797687
+    },
+    {
+      "frame": 87,
+      "bbox_xyxy": [
+        883.524,
+        428.002,
+        1232.922,
+        673.028
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8127512335777283,
+      "mask_pixels": 38907,
+      "bbox_pixels": 86100,
+      "mask_to_bbox_area": 0.4518815331010453,
+      "outside_bbox_fraction": 0.0069910298917932505,
+      "temporal_mask_iou": 0.8693279526746612
+    },
+    {
+      "frame": 88,
+      "bbox_xyxy": [
+        891.028,
+        433.792,
+        1225.639,
+        665.855
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8509683609008789,
+      "mask_pixels": 38568,
+      "bbox_pixels": 78055,
+      "mask_to_bbox_area": 0.49411312536032287,
+      "outside_bbox_fraction": 0.0150643020120307,
+      "temporal_mask_iou": 0.8999681192829291
+    },
+    {
+      "frame": 89,
+      "bbox_xyxy": [
+        898.531,
+        439.582,
+        1218.356,
+        658.681
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8361393213272095,
+      "mask_pixels": 32822,
+      "bbox_pixels": 70620,
+      "mask_to_bbox_area": 0.4647691871990937,
+      "outside_bbox_fraction": 0.015934434220949364,
+      "temporal_mask_iou": 0.8113312866313145
+    },
+    {
+      "frame": 90,
+      "bbox_xyxy": [
+        906.035,
+        445.372,
+        1211.073,
+        651.508
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8648982048034668,
+      "mask_pixels": 30738,
+      "bbox_pixels": 63342,
+      "mask_to_bbox_area": 0.4852704366770863,
+      "outside_bbox_fraction": 0.013371071637712279,
+      "temporal_mask_iou": 0.8030182684670373
+    },
+    {
+      "frame": 91,
+      "bbox_xyxy": [
+        913.539,
+        451.163,
+        1203.791,
+        644.334
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8636853694915771,
+      "mask_pixels": 28490,
+      "bbox_pixels": 56454,
+      "mask_to_bbox_area": 0.5046586601480851,
+      "outside_bbox_fraction": 0.033169533169533166,
+      "temporal_mask_iou": 0.845568989156176
+    },
+    {
+      "frame": 92,
+      "bbox_xyxy": [
+        921.043,
+        456.953,
+        1196.508,
+        637.16
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.781369149684906,
+      "mask_pixels": 25424,
+      "bbox_pixels": 50232,
+      "mask_to_bbox_area": 0.5061315496098104,
+      "outside_bbox_fraction": 0.03012901195720579,
+      "temporal_mask_iou": 0.8317534739917779
+    },
+    {
+      "frame": 93,
+      "bbox_xyxy": [
+        928.546,
+        462.743,
+        1189.225,
+        629.987
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.7530636787414551,
+      "mask_pixels": 22383,
+      "bbox_pixels": 44016,
+      "mask_to_bbox_area": 0.5085196292257361,
+      "outside_bbox_fraction": 0.03364160300227852,
+      "temporal_mask_iou": 0.8337232940815466
+    },
+    {
+      "frame": 94,
+      "bbox_xyxy": [
+        936.05,
+        468.533,
+        1181.943,
+        622.813
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.7555275559425354,
+      "mask_pixels": 16570,
+      "bbox_pixels": 38130,
+      "mask_to_bbox_area": 0.43456595856281144,
+      "outside_bbox_fraction": 0.01707905853952927,
+      "temporal_mask_iou": 0.7045026911127642
+    },
+    {
+      "frame": 95,
+      "bbox_xyxy": [
+        943.554,
+        474.323,
+        1174.66,
+        615.639
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.766724169254303,
+      "mask_pixels": 15499,
+      "bbox_pixels": 32944,
+      "mask_to_bbox_area": 0.47046503156872266,
+      "outside_bbox_fraction": 0.01832376282340796,
+      "temporal_mask_iou": 0.6780388258071268
+    },
+    {
+      "frame": 96,
+      "bbox_xyxy": [
+        951.058,
+        480.113,
+        1167.377,
+        608.466
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.7878988981246948,
+      "mask_pixels": 12966,
+      "bbox_pixels": 27993,
+      "mask_to_bbox_area": 0.463187225377773,
+      "outside_bbox_fraction": 0.014885084066018819,
+      "temporal_mask_iou": 0.6005060444194545
+    },
+    {
+      "frame": 97,
+      "bbox_xyxy": [
+        958.561,
+        485.904,
+        1160.094,
+        601.292
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.7347036004066467,
+      "mask_pixels": 11501,
+      "bbox_pixels": 23751,
+      "mask_to_bbox_area": 0.4842322428529325,
+      "outside_bbox_fraction": 0.00826015129119207,
+      "temporal_mask_iou": 0.789439040444672
+    },
+    {
+      "frame": 98,
+      "bbox_xyxy": [
+        966.065,
+        491.694,
+        1152.812,
+        594.118
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8141524195671082,
+      "mask_pixels": 8794,
+      "bbox_pixels": 19448,
+      "mask_to_bbox_area": 0.45218017276840805,
+      "outside_bbox_fraction": 0.0015919945417329998,
+      "temporal_mask_iou": 0.6157153092906615
+    },
+    {
+      "frame": 99,
+      "bbox_xyxy": [
+        973.569,
+        497.484,
+        1145.529,
+        586.945
+      ],
+      "source": "keyframe",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8575759530067444,
+      "mask_pixels": 9926,
+      "bbox_pixels": 15570,
+      "mask_to_bbox_area": 0.6375080282594734,
+      "outside_bbox_fraction": 0.009369333064678622,
+      "temporal_mask_iou": 0.6816385195831837
+    },
+    {
+      "frame": 100,
+      "bbox_xyxy": [
+        931.925,
+        482.621,
+        1097.332,
+        575.566
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.7248445749282837,
+      "mask_pixels": 6121,
+      "bbox_pixels": 15698,
+      "mask_to_bbox_area": 0.38992228309338767,
+      "outside_bbox_fraction": 0.03773893154713282,
+      "temporal_mask_iou": 0.3277345689227205
+    },
+    {
+      "frame": 101,
+      "bbox_xyxy": [
+        890.281,
+        467.759,
+        1049.134,
+        564.187
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.30369213223457336,
+      "mask_pixels": 6098,
+      "bbox_pixels": 15680,
+      "mask_to_bbox_area": 0.3889030612244898,
+      "outside_bbox_fraction": 0.006067563135454247,
+      "temporal_mask_iou": 0.035332994407727504
+    },
+    {
+      "frame": 102,
+      "bbox_xyxy": [
+        848.637,
+        452.897,
+        1000.937,
+        552.808
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.2938116192817688,
+      "mask_pixels": 12105,
+      "bbox_pixels": 15453,
+      "mask_to_bbox_area": 0.7833430401863716,
+      "outside_bbox_fraction": 0.06402313093762908,
+      "temporal_mask_iou": 0.3427011875783728
+    },
+    {
+      "frame": 103,
+      "bbox_xyxy": [
+        806.993,
+        438.035,
+        952.739,
+        541.43
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.059171393513679504,
+      "mask_pixels": 11385,
+      "bbox_pixels": 15288,
+      "mask_to_bbox_area": 0.744701726844584,
+      "outside_bbox_fraction": 0.07913921826965305,
+      "temporal_mask_iou": 0.4275296262534184
+    },
+    {
+      "frame": 104,
+      "bbox_xyxy": [
+        765.349,
+        423.172,
+        904.541,
+        530.051
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.04515962302684784,
+      "mask_pixels": 7966,
+      "bbox_pixels": 15120,
+      "mask_to_bbox_area": 0.5268518518518519,
+      "outside_bbox_fraction": 0.047577203113231235,
+      "temporal_mask_iou": 0.342048685761842
+    },
+    {
+      "frame": 105,
+      "bbox_xyxy": [
+        723.705,
+        408.31,
+        856.344,
+        518.672
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.03049210086464882,
+      "mask_pixels": 9837,
+      "bbox_pixels": 14874,
+      "mask_to_bbox_area": 0.6613553852359823,
+      "outside_bbox_fraction": 0.029480532682728475,
+      "temporal_mask_iou": 0.35672915714067976
+    },
+    {
+      "frame": 106,
+      "bbox_xyxy": [
+        682.061,
+        393.448,
+        808.146,
+        507.293
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.6175353527069092,
+      "mask_pixels": 10351,
+      "bbox_pixels": 14605,
+      "mask_to_bbox_area": 0.7087298870249914,
+      "outside_bbox_fraction": 0.02028789488938267,
+      "temporal_mask_iou": 0.38103707757559174
+    },
+    {
+      "frame": 107,
+      "bbox_xyxy": [
+        640.417,
+        378.585,
+        759.949,
+        495.915
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.7742350101470947,
+      "mask_pixels": 9780,
+      "bbox_pixels": 14160,
+      "mask_to_bbox_area": 0.690677966101695,
+      "outside_bbox_fraction": 0.036503067484662574,
+      "temporal_mask_iou": 0.4361846329457088
+    },
+    {
+      "frame": 108,
+      "bbox_xyxy": [
+        598.773,
+        363.723,
+        711.751,
+        484.536
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.4455631673336029,
+      "mask_pixels": 10253,
+      "bbox_pixels": 13908,
+      "mask_to_bbox_area": 0.7372016105838366,
+      "outside_bbox_fraction": 0.06758997366624403,
+      "temporal_mask_iou": 0.39807383627608345
+    },
+    {
+      "frame": 109,
+      "bbox_xyxy": [
+        557.129,
+        348.861,
+        663.554,
+        473.157
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.05047046020627022,
+      "mask_pixels": 9732,
+      "bbox_pixels": 13482,
+      "mask_to_bbox_area": 0.7218513573653761,
+      "outside_bbox_fraction": 0.07326346074804768,
+      "temporal_mask_iou": 0.2752855593133814
+    },
+    {
+      "frame": 110,
+      "bbox_xyxy": [
+        515.485,
+        333.998,
+        615.356,
+        461.779
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.021288475021719933,
+      "mask_pixels": 9760,
+      "bbox_pixels": 13029,
+      "mask_to_bbox_area": 0.7490981656305166,
+      "outside_bbox_fraction": 0.11977459016393442,
+      "temporal_mask_iou": 0.38841797848849635
+    },
+    {
+      "frame": 111,
+      "bbox_xyxy": [
+        473.841,
+        319.136,
+        567.159,
+        450.4
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.4297120273113251,
+      "mask_pixels": 11750,
+      "bbox_pixels": 12540,
+      "mask_to_bbox_area": 0.9370015948963317,
+      "outside_bbox_fraction": 0.1275744680851064,
+      "temporal_mask_iou": 0.3381858902575588
+    },
+    {
+      "frame": 112,
+      "bbox_xyxy": [
+        432.197,
+        304.274,
+        518.961,
+        439.021
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.6004317402839661,
+      "mask_pixels": 3817,
+      "bbox_pixels": 11832,
+      "mask_to_bbox_area": 0.32259972954699123,
+      "outside_bbox_fraction": 0.0007859575582918522,
+      "temporal_mask_iou": 0.16467155469100703
+    },
+    {
+      "frame": 113,
+      "bbox_xyxy": [
+        390.553,
+        289.411,
+        470.764,
+        427.642
+      ],
+      "source": "keyframe",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9514222145080566,
+      "mask_pixels": 7267,
+      "bbox_pixels": 11259,
+      "mask_to_bbox_area": 0.6454392041922018,
+      "outside_bbox_fraction": 0.00041282509976606576,
+      "temporal_mask_iou": 0.0523117820184183
+    },
+    {
+      "frame": 114,
+      "bbox_xyxy": [
+        385.497,
+        289.274,
+        470.637,
+        431.606
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9515259265899658,
+      "mask_pixels": 7023,
+      "bbox_pixels": 12298,
+      "mask_to_bbox_area": 0.5710684664173036,
+      "outside_bbox_fraction": 0.0024206179695286916,
+      "temporal_mask_iou": 0.9503207315408763
+    },
+    {
+      "frame": 115,
+      "bbox_xyxy": [
+        380.442,
+        289.138,
+        470.509,
+        435.569
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9524574279785156,
+      "mask_pixels": 6935,
+      "bbox_pixels": 13377,
+      "mask_to_bbox_area": 0.5184271510802123,
+      "outside_bbox_fraction": 0.003893294881038212,
+      "temporal_mask_iou": 0.9728621908127209
+    },
+    {
+      "frame": 116,
+      "bbox_xyxy": [
+        375.386,
+        289.001,
+        470.382,
+        439.532
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.952390193939209,
+      "mask_pixels": 7364,
+      "bbox_pixels": 14496,
+      "mask_to_bbox_area": 0.5080022075055187,
+      "outside_bbox_fraction": 0.0012221618685497012,
+      "temporal_mask_iou": 0.9286485028324791
+    },
+    {
+      "frame": 117,
+      "bbox_xyxy": [
+        370.331,
+        288.864,
+        470.255,
+        443.496
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.949681282043457,
+      "mask_pixels": 7412,
+      "bbox_pixels": 15756,
+      "mask_to_bbox_area": 0.47042396547347043,
+      "outside_bbox_fraction": 0.0013491635186184566,
+      "temporal_mask_iou": 0.9929862422444025
+    },
+    {
+      "frame": 118,
+      "bbox_xyxy": [
+        365.275,
+        288.727,
+        470.128,
+        447.459
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9443873167037964,
+      "mask_pixels": 7467,
+      "bbox_pixels": 16960,
+      "mask_to_bbox_area": 0.44027122641509436,
+      "outside_bbox_fraction": 0.0016070711128967456,
+      "temporal_mask_iou": 0.9926342573992233
+    },
+    {
+      "frame": 119,
+      "bbox_xyxy": [
+        360.22,
+        288.59,
+        470.001,
+        451.423
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9374349117279053,
+      "mask_pixels": 7494,
+      "bbox_pixels": 18204,
+      "mask_to_bbox_area": 0.4116677653263019,
+      "outside_bbox_fraction": 0.0020016012810248197,
+      "temporal_mask_iou": 0.9958644610458911
+    },
+    {
+      "frame": 120,
+      "bbox_xyxy": [
+        355.164,
+        288.453,
+        469.874,
+        455.386
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9332039952278137,
+      "mask_pixels": 7494,
+      "bbox_pixels": 19320,
+      "mask_to_bbox_area": 0.387888198757764,
+      "outside_bbox_fraction": 0.0040032025620496394,
+      "temporal_mask_iou": 0.9970686209193871
+    },
+    {
+      "frame": 121,
+      "bbox_xyxy": [
+        350.109,
+        288.316,
+        469.746,
+        459.349
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9262757301330566,
+      "mask_pixels": 7511,
+      "bbox_pixels": 20640,
+      "mask_to_bbox_area": 0.36390503875968994,
+      "outside_bbox_fraction": 0.003861003861003861,
+      "temporal_mask_iou": 0.9972048449354453
+    },
+    {
+      "frame": 122,
+      "bbox_xyxy": [
+        345.053,
+        288.18,
+        469.619,
+        463.313
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9120597243309021,
+      "mask_pixels": 7571,
+      "bbox_pixels": 22000,
+      "mask_to_bbox_area": 0.34413636363636363,
+      "outside_bbox_fraction": 0.004887069079381852,
+      "temporal_mask_iou": 0.991023102310231
+    },
+    {
+      "frame": 123,
+      "bbox_xyxy": [
+        339.998,
+        288.043,
+        469.492,
+        467.276
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9029409885406494,
+      "mask_pixels": 7642,
+      "bbox_pixels": 23580,
+      "mask_to_bbox_area": 0.3240882103477523,
+      "outside_bbox_fraction": 0.006411934048678357,
+      "temporal_mask_iou": 0.9881076842655515
+    },
+    {
+      "frame": 124,
+      "bbox_xyxy": [
+        334.942,
+        287.906,
+        469.365,
+        471.239
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8852946758270264,
+      "mask_pixels": 7727,
+      "bbox_pixels": 25160,
+      "mask_to_bbox_area": 0.30711446740858506,
+      "outside_bbox_fraction": 0.00815322893749191,
+      "temporal_mask_iou": 0.9884849268986933
+    },
+    {
+      "frame": 125,
+      "bbox_xyxy": [
+        329.887,
+        287.769,
+        469.238,
+        475.203
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8519863486289978,
+      "mask_pixels": 8189,
+      "bbox_pixels": 26649,
+      "mask_to_bbox_area": 0.3072910803407257,
+      "outside_bbox_fraction": 0.010746122847722554,
+      "temporal_mask_iou": 0.941685982676589
+    },
+    {
+      "frame": 126,
+      "bbox_xyxy": [
+        324.831,
+        287.632,
+        469.111,
+        479.166
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8249326348304749,
+      "mask_pixels": 8539,
+      "bbox_pixels": 28178,
+      "mask_to_bbox_area": 0.3030378309319327,
+      "outside_bbox_fraction": 0.007729242300035133,
+      "temporal_mask_iou": 0.9401530967292971
+    },
+    {
+      "frame": 127,
+      "bbox_xyxy": [
+        319.776,
+        287.495,
+        468.983,
+        483.129
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.7702903151512146,
+      "mask_pixels": 14215,
+      "bbox_pixels": 29550,
+      "mask_to_bbox_area": 0.4810490693739425,
+      "outside_bbox_fraction": 0.014773126978543792,
+      "temporal_mask_iou": 0.571625915181655
+    },
+    {
+      "frame": 128,
+      "bbox_xyxy": [
+        314.72,
+        287.358,
+        468.856,
+        487.093
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8331635594367981,
+      "mask_pixels": 11533,
+      "bbox_pixels": 31155,
+      "mask_to_bbox_area": 0.37018135130797625,
+      "outside_bbox_fraction": 0.02462498916153646,
+      "temporal_mask_iou": 0.6897230607691298
+    },
+    {
+      "frame": 129,
+      "bbox_xyxy": [
+        309.665,
+        287.222,
+        468.729,
+        491.056
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8623176217079163,
+      "mask_pixels": 9959,
+      "bbox_pixels": 32800,
+      "mask_to_bbox_area": 0.3036280487804878,
+      "outside_bbox_fraction": 0.006125112963148911,
+      "temporal_mask_iou": 0.8452820468790246
+    },
+    {
+      "frame": 130,
+      "bbox_xyxy": [
+        304.609,
+        287.085,
+        468.602,
+        495.02
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8485885858535767,
+      "mask_pixels": 9977,
+      "bbox_pixels": 34485,
+      "mask_to_bbox_area": 0.28931419457735247,
+      "outside_bbox_fraction": 0.0034078380274631653,
+      "temporal_mask_iou": 0.9224686595949856
+    },
+    {
+      "frame": 131,
+      "bbox_xyxy": [
+        299.554,
+        286.948,
+        468.475,
+        498.983
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8457937836647034,
+      "mask_pixels": 11760,
+      "bbox_pixels": 36210,
+      "mask_to_bbox_area": 0.3247721623860812,
+      "outside_bbox_fraction": 0.0032312925170068026,
+      "temporal_mask_iou": 0.7799705207992139
+    },
+    {
+      "frame": 132,
+      "bbox_xyxy": [
+        294.498,
+        286.811,
+        468.348,
+        502.946
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.818434476852417,
+      "mask_pixels": 13510,
+      "bbox_pixels": 37975,
+      "mask_to_bbox_area": 0.35576036866359445,
+      "outside_bbox_fraction": 0.0062176165803108805,
+      "temporal_mask_iou": 0.8328860520780446
+    },
+    {
+      "frame": 133,
+      "bbox_xyxy": [
+        289.443,
+        286.674,
+        468.22,
+        506.91
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.7931198477745056,
+      "mask_pixels": 13118,
+      "bbox_pixels": 39780,
+      "mask_to_bbox_area": 0.32976370035193564,
+      "outside_bbox_fraction": 0.010291202927275499,
+      "temporal_mask_iou": 0.8235858101629914
+    },
+    {
+      "frame": 134,
+      "bbox_xyxy": [
+        284.387,
+        286.537,
+        468.093,
+        510.873
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.7908491492271423,
+      "mask_pixels": 11289,
+      "bbox_pixels": 41625,
+      "mask_to_bbox_area": 0.2712072072072072,
+      "outside_bbox_fraction": 0.010718398440960227,
+      "temporal_mask_iou": 0.8437075086871129
+    },
+    {
+      "frame": 135,
+      "bbox_xyxy": [
+        279.332,
+        286.4,
+        467.966,
+        514.836
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.7570233345031738,
+      "mask_pixels": 11192,
+      "bbox_pixels": 43281,
+      "mask_to_bbox_area": 0.25858921928790923,
+      "outside_bbox_fraction": 0.014117226590421729,
+      "temporal_mask_iou": 0.8724804264534399
+    },
+    {
+      "frame": 136,
+      "bbox_xyxy": [
+        274.276,
+        286.264,
+        467.839,
+        518.8
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.6731120944023132,
+      "mask_pixels": 8734,
+      "bbox_pixels": 45202,
+      "mask_to_bbox_area": 0.19322153886996152,
+      "outside_bbox_fraction": 0.029997710098465767,
+      "temporal_mask_iou": 0.6303387334315169
+    },
+    {
+      "frame": 137,
+      "bbox_xyxy": [
+        269.221,
+        286.127,
+        467.712,
+        522.763
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.7134498357772827,
+      "mask_pixels": 11520,
+      "bbox_pixels": 47163,
+      "mask_to_bbox_area": 0.24425927103873799,
+      "outside_bbox_fraction": 0.042534722222222224,
+      "temporal_mask_iou": 0.7327401830781076
+    },
+    {
+      "frame": 138,
+      "bbox_xyxy": [
+        264.165,
+        285.99,
+        467.585,
+        526.727
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.6738997101783752,
+      "mask_pixels": 15326,
+      "bbox_pixels": 49368,
+      "mask_to_bbox_area": 0.3104440123156701,
+      "outside_bbox_fraction": 0.02622993605637479,
+      "temporal_mask_iou": 0.6673498540463325
+    },
+    {
+      "frame": 139,
+      "bbox_xyxy": [
+        259.11,
+        285.853,
+        467.457,
+        530.69
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.7180994153022766,
+      "mask_pixels": 22810,
+      "bbox_pixels": 51414,
+      "mask_to_bbox_area": 0.4436534795969969,
+      "outside_bbox_fraction": 0.05751863217886892,
+      "temporal_mask_iou": 0.640187518816395
+    },
+    {
+      "frame": 140,
+      "bbox_xyxy": [
+        254.054,
+        285.716,
+        467.33,
+        534.653
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8404808044433594,
+      "mask_pixels": 24368,
+      "bbox_pixels": 53500,
+      "mask_to_bbox_area": 0.4554766355140187,
+      "outside_bbox_fraction": 0.09721766250820749,
+      "temporal_mask_iou": 0.7862335302135393
+    },
+    {
+      "frame": 141,
+      "bbox_xyxy": [
+        248.999,
+        285.579,
+        467.203,
+        538.617
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8575361967086792,
+      "mask_pixels": 25207,
+      "bbox_pixels": 55880,
+      "mask_to_bbox_area": 0.45109162491052257,
+      "outside_bbox_fraction": 0.0560161859800849,
+      "temporal_mask_iou": 0.8832624221242972
+    },
+    {
+      "frame": 142,
+      "bbox_xyxy": [
+        243.943,
+        285.442,
+        467.076,
+        542.58
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.879889965057373,
+      "mask_pixels": 24637,
+      "bbox_pixels": 58050,
+      "mask_to_bbox_area": 0.4244099913867356,
+      "outside_bbox_fraction": 0.029914356455737305,
+      "temporal_mask_iou": 0.8837490551776266
+    },
+    {
+      "frame": 143,
+      "bbox_xyxy": [
+        238.888,
+        285.306,
+        466.949,
+        546.543
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9000208973884583,
+      "mask_pixels": 25816,
+      "bbox_pixels": 59998,
+      "mask_to_bbox_area": 0.4302810093669789,
+      "outside_bbox_fraction": 0.04086612953207313,
+      "temporal_mask_iou": 0.8637287133833254
+    },
+    {
+      "frame": 144,
+      "bbox_xyxy": [
+        233.832,
+        285.169,
+        466.821,
+        550.507
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9160295128822327,
+      "mask_pixels": 25635,
+      "bbox_pixels": 62244,
+      "mask_to_bbox_area": 0.41184692500481973,
+      "outside_bbox_fraction": 0.034289057928613226,
+      "temporal_mask_iou": 0.8990514154947773
+    },
+    {
+      "frame": 145,
+      "bbox_xyxy": [
+        228.777,
+        285.032,
+        466.694,
+        554.47
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9115070700645447,
+      "mask_pixels": 26376,
+      "bbox_pixels": 64530,
+      "mask_to_bbox_area": 0.40874012087401207,
+      "outside_bbox_fraction": 0.030558083105853808,
+      "temporal_mask_iou": 0.8590628015870179
+    },
+    {
+      "frame": 146,
+      "bbox_xyxy": [
+        223.721,
+        284.895,
+        466.567,
+        558.434
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8875101804733276,
+      "mask_pixels": 28650,
+      "bbox_pixels": 67100,
+      "mask_to_bbox_area": 0.4269746646795827,
+      "outside_bbox_fraction": 0.02893542757417103,
+      "temporal_mask_iou": 0.818139765405584
+    },
+    {
+      "frame": 147,
+      "bbox_xyxy": [
+        218.666,
+        284.758,
+        466.44,
+        562.397
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8607543706893921,
+      "mask_pixels": 31453,
+      "bbox_pixels": 69471,
+      "mask_to_bbox_area": 0.45275006837385384,
+      "outside_bbox_fraction": 0.03411439290369758,
+      "temporal_mask_iou": 0.8383495442588854
+    },
+    {
+      "frame": 148,
+      "bbox_xyxy": [
+        213.61,
+        284.621,
+        466.313,
+        566.36
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9048429131507874,
+      "mask_pixels": 34470,
+      "bbox_pixels": 71882,
+      "mask_to_bbox_area": 0.47953590606827856,
+      "outside_bbox_fraction": 0.026660864519872353,
+      "temporal_mask_iou": 0.856515249655017
+    },
+    {
+      "frame": 149,
+      "bbox_xyxy": [
+        208.555,
+        284.484,
+        466.186,
+        570.324
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8707951903343201,
+      "mask_pixels": 33122,
+      "bbox_pixels": 74333,
+      "mask_to_bbox_area": 0.4455894421051215,
+      "outside_bbox_fraction": 0.01787331682869392,
+      "temporal_mask_iou": 0.8697131476307709
+    },
+    {
+      "frame": 150,
+      "bbox_xyxy": [
+        203.499,
+        284.348,
+        466.058,
+        574.287
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8974198698997498,
+      "mask_pixels": 33761,
+      "bbox_pixels": 76824,
+      "mask_to_bbox_area": 0.43945902322190983,
+      "outside_bbox_fraction": 0.012321909896033885,
+      "temporal_mask_iou": 0.8831263901793507
+    },
+    {
+      "frame": 151,
+      "bbox_xyxy": [
+        198.444,
+        284.211,
+        465.931,
+        578.25
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9012047052383423,
+      "mask_pixels": 35694,
+      "bbox_pixels": 79060,
+      "mask_to_bbox_area": 0.45147988869213257,
+      "outside_bbox_fraction": 0.011038269737210735,
+      "temporal_mask_iou": 0.8657658625691721
+    },
+    {
+      "frame": 152,
+      "bbox_xyxy": [
+        193.388,
+        284.074,
+        465.804,
+        582.214
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9013670086860657,
+      "mask_pixels": 34770,
+      "bbox_pixels": 81627,
+      "mask_to_bbox_area": 0.42596199786835237,
+      "outside_bbox_fraction": 0.006212251941328731,
+      "temporal_mask_iou": 0.8777881412391739
+    },
+    {
+      "frame": 153,
+      "bbox_xyxy": [
+        188.333,
+        283.937,
+        465.677,
+        586.177
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8982417583465576,
+      "mask_pixels": 35222,
+      "bbox_pixels": 84512,
+      "mask_to_bbox_area": 0.41676921620598256,
+      "outside_bbox_fraction": 0.00607574811197547,
+      "temporal_mask_iou": 0.9058926042914716
+    },
+    {
+      "frame": 154,
+      "bbox_xyxy": [
+        183.277,
+        283.8,
+        465.55,
+        590.141
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9089646339416504,
+      "mask_pixels": 34844,
+      "bbox_pixels": 87164,
+      "mask_to_bbox_area": 0.3997521912716259,
+      "outside_bbox_fraction": 0.006285156698427276,
+      "temporal_mask_iou": 0.9282274265899771
+    },
+    {
+      "frame": 155,
+      "bbox_xyxy": [
+        178.222,
+        283.663,
+        465.423,
+        594.104
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9019328951835632,
+      "mask_pixels": 34652,
+      "bbox_pixels": 89856,
+      "mask_to_bbox_area": 0.385639245014245,
+      "outside_bbox_fraction": 0.00793604986725153,
+      "temporal_mask_iou": 0.900459418070444
+    },
+    {
+      "frame": 156,
+      "bbox_xyxy": [
+        173.166,
+        283.526,
+        465.295,
+        598.067
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9127060174942017,
+      "mask_pixels": 34344,
+      "bbox_pixels": 92588,
+      "mask_to_bbox_area": 0.370933598306476,
+      "outside_bbox_fraction": 0.009346610761705102,
+      "temporal_mask_iou": 0.8978407371750791
+    },
+    {
+      "frame": 157,
+      "bbox_xyxy": [
+        168.111,
+        283.39,
+        465.168,
+        602.031
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8973063230514526,
+      "mask_pixels": 33300,
+      "bbox_pixels": 95360,
+      "mask_to_bbox_area": 0.3492030201342282,
+      "outside_bbox_fraction": 0.01,
+      "temporal_mask_iou": 0.893357964564615
+    },
+    {
+      "frame": 158,
+      "bbox_xyxy": [
+        163.055,
+        283.253,
+        465.041,
+        605.994
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9154859781265259,
+      "mask_pixels": 32798,
+      "bbox_pixels": 97869,
+      "mask_to_bbox_area": 0.33512143784037846,
+      "outside_bbox_fraction": 0.011494603329471309,
+      "temporal_mask_iou": 0.898440417037654
+    },
+    {
+      "frame": 159,
+      "bbox_xyxy": [
+        158.0,
+        283.116,
+        464.914,
+        609.957
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8845992684364319,
+      "mask_pixels": 29861,
+      "bbox_pixels": 100389,
+      "mask_to_bbox_area": 0.297452908187152,
+      "outside_bbox_fraction": 0.014366565084893338,
+      "temporal_mask_iou": 0.8317595813722337
+    },
+    {
+      "frame": 160,
+      "bbox_xyxy": [
+        152.944,
+        282.979,
+        464.787,
+        613.921
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.889599084854126,
+      "mask_pixels": 30923,
+      "bbox_pixels": 103916,
+      "mask_to_bbox_area": 0.2975768890257516,
+      "outside_bbox_fraction": 0.014616951783462147,
+      "temporal_mask_iou": 0.8892273264126314
+    },
+    {
+      "frame": 161,
+      "bbox_xyxy": [
+        147.889,
+        282.842,
+        464.66,
+        617.884
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.867095410823822,
+      "mask_pixels": 30235,
+      "bbox_pixels": 106848,
+      "mask_to_bbox_area": 0.28297207247678946,
+      "outside_bbox_fraction": 0.015644121051761203,
+      "temporal_mask_iou": 0.85947096381879
+    },
+    {
+      "frame": 162,
+      "bbox_xyxy": [
+        142.833,
+        282.705,
+        464.532,
+        621.848
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8284604549407959,
+      "mask_pixels": 35873,
+      "bbox_pixels": 109820,
+      "mask_to_bbox_area": 0.32665270442542343,
+      "outside_bbox_fraction": 0.012795138404928498,
+      "temporal_mask_iou": 0.753853500649988
+    },
+    {
+      "frame": 163,
+      "bbox_xyxy": [
+        137.778,
+        282.568,
+        464.405,
+        625.811
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8486164808273315,
+      "mask_pixels": 34303,
+      "bbox_pixels": 112832,
+      "mask_to_bbox_area": 0.3040183635847986,
+      "outside_bbox_fraction": 0.01314753811619975,
+      "temporal_mask_iou": 0.7925819965260039
+    },
+    {
+      "frame": 164,
+      "bbox_xyxy": [
+        132.722,
+        282.432,
+        464.278,
+        629.774
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8259671330451965,
+      "mask_pixels": 39827,
+      "bbox_pixels": 115884,
+      "mask_to_bbox_area": 0.34367988678333505,
+      "outside_bbox_fraction": 0.011298867602380296,
+      "temporal_mask_iou": 0.7937425895903405
+    },
+    {
+      "frame": 165,
+      "bbox_xyxy": [
+        127.667,
+        282.295,
+        464.151,
+        633.738
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8400469422340393,
+      "mask_pixels": 40888,
+      "bbox_pixels": 118976,
+      "mask_to_bbox_area": 0.3436659494351802,
+      "outside_bbox_fraction": 0.012228526707102328,
+      "temporal_mask_iou": 0.7940254717610189
+    },
+    {
+      "frame": 166,
+      "bbox_xyxy": [
+        122.611,
+        282.158,
+        464.024,
+        637.701
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8600737452507019,
+      "mask_pixels": 44611,
+      "bbox_pixels": 122108,
+      "mask_to_bbox_area": 0.3653405182297638,
+      "outside_bbox_fraction": 0.017417228934567708,
+      "temporal_mask_iou": 0.8523116252870575
+    },
+    {
+      "frame": 167,
+      "bbox_xyxy": [
+        117.556,
+        282.021,
+        463.897,
+        641.664
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8592710494995117,
+      "mask_pixels": 47060,
+      "bbox_pixels": 124920,
+      "mask_to_bbox_area": 0.3767211015049632,
+      "outside_bbox_fraction": 0.029026774330641734,
+      "temporal_mask_iou": 0.885226010776128
+    },
+    {
+      "frame": 168,
+      "bbox_xyxy": [
+        112.5,
+        281.884,
+        463.769,
+        645.628
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.8381965160369873,
+      "mask_pixels": 52822,
+      "bbox_pixels": 128480,
+      "mask_to_bbox_area": 0.41113013698630135,
+      "outside_bbox_fraction": 0.06692287304532203,
+      "temporal_mask_iou": 0.8548533863210087
+    },
+    {
+      "frame": 169,
+      "bbox_xyxy": [
+        107.445,
+        281.747,
+        463.642,
+        649.591
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9397376179695129,
+      "mask_pixels": 54332,
+      "bbox_pixels": 131733,
+      "mask_to_bbox_area": 0.41244031487933924,
+      "outside_bbox_fraction": 0.05350438047559449,
+      "temporal_mask_iou": 0.9072996208682651
+    },
+    {
+      "frame": 170,
+      "bbox_xyxy": [
+        102.389,
+        281.61,
+        463.515,
+        653.554
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9379842281341553,
+      "mask_pixels": 54344,
+      "bbox_pixels": 135026,
+      "mask_to_bbox_area": 0.4024706352850562,
+      "outside_bbox_fraction": 0.03687619608420433,
+      "temporal_mask_iou": 0.9052928697908449
+    },
+    {
+      "frame": 171,
+      "bbox_xyxy": [
+        97.334,
+        281.474,
+        463.388,
+        657.518
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9409422278404236,
+      "mask_pixels": 53582,
+      "bbox_pixels": 138359,
+      "mask_to_bbox_area": 0.38726790450928383,
+      "outside_bbox_fraction": 0.025624276809376283,
+      "temporal_mask_iou": 0.9156534549779016
+    },
+    {
+      "frame": 172,
+      "bbox_xyxy": [
+        92.278,
+        281.337,
+        463.261,
+        661.481
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9360692501068115,
+      "mask_pixels": 54131,
+      "bbox_pixels": 141732,
+      "mask_to_bbox_area": 0.381925041627861,
+      "outside_bbox_fraction": 0.024219024219024218,
+      "temporal_mask_iou": 0.9261981402002861
+    },
+    {
+      "frame": 173,
+      "bbox_xyxy": [
+        87.223,
+        281.2,
+        463.133,
+        665.445
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9343884587287903,
+      "mask_pixels": 53404,
+      "bbox_pixels": 145145,
+      "mask_to_bbox_area": 0.367935512763099,
+      "outside_bbox_fraction": 0.025971837315556887,
+      "temporal_mask_iou": 0.9270124005447639
+    },
+    {
+      "frame": 174,
+      "bbox_xyxy": [
+        82.167,
+        281.063,
+        463.006,
+        669.408
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9380693435668945,
+      "mask_pixels": 54882,
+      "bbox_pixels": 148598,
+      "mask_to_bbox_area": 0.3693320233112155,
+      "outside_bbox_fraction": 0.026055901752851572,
+      "temporal_mask_iou": 0.9354412053834742
+    },
+    {
+      "frame": 175,
+      "bbox_xyxy": [
+        77.112,
+        280.926,
+        462.879,
+        673.371
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9349242448806763,
+      "mask_pixels": 59282,
+      "bbox_pixels": 152084,
+      "mask_to_bbox_area": 0.3897977433523579,
+      "outside_bbox_fraction": 0.024138861711818088,
+      "temporal_mask_iou": 0.9036851759212939
+    },
+    {
+      "frame": 176,
+      "bbox_xyxy": [
+        72.056,
+        280.789,
+        462.752,
+        677.335
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9324083924293518,
+      "mask_pixels": 59627,
+      "bbox_pixels": 155618,
+      "mask_to_bbox_area": 0.38316261614980274,
+      "outside_bbox_fraction": 0.021433243329364214,
+      "temporal_mask_iou": 0.9316579486013191
+    },
+    {
+      "frame": 177,
+      "bbox_xyxy": [
+        67.0,
+        280.652,
+        462.625,
+        681.298
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9184432625770569,
+      "mask_pixels": 60769,
+      "bbox_pixels": 159192,
+      "mask_to_bbox_area": 0.38173400673400676,
+      "outside_bbox_fraction": 0.017245635110006746,
+      "temporal_mask_iou": 0.9278165631204766
+    },
+    {
+      "frame": 178,
+      "bbox_xyxy": [
+        61.945,
+        280.516,
+        462.498,
+        685.261
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9236138463020325,
+      "mask_pixels": 62259,
+      "bbox_pixels": 163212,
+      "mask_to_bbox_area": 0.38146092199103004,
+      "outside_bbox_fraction": 0.018294543760741418,
+      "temporal_mask_iou": 0.8987560576596598
+    },
+    {
+      "frame": 179,
+      "bbox_xyxy": [
+        56.889,
+        280.379,
+        462.37,
+        689.225
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9211301803588867,
+      "mask_pixels": 68328,
+      "bbox_pixels": 166870,
+      "mask_to_bbox_area": 0.40946844849283875,
+      "outside_bbox_fraction": 0.016435429106661983,
+      "temporal_mask_iou": 0.8607968309156716
+    },
+    {
+      "frame": 180,
+      "bbox_xyxy": [
+        51.834,
+        280.242,
+        462.243,
+        693.188
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9329833388328552,
+      "mask_pixels": 70507,
+      "bbox_pixels": 170568,
+      "mask_to_bbox_area": 0.4133659303034567,
+      "outside_bbox_fraction": 0.012778873019700172,
+      "temporal_mask_iou": 0.9164458064159903
+    },
+    {
+      "frame": 181,
+      "bbox_xyxy": [
+        46.778,
+        280.105,
+        462.116,
+        697.152
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.937664806842804,
+      "mask_pixels": 72216,
+      "bbox_pixels": 174306,
+      "mask_to_bbox_area": 0.4143058758734639,
+      "outside_bbox_fraction": 0.009056164838816883,
+      "temporal_mask_iou": 0.9336539764259585
+    },
+    {
+      "frame": 182,
+      "bbox_xyxy": [
+        41.723,
+        279.968,
+        461.989,
+        701.115
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9380666017532349,
+      "mask_pixels": 76620,
+      "bbox_pixels": 178083,
+      "mask_to_bbox_area": 0.4302488165630633,
+      "outside_bbox_fraction": 0.03915426781519186,
+      "temporal_mask_iou": 0.8884222546469581
+    },
+    {
+      "frame": 183,
+      "bbox_xyxy": [
+        36.667,
+        279.831,
+        461.862,
+        705.078
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9449524283409119,
+      "mask_pixels": 76843,
+      "bbox_pixels": 181902,
+      "mask_to_bbox_area": 0.4224417543512441,
+      "outside_bbox_fraction": 0.03416056114415106,
+      "temporal_mask_iou": 0.9494048753223328
+    },
+    {
+      "frame": 184,
+      "bbox_xyxy": [
+        31.612,
+        279.694,
+        461.735,
+        709.042
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.953283429145813,
+      "mask_pixels": 76965,
+      "bbox_pixels": 185761,
+      "mask_to_bbox_area": 0.41432270498113166,
+      "outside_bbox_fraction": 0.023556161891768988,
+      "temporal_mask_iou": 0.9531670645603698
+    },
+    {
+      "frame": 185,
+      "bbox_xyxy": [
+        26.556,
+        279.558,
+        461.607,
+        713.005
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9489580392837524,
+      "mask_pixels": 77523,
+      "bbox_pixels": 189660,
+      "mask_to_bbox_area": 0.4087472318886428,
+      "outside_bbox_fraction": 0.013660462056421964,
+      "temporal_mask_iou": 0.9425366847313559
+    },
+    {
+      "frame": 186,
+      "bbox_xyxy": [
+        21.501,
+        279.421,
+        461.48,
+        716.968
+      ],
+      "source": "keyframe",
+      "prompt": "plastic bottle",
+      "predicted_iou_score": 0.9494301080703735,
+      "mask_pixels": 78106,
+      "bbox_pixels": 193158,
+      "mask_to_bbox_area": 0.404363267376966,
+      "outside_bbox_fraction": 0.006811256497580211,
+      "temporal_mask_iou": 0.9439531339778661
+    },
+    {
+      "frame": 187,
+      "bbox_xyxy": [
+        21.171,
+        283.071,
+        457.484,
+        716.385
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.944976270198822,
+      "mask_pixels": 77694,
+      "bbox_pixels": 189658,
+      "mask_to_bbox_area": 0.409653165170992,
+      "outside_bbox_fraction": 0.0068602466084897165,
+      "temporal_mask_iou": 0.9544872920691472
+    },
+    {
+      "frame": 188,
+      "bbox_xyxy": [
+        20.84,
+        286.721,
+        453.488,
+        715.802
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.95924973487854,
+      "mask_pixels": 78297,
+      "bbox_pixels": 186620,
+      "mask_to_bbox_area": 0.41955310256135464,
+      "outside_bbox_fraction": 0.009668314239370602,
+      "temporal_mask_iou": 0.9390771449170873
+    },
+    {
+      "frame": 189,
+      "bbox_xyxy": [
+        20.51,
+        290.371,
+        449.492,
+        715.218
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9580740332603455,
+      "mask_pixels": 79383,
+      "bbox_pixels": 183180,
+      "mask_to_bbox_area": 0.4333606288896168,
+      "outside_bbox_fraction": 0.01113588551705025,
+      "temporal_mask_iou": 0.8940313029272922
+    },
+    {
+      "frame": 190,
+      "bbox_xyxy": [
+        20.18,
+        294.021,
+        445.496,
+        714.635
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9598462581634521,
+      "mask_pixels": 81518,
+      "bbox_pixels": 179346,
+      "mask_to_bbox_area": 0.4545292339946249,
+      "outside_bbox_fraction": 0.02177433204936333,
+      "temporal_mask_iou": 0.8880883371079219
+    },
+    {
+      "frame": 191,
+      "bbox_xyxy": [
+        19.849,
+        297.67,
+        441.5,
+        714.052
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9485834240913391,
+      "mask_pixels": 82767,
+      "bbox_pixels": 176814,
+      "mask_to_bbox_area": 0.46810207336523124,
+      "outside_bbox_fraction": 0.03692292822018437,
+      "temporal_mask_iou": 0.9038486053006687
+    },
+    {
+      "frame": 192,
+      "bbox_xyxy": [
+        19.519,
+        301.32,
+        437.504,
+        713.468
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8930277824401855,
+      "mask_pixels": 82282,
+      "bbox_pixels": 173047,
+      "mask_to_bbox_area": 0.4754893179309667,
+      "outside_bbox_fraction": 0.043764128241899805,
+      "temporal_mask_iou": 0.8930242693948709
+    },
+    {
+      "frame": 193,
+      "bbox_xyxy": [
+        19.189,
+        304.97,
+        433.508,
+        712.885
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9023585319519043,
+      "mask_pixels": 82002,
+      "bbox_pixels": 169735,
+      "mask_to_bbox_area": 0.4831178012784635,
+      "outside_bbox_fraction": 0.054291358747347626,
+      "temporal_mask_iou": 0.9343687079796065
+    },
+    {
+      "frame": 194,
+      "bbox_xyxy": [
+        18.858,
+        308.62,
+        429.511,
+        712.302
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8952156901359558,
+      "mask_pixels": 81834,
+      "bbox_pixels": 166860,
+      "mask_to_bbox_area": 0.4904350952894642,
+      "outside_bbox_fraction": 0.058362050003665955,
+      "temporal_mask_iou": 0.9415989192007774
+    },
+    {
+      "frame": 195,
+      "bbox_xyxy": [
+        18.528,
+        312.27,
+        425.515,
+        711.718
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.825520396232605,
+      "mask_pixels": 72981,
+      "bbox_pixels": 163200,
+      "mask_to_bbox_area": 0.4471875,
+      "outside_bbox_fraction": 0.056864115317685426,
+      "temporal_mask_iou": 0.8512340364471229
+    },
+    {
+      "frame": 196,
+      "bbox_xyxy": [
+        18.198,
+        315.92,
+        421.519,
+        711.135
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8669218420982361,
+      "mask_pixels": 78050,
+      "bbox_pixels": 160388,
+      "mask_to_bbox_area": 0.4866324163902536,
+      "outside_bbox_fraction": 0.06518898142216528,
+      "temporal_mask_iou": 0.8526637308178261
+    },
+    {
+      "frame": 197,
+      "bbox_xyxy": [
+        17.867,
+        319.57,
+        417.523,
+        710.552
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8481884002685547,
+      "mask_pixels": 73987,
+      "bbox_pixels": 157192,
+      "mask_to_bbox_area": 0.47067916942338034,
+      "outside_bbox_fraction": 0.06480868260640382,
+      "temporal_mask_iou": 0.8650269872423945
+    },
+    {
+      "frame": 198,
+      "bbox_xyxy": [
+        17.537,
+        323.22,
+        413.527,
+        709.968
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8768591284751892,
+      "mask_pixels": 70905,
+      "bbox_pixels": 153639,
+      "mask_to_bbox_area": 0.46150391502157656,
+      "outside_bbox_fraction": 0.06242154996121571,
+      "temporal_mask_iou": 0.8829125027614976
+    },
+    {
+      "frame": 199,
+      "bbox_xyxy": [
+        17.207,
+        326.87,
+        409.531,
+        709.385
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8563413023948669,
+      "mask_pixels": 72547,
+      "bbox_pixels": 150912,
+      "mask_to_bbox_area": 0.48072386556403734,
+      "outside_bbox_fraction": 0.08409720594924669,
+      "temporal_mask_iou": 0.8483700554052312
+    },
+    {
+      "frame": 200,
+      "bbox_xyxy": [
+        16.876,
+        330.52,
+        405.535,
+        708.802
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8460674285888672,
+      "mask_pixels": 67779,
+      "bbox_pixels": 147810,
+      "mask_to_bbox_area": 0.45855490156281714,
+      "outside_bbox_fraction": 0.06923973502117176,
+      "temporal_mask_iou": 0.8743371578933309
+    },
+    {
+      "frame": 201,
+      "bbox_xyxy": [
+        16.546,
+        334.17,
+        401.539,
+        708.218
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8749366998672485,
+      "mask_pixels": 72137,
+      "bbox_pixels": 144750,
+      "mask_to_bbox_area": 0.4983557858376511,
+      "outside_bbox_fraction": 0.0834245948680982,
+      "temporal_mask_iou": 0.8096642350871747
+    },
+    {
+      "frame": 202,
+      "bbox_xyxy": [
+        16.216,
+        337.82,
+        397.543,
+        707.635
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8043804168701172,
+      "mask_pixels": 67673,
+      "bbox_pixels": 141722,
+      "mask_to_bbox_area": 0.47750525677029676,
+      "outside_bbox_fraction": 0.0851890709736527,
+      "temporal_mask_iou": 0.8245050829320493
+    },
+    {
+      "frame": 203,
+      "bbox_xyxy": [
+        15.885,
+        341.47,
+        393.547,
+        707.052
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8139808177947998,
+      "mask_pixels": 66860,
+      "bbox_pixels": 139093,
+      "mask_to_bbox_area": 0.48068558446507015,
+      "outside_bbox_fraction": 0.06948848339814538,
+      "temporal_mask_iou": 0.8016525605313907
+    },
+    {
+      "frame": 204,
+      "bbox_xyxy": [
+        15.555,
+        345.12,
+        389.551,
+        706.468
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8529497981071472,
+      "mask_pixels": 63778,
+      "bbox_pixels": 135750,
+      "mask_to_bbox_area": 0.4698195211786372,
+      "outside_bbox_fraction": 0.06908338298472827,
+      "temporal_mask_iou": 0.7559342993091213
+    },
+    {
+      "frame": 205,
+      "bbox_xyxy": [
+        15.225,
+        348.77,
+        385.554,
+        705.885
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8947522044181824,
+      "mask_pixels": 64268,
+      "bbox_pixels": 132818,
+      "mask_to_bbox_area": 0.4838801969612552,
+      "outside_bbox_fraction": 0.06376423725648846,
+      "temporal_mask_iou": 0.7572322555854422
+    },
+    {
+      "frame": 206,
+      "bbox_xyxy": [
+        14.894,
+        352.42,
+        381.558,
+        705.302
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9081624150276184,
+      "mask_pixels": 57999,
+      "bbox_pixels": 130272,
+      "mask_to_bbox_area": 0.44521462785556376,
+      "outside_bbox_fraction": 0.06353557819962413,
+      "temporal_mask_iou": 0.7654609775467476
+    },
+    {
+      "frame": 207,
+      "bbox_xyxy": [
+        14.564,
+        356.069,
+        377.562,
+        704.718
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8885086178779602,
+      "mask_pixels": 55676,
+      "bbox_pixels": 127036,
+      "mask_to_bbox_area": 0.43826946692276203,
+      "outside_bbox_fraction": 0.06803649687477549,
+      "temporal_mask_iou": 0.8082398791060208
+    },
+    {
+      "frame": 208,
+      "bbox_xyxy": [
+        14.234,
+        359.719,
+        373.566,
+        704.135
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8078536987304688,
+      "mask_pixels": 55182,
+      "bbox_pixels": 124560,
+      "mask_to_bbox_area": 0.4430154142581888,
+      "outside_bbox_fraction": 0.07210684643543185,
+      "temporal_mask_iou": 0.8247629707663945
+    },
+    {
+      "frame": 209,
+      "bbox_xyxy": [
+        13.903,
+        363.369,
+        369.57,
+        703.552
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8116199374198914,
+      "mask_pixels": 53736,
+      "bbox_pixels": 121737,
+      "mask_to_bbox_area": 0.4414105818280391,
+      "outside_bbox_fraction": 0.07231651034688105,
+      "temporal_mask_iou": 0.8823102447117379
+    },
+    {
+      "frame": 210,
+      "bbox_xyxy": [
+        13.573,
+        367.019,
+        365.574,
+        702.968
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8069905638694763,
+      "mask_pixels": 51812,
+      "bbox_pixels": 118608,
+      "mask_to_bbox_area": 0.4368339403750169,
+      "outside_bbox_fraction": 0.07592835636532078,
+      "temporal_mask_iou": 0.9068507009683481
+    },
+    {
+      "frame": 211,
+      "bbox_xyxy": [
+        13.243,
+        370.669,
+        361.578,
+        702.385
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8822221159934998,
+      "mask_pixels": 51942,
+      "bbox_pixels": 116217,
+      "mask_to_bbox_area": 0.4469397764526704,
+      "outside_bbox_fraction": 0.08051287975049093,
+      "temporal_mask_iou": 0.8962971086010894
+    },
+    {
+      "frame": 212,
+      "bbox_xyxy": [
+        12.912,
+        374.319,
+        357.582,
+        701.802
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8627065420150757,
+      "mask_pixels": 49817,
+      "bbox_pixels": 113488,
+      "mask_to_bbox_area": 0.43896270971380236,
+      "outside_bbox_fraction": 0.07017684726097517,
+      "temporal_mask_iou": 0.8845306220715966
+    },
+    {
+      "frame": 213,
+      "bbox_xyxy": [
+        12.582,
+        377.969,
+        353.586,
+        701.218
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8469632863998413,
+      "mask_pixels": 47634,
+      "bbox_pixels": 111150,
+      "mask_to_bbox_area": 0.4285560053981107,
+      "outside_bbox_fraction": 0.06598228156358903,
+      "temporal_mask_iou": 0.8562448808548734
+    },
+    {
+      "frame": 214,
+      "bbox_xyxy": [
+        12.252,
+        381.619,
+        349.59,
+        700.635
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8977912664413452,
+      "mask_pixels": 47458,
+      "bbox_pixels": 108160,
+      "mask_to_bbox_area": 0.4387758875739645,
+      "outside_bbox_fraction": 0.0643727085001475,
+      "temporal_mask_iou": 0.8493912637597728
+    },
+    {
+      "frame": 215,
+      "bbox_xyxy": [
+        11.921,
+        385.269,
+        345.593,
+        700.052
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8467543125152588,
+      "mask_pixels": 46613,
+      "bbox_pixels": 105860,
+      "mask_to_bbox_area": 0.4403268467787644,
+      "outside_bbox_fraction": 0.06161371291270676,
+      "temporal_mask_iou": 0.8541272469252602
+    },
+    {
+      "frame": 216,
+      "bbox_xyxy": [
+        11.591,
+        388.919,
+        341.597,
+        699.468
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8246912956237793,
+      "mask_pixels": 46712,
+      "bbox_pixels": 103272,
+      "mask_to_bbox_area": 0.45232008676117436,
+      "outside_bbox_fraction": 0.058186333276245936,
+      "temporal_mask_iou": 0.8290770828841895
+    },
+    {
+      "frame": 217,
+      "bbox_xyxy": [
+        11.261,
+        392.569,
+        337.601,
+        698.885
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.7679425477981567,
+      "mask_pixels": 43649,
+      "bbox_pixels": 100389,
+      "mask_to_bbox_area": 0.43479863331639923,
+      "outside_bbox_fraction": 0.060070104698847625,
+      "temporal_mask_iou": 0.8136766890128859
+    },
+    {
+      "frame": 218,
+      "bbox_xyxy": [
+        10.93,
+        396.219,
+        333.605,
+        698.302
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.7766710519790649,
+      "mask_pixels": 44095,
+      "bbox_pixels": 98172,
+      "mask_to_bbox_area": 0.44916065680642137,
+      "outside_bbox_fraction": 0.05531239369543032,
+      "temporal_mask_iou": 0.8214352438087725
+    },
+    {
+      "frame": 219,
+      "bbox_xyxy": [
+        10.6,
+        399.869,
+        329.609,
+        697.718
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8099541664123535,
+      "mask_pixels": 44210,
+      "bbox_pixels": 95680,
+      "mask_to_bbox_area": 0.46206103678929766,
+      "outside_bbox_fraction": 0.06844605292920154,
+      "temporal_mask_iou": 0.8338802126599103
+    },
+    {
+      "frame": 220,
+      "bbox_xyxy": [
+        10.27,
+        403.519,
+        325.613,
+        697.135
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8749580979347229,
+      "mask_pixels": 42752,
+      "bbox_pixels": 93220,
+      "mask_to_bbox_area": 0.4586140313237503,
+      "outside_bbox_fraction": 0.07770396706586827,
+      "temporal_mask_iou": 0.8441343625413521
+    },
+    {
+      "frame": 221,
+      "bbox_xyxy": [
+        9.939,
+        407.169,
+        321.617,
+        696.552
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9065374732017517,
+      "mask_pixels": 40667,
+      "bbox_pixels": 90770,
+      "mask_to_bbox_area": 0.4480224743858103,
+      "outside_bbox_fraction": 0.05977819853935624,
+      "temporal_mask_iou": 0.8566849918760712
+    },
+    {
+      "frame": 222,
+      "bbox_xyxy": [
+        9.609,
+        410.818,
+        317.621,
+        695.968
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8896840214729309,
+      "mask_pixels": 38456,
+      "bbox_pixels": 88374,
+      "mask_to_bbox_area": 0.43515060990789145,
+      "outside_bbox_fraction": 0.07314853338880799,
+      "temporal_mask_iou": 0.8687088165135448
+    },
+    {
+      "frame": 223,
+      "bbox_xyxy": [
+        9.279,
+        414.468,
+        313.625,
+        695.385
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8673600554466248,
+      "mask_pixels": 36338,
+      "bbox_pixels": 86010,
+      "mask_to_bbox_area": 0.4224857574700616,
+      "outside_bbox_fraction": 0.05955198414882492,
+      "temporal_mask_iou": 0.8654196283825913
+    },
+    {
+      "frame": 224,
+      "bbox_xyxy": [
+        8.948,
+        418.118,
+        309.629,
+        694.802
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.6539803147315979,
+      "mask_pixels": 31270,
+      "bbox_pixels": 83654,
+      "mask_to_bbox_area": 0.3738016113993354,
+      "outside_bbox_fraction": 0.04326830828269907,
+      "temporal_mask_iou": 0.7992814371257485
+    },
+    {
+      "frame": 225,
+      "bbox_xyxy": [
+        8.618,
+        421.768,
+        305.633,
+        694.218
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8703516125679016,
+      "mask_pixels": 32770,
+      "bbox_pixels": 81652,
+      "mask_to_bbox_area": 0.4013373830402195,
+      "outside_bbox_fraction": 0.05010680500457736,
+      "temporal_mask_iou": 0.8008492449593656
+    },
+    {
+      "frame": 226,
+      "bbox_xyxy": [
+        8.288,
+        425.418,
+        301.636,
+        693.635
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8130832314491272,
+      "mask_pixels": 31281,
+      "bbox_pixels": 79086,
+      "mask_to_bbox_area": 0.3955314467794553,
+      "outside_bbox_fraction": 0.053099325469134616,
+      "temporal_mask_iou": 0.8195789892332604
+    },
+    {
+      "frame": 227,
+      "bbox_xyxy": [
+        7.957,
+        429.068,
+        297.64,
+        693.052
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.7788181900978088,
+      "mask_pixels": 30136,
+      "bbox_pixels": 77115,
+      "mask_to_bbox_area": 0.39079297153601766,
+      "outside_bbox_fraction": 0.05103530661003451,
+      "temporal_mask_iou": 0.80755194537642
+    },
+    {
+      "frame": 228,
+      "bbox_xyxy": [
+        7.627,
+        432.718,
+        293.644,
+        692.468
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.6756030321121216,
+      "mask_pixels": 18717,
+      "bbox_pixels": 74907,
+      "mask_to_bbox_area": 0.24986983859986384,
+      "outside_bbox_fraction": 0.021210664102153123,
+      "temporal_mask_iou": 0.4233727638249519
+    },
+    {
+      "frame": 229,
+      "bbox_xyxy": [
+        7.297,
+        436.368,
+        289.648,
+        691.885
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8947018980979919,
+      "mask_pixels": 38928,
+      "bbox_pixels": 72448,
+      "mask_to_bbox_area": 0.5373233215547704,
+      "outside_bbox_fraction": 0.04040793259350596,
+      "temporal_mask_iou": 0.42675048882508726
+    },
+    {
+      "frame": 230,
+      "bbox_xyxy": [
+        6.966,
+        440.018,
+        285.652,
+        691.302
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9269735217094421,
+      "mask_pixels": 29797,
+      "bbox_pixels": 70560,
+      "mask_to_bbox_area": 0.42229308390022674,
+      "outside_bbox_fraction": 0.009698962982850622,
+      "temporal_mask_iou": 0.6886579193080741
+    },
+    {
+      "frame": 231,
+      "bbox_xyxy": [
+        6.636,
+        443.668,
+        281.656,
+        690.718
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9301649332046509,
+      "mask_pixels": 32250,
+      "bbox_pixels": 68448,
+      "mask_to_bbox_area": 0.47116058906030855,
+      "outside_bbox_fraction": 0.028,
+      "temporal_mask_iou": 0.6932376378124658
+    },
+    {
+      "frame": 232,
+      "bbox_xyxy": [
+        6.306,
+        447.318,
+        277.66,
+        690.135
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.8963074684143066,
+      "mask_pixels": 26205,
+      "bbox_pixels": 66368,
+      "mask_to_bbox_area": 0.3948439006750241,
+      "outside_bbox_fraction": 0.014348406792596833,
+      "temporal_mask_iou": 0.6604175543246698
+    },
+    {
+      "frame": 233,
+      "bbox_xyxy": [
+        5.975,
+        450.968,
+        273.664,
+        689.552
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9112542867660522,
+      "mask_pixels": 24661,
+      "bbox_pixels": 64560,
+      "mask_to_bbox_area": 0.38198574969021065,
+      "outside_bbox_fraction": 0.012854304367219497,
+      "temporal_mask_iou": 0.6577909591630544
+    },
+    {
+      "frame": 234,
+      "bbox_xyxy": [
+        5.645,
+        454.618,
+        269.668,
+        688.968
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9148168563842773,
+      "mask_pixels": 26837,
+      "bbox_pixels": 62275,
+      "mask_to_bbox_area": 0.4309433962264151,
+      "outside_bbox_fraction": 0.01605991727838432,
+      "temporal_mask_iou": 0.6977549203837404
+    },
+    {
+      "frame": 235,
+      "bbox_xyxy": [
+        5.315,
+        458.268,
+        265.672,
+        688.385
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9213504195213318,
+      "mask_pixels": 27922,
+      "bbox_pixels": 60291,
+      "mask_to_bbox_area": 0.4631205320860493,
+      "outside_bbox_fraction": 0.016796791060812263,
+      "temporal_mask_iou": 0.7927320347028973
+    },
+    {
+      "frame": 236,
+      "bbox_xyxy": [
+        4.984,
+        461.918,
+        261.676,
+        687.802
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9105978608131409,
+      "mask_pixels": 28028,
+      "bbox_pixels": 58566,
+      "mask_to_bbox_area": 0.4785711846463819,
+      "outside_bbox_fraction": 0.014663907521050379,
+      "temporal_mask_iou": 0.867988782051282
+    },
+    {
+      "frame": 237,
+      "bbox_xyxy": [
+        4.654,
+        465.568,
+        257.679,
+        687.218
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9063745737075806,
+      "mask_pixels": 21217,
+      "bbox_pixels": 56642,
+      "mask_to_bbox_area": 0.3745806998340454,
+      "outside_bbox_fraction": 0.018947070745157186,
+      "temporal_mask_iou": 0.7266224886925423
+    },
+    {
+      "frame": 238,
+      "bbox_xyxy": [
+        4.324,
+        469.217,
+        253.683,
+        686.635
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9107916355133057,
+      "mask_pixels": 17760,
+      "bbox_pixels": 54500,
+      "mask_to_bbox_area": 0.3258715596330275,
+      "outside_bbox_fraction": 0.015653153153153153,
+      "temporal_mask_iou": 0.8296484063277473
+    },
+    {
+      "frame": 239,
+      "bbox_xyxy": [
+        3.993,
+        472.867,
+        249.687,
+        686.052
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9123335480690002,
+      "mask_pixels": 16325,
+      "bbox_pixels": 53105,
+      "mask_to_bbox_area": 0.30740984841352037,
+      "outside_bbox_fraction": 0.009739663093415007,
+      "temporal_mask_iou": 0.8968779564806055
+    },
+    {
+      "frame": 240,
+      "bbox_xyxy": [
+        3.663,
+        476.517,
+        245.691,
+        685.468
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.910872757434845,
+      "mask_pixels": 17391,
+      "bbox_pixels": 51030,
+      "mask_to_bbox_area": 0.3407995296884186,
+      "outside_bbox_fraction": 0.008625150940141452,
+      "temporal_mask_iou": 0.882208451962262
+    },
+    {
+      "frame": 241,
+      "bbox_xyxy": [
+        3.333,
+        480.167,
+        241.695,
+        684.885
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9102805256843567,
+      "mask_pixels": 16297,
+      "bbox_pixels": 48995,
+      "mask_to_bbox_area": 0.3326257781406266,
+      "outside_bbox_fraction": 0.008835982082591887,
+      "temporal_mask_iou": 0.9360919540229885
+    },
+    {
+      "frame": 242,
+      "bbox_xyxy": [
+        3.002,
+        483.817,
+        237.699,
+        684.302
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9074600338935852,
+      "mask_pixels": 28287,
+      "bbox_pixels": 47470,
+      "mask_to_bbox_area": 0.59589214240573,
+      "outside_bbox_fraction": 0.012514582670484675,
+      "temporal_mask_iou": 0.5761303779121151
+    },
+    {
+      "frame": 243,
+      "bbox_xyxy": [
+        2.672,
+        487.467,
+        233.703,
+        683.718
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9137441515922546,
+      "mask_pixels": 28089,
+      "bbox_pixels": 45704,
+      "mask_to_bbox_area": 0.6145851566602486,
+      "outside_bbox_fraction": 0.008259460998967568,
+      "temporal_mask_iou": 0.993000318167356
+    },
+    {
+      "frame": 244,
+      "bbox_xyxy": [
+        2.342,
+        491.117,
+        229.707,
+        683.135
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9192748069763184,
+      "mask_pixels": 27861,
+      "bbox_pixels": 44004,
+      "mask_to_bbox_area": 0.6331469866375784,
+      "outside_bbox_fraction": 0.008327052151753347,
+      "temporal_mask_iou": 0.991599330794148
+    },
+    {
+      "frame": 245,
+      "bbox_xyxy": [
+        2.011,
+        494.767,
+        225.711,
+        682.552
+      ],
+      "source": "linear_interpolation_between_keyframes",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9203392863273621,
+      "mask_pixels": 27754,
+      "bbox_pixels": 42336,
+      "mask_to_bbox_area": 0.6555650037792895,
+      "outside_bbox_fraction": 0.008359155437054119,
+      "temporal_mask_iou": 0.9961595061196655
+    },
+    {
+      "frame": 246,
+      "bbox_xyxy": [
+        1.681,
+        498.417,
+        221.715,
+        681.968
+      ],
+      "source": "keyframe",
+      "prompt": "black robot arm",
+      "predicted_iou_score": 0.9207817316055298,
+      "mask_pixels": 27690,
+      "bbox_pixels": 40664,
+      "mask_to_bbox_area": 0.6809462915601023,
+      "outside_bbox_fraction": 0.004189237992054893,
+      "temporal_mask_iou": 0.9976940260863298
+    }
+  ]
+}

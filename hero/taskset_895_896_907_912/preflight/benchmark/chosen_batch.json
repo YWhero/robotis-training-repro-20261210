@@ -1,0 +1,168 @@
+{
+  "micro_batch": 32,
+  "effective_batch": 32,
+  "benchmark": {
+    "step": 8,
+    "micro_batch": 32,
+    "effective_batch": 32,
+    "step_seconds": [
+      0.43986730882897973,
+      0.44344526529312134,
+      0.4990794970653951,
+      0.4659675760194659,
+      0.4278175816871226,
+      0.42728607216849923
+    ],
+    "median_seconds_per_optimizer_step": 0.44165628706105053,
+    "samples_per_second": 72.45453294221217,
+    "peak_reserved_gib": 45.119140625,
+    "peak_allocated_gib": 43.95340871810913,
+    "resource_before": {
+      "cgroups": [
+        {
+          "cgroup": "/sys/fs/cgroup/system.slice/docker-c4ff42acd8f93914dec4928e5e007b9e3bab1ef9ee7e6856169109fb78fcf846.scope",
+          "limit_gib": 75.0,
+          "current_gib": 47.54832458496094,
+          "working_gib": 9.549015045166016,
+          "committed_gib": 6.054172515869141,
+          "reclaimable_file_cache_gib": 41.493431091308594
+        }
+      ],
+      "gpu_free_gib": 86.33331298828125,
+      "gpu_total_gib": 89.0,
+      "disk_free_gib": 204.00031280517578
+    }
+  },
+  "all_results": [
+    {
+      "step": 8,
+      "micro_batch": 4,
+      "effective_batch": 4,
+      "step_seconds": [
+        0.1438054428435862,
+        0.1407211422920227,
+        0.1418555909767747,
+        0.14437178103253245,
+        0.14641284896060824,
+        0.1393078239634633
+      ],
+      "median_seconds_per_optimizer_step": 0.14283051691018045,
+      "samples_per_second": 28.005219658453075,
+      "peak_reserved_gib": 30.77734375,
+      "peak_allocated_gib": 30.061912059783936,
+      "resource_before": {
+        "cgroups": [
+          {
+            "cgroup": "/sys/fs/cgroup/system.slice/docker-c4ff42acd8f93914dec4928e5e007b9e3bab1ef9ee7e6856169109fb78fcf846.scope",
+            "limit_gib": 75.0,
+            "current_gib": 69.59571838378906,
+            "working_gib": 9.339088439941406,
+            "committed_gib": 5.855915069580078,
+            "reclaimable_file_cache_gib": 63.734825134277344
+          }
+        ],
+        "gpu_free_gib": 86.33331298828125,
+        "gpu_total_gib": 89.0,
+        "disk_free_gib": 191.0231056213379
+      }
+    },
+    {
+      "step": 8,
+      "micro_batch": 8,
+      "effective_batch": 8,
+      "step_seconds": [
+        0.22948374273255467,
+        0.2232170426286757,
+        0.19610425690189004,
+        0.1704022684134543,
+        0.17009437596425414,
+        0.18017448298633099
+      ],
+      "median_seconds_per_optimizer_step": 0.1881393699441105,
+      "samples_per_second": 42.52166892222778,
+      "peak_reserved_gib": 32.748046875,
+      "peak_allocated_gib": 31.926055431365967,
+      "resource_before": {
+        "cgroups": [
+          {
+            "cgroup": "/sys/fs/cgroup/system.slice/docker-c4ff42acd8f93914dec4928e5e007b9e3bab1ef9ee7e6856169109fb78fcf846.scope",
+            "limit_gib": 75.0,
+            "current_gib": 47.581459045410156,
+            "working_gib": 9.578693389892578,
+            "committed_gib": 6.098407745361328,
+            "reclaimable_file_cache_gib": 41.48096466064453
+          }
+        ],
+        "gpu_free_gib": 86.33331298828125,
+        "gpu_total_gib": 89.0,
+        "disk_free_gib": 213.29322814941406
+      }
+    },
+    {
+      "step": 8,
+      "micro_batch": 16,
+      "effective_batch": 16,
+      "step_seconds": [
+        0.30795376375317574,
+        0.2529802289791405,
+        0.25663686031475663,
+        0.25817996775731444,
+        0.2593422229401767,
+        0.2627393137663603
+      ],
+      "median_seconds_per_optimizer_step": 0.2587610953487456,
+      "samples_per_second": 61.8330973535105,
+      "peak_reserved_gib": 36.642578125,
+      "peak_allocated_gib": 35.720805168151855,
+      "resource_before": {
+        "cgroups": [
+          {
+            "cgroup": "/sys/fs/cgroup/system.slice/docker-c4ff42acd8f93914dec4928e5e007b9e3bab1ef9ee7e6856169109fb78fcf846.scope",
+            "limit_gib": 75.0,
+            "current_gib": 47.56156539916992,
+            "working_gib": 9.557868957519531,
+            "committed_gib": 6.071773529052734,
+            "reclaimable_file_cache_gib": 41.4885368347168
+          }
+        ],
+        "gpu_free_gib": 86.33331298828125,
+        "gpu_total_gib": 89.0,
+        "disk_free_gib": 213.29370880126953
+      }
+    },
+    {
+      "step": 8,
+      "micro_batch": 32,
+      "effective_batch": 32,
+      "step_seconds": [
+        0.43986730882897973,
+        0.44344526529312134,
+        0.4990794970653951,
+        0.4659675760194659,
+        0.4278175816871226,
+        0.42728607216849923
+      ],
+      "median_seconds_per_optimizer_step": 0.44165628706105053,
+      "samples_per_second": 72.45453294221217,
+      "peak_reserved_gib": 45.119140625,
+      "peak_allocated_gib": 43.95340871810913,
+      "resource_before": {
+        "cgroups": [
+          {
+            "cgroup": "/sys/fs/cgroup/system.slice/docker-c4ff42acd8f93914dec4928e5e007b9e3bab1ef9ee7e6856169109fb78fcf846.scope",
+            "limit_gib": 75.0,
+            "current_gib": 47.54832458496094,
+            "working_gib": 9.549015045166016,
+            "committed_gib": 6.054172515869141,
+            "reclaimable_file_cache_gib": 41.493431091308594
+          }
+        ],
+        "gpu_free_gib": 86.33331298828125,
+        "gpu_total_gib": 89.0,
+        "disk_free_gib": 204.00031280517578
+      }
+    }
+  ],
+  "selection": "within 5% of best samples/s, smallest microbatch; reserved VRAM <73GiB",
+  "final_gradient_accumulation_steps": 1
+}

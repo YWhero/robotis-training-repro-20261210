@@ -1,0 +1,42 @@
+{
+  "repo": "HYHero/Task_000726_000729_Place_PaperTowelRoll_On_Holder_lerobot_v3_right_arm_filtered",
+  "revision": "c321431eb3c2f397ea0db4284cfa81e97318627e",
+  "files": [
+    {
+      "path": "meta/info.json",
+      "bytes": 4481,
+      "sha256": "df5a06af1cf93b79f24aba54df750f41d246a0d868d697ba939cb78b5f8bd835"
+    },
+    {
+      "path": "meta/episodes/chunk-000/file-000.parquet",
+      "bytes": 1342877,
+      "sha256": "5210825241de7e3f1fd0c6ad9b409b905f881fbd3ea64c9793103c39306d4714"
+    },
+    {
+      "path": "meta/tasks.parquet",
+      "bytes": 2067,
+      "sha256": "917f20111699d40347df319b4e38802fed3f9f860429365f82f89d27c53edea2"
+    },
+    {
+      "path": "meta/subtasks.parquet",
+      "bytes": 1948,
+      "sha256": "72effb7e9fff44e24d8e71dab30078f663c5a2072b6f7540724e68c07ea34dbe"
+    },
+    {
+      "path": "meta/quality/right_arm_filter_manifest.json",
+      "bytes": 17249,
+      "sha256": "a0160e810f62796b00e1d08bdc4321d43bfedd236e3e944cbc923f514a00552c"
+    },
+    {
+      "path": "meta/quality/right_arm_trajectory_report.json",
+      "bytes": 521644,
+      "sha256": "ba0f8ce804c460ba7edf95a54e8f99a10f87eb2a5179afd45be948f0c60cf9bb"
+    },
+    {
+      "path": "data/chunk-000/file-000.parquet",
+      "bytes": 6087805,
+      "sha256": "f0b3f2fe8c207798a3cf159063464288353d1350806478afd43846b33e27ae4b"
+    }
+  ],
+  "limitation": "406-episode public v3 derivative; historical training used 384 episodes. Not an exact training-data reproduction."
+}

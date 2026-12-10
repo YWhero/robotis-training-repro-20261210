@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "checked_at_kst": "2026-10-02T17:06:54.744046+09:00",
+  "scope": "Retained top-level workspace setup and resume recipes, tune launchers/configs/scripts, and explicitly allowlisted source-only helpers inside excluded payload directories. Modified main GR00T source and installed package patches are recorded in the linked manifests.",
+  "training_setup_file_count": 59,
+  "training_setup_files": [
+    {
+      "source": "/root/groot_workspace/analyze_groot_loss.py",
+      "target_relative_path": "groot_workspace/analyze_groot_loss.py",
+      "size": 19222,
+      "sha256": "9cef8cdf3e64d9170a1774d89f4d78d74778fdda3cfbb50aca36800d3b41b9ee"
+    },
+    {
+      "source": "/root/groot_workspace/checkpoints/Groot-n17-PaperTowelRoll-Tasks726-729-RightArmOnly-Filtered-Step4000-Recovery/experiment_cfg/conf.yaml",
+      "target_relative_path": "groot_workspace/training_config_snapshots/Groot-n17-PaperTowelRoll-Tasks726-729-RightArmOnly-Filtered-Step4000-Recovery/conf.yaml",
+      "size": 5194,
+      "sha256": "46062d2860818539a160ec3a50eb2dc09c8f79c9e5bd2a9436e0027f4faf3fa0"
+    },
+    {
+      "source": "/root/groot_workspace/checkpoints/Groot-n17-PaperTowelRoll-Tasks726-729-RightArmOnly-Filtered-Step4000-Recovery/experiment_cfg/config.yaml",
+      "target_relative_path": "groot_workspace/training_config_snapshots/Groot-n17-PaperTowelRoll-Tasks726-729-RightArmOnly-Filtered-Step4000-Recovery/config.yaml",
+      "size": 6389,
+      "sha256": "8bf6a1140276876252b628e3aabd1fe2f12b62b3a17e50cfdd282f9bc6aaab27"
+    },
+    {
+      "source": "/root/groot_workspace/checkpoints/Groot-n17-PaperTowelRoll-Tasks726-729-RightArmOnly-Filtered/experiment_cfg/conf.yaml",
+      "target_relative_path": "groot_workspace/training_config_snapshots/Groot-n17-PaperTowelRoll-Tasks726-729-RightArmOnly-Filtered/conf.yaml",
+      "size": 5178,
+      "sha256": "6c9973d84bf2566b85380789211a883bfd41d97f48ad493900851cc156f3a964"
+    },
+    {
+      "source": "/root/groot_workspace/checkpoints/Groot-n17-PaperTowelRoll-Tasks726-729-RightArmOnly-Filtered/experiment_cfg/config.yaml",
+      "target_relative_path": "groot_workspace/training_config_snapshots/Groot-n17-PaperTowelRoll-Tasks726-729-RightArmOnly-Filtered/config.yaml",
+      "size": 6372,
+      "sha256": "bfff813aacf71c2b171f9fbbfebbd5d695e6fcaa8f45d17c5d85031d1db05541"
+    },
+    {
+      "source": "/root/groot_workspace/checkpoints/Groot-n17-PaperTowelRoll-Tasks730-732-733-RightArmOnly/experiment_cfg/conf.yaml",
+      "target_relative_path": "groot_workspace/training_config_snapshots/Groot-n17-PaperTowelRoll-Tasks730-732-733-RightArmOnly/conf.yaml",
+      "size": 5117,
+      "sha256": "7abcc940dcb36db06e1fb90f4c89473f6cc49424ae13f636041d033bf6915539"
+    },
+    {
+      "source": "/root/groot_workspace/checkpoints/Groot-n17-PaperTowelRoll-Tasks730-732-733-RightArmOnly/experiment_cfg/config.yaml",
+      "target_relative_path": "groot_workspace/training_config_snapshots/Groot-n17-PaperTowelRoll-Tasks730-732-733-RightArmOnly/config.yaml",
+      "size": 6311,
+      "sha256": "56e410db08831293d6a86b92903b8ee6cd25f0e64918f881d8d5be7fe0d93b44"
+    },
+    {
+      "source": "/root/groot_workspace/datasets/download_manifest.py",
+      "target_relative_path": "groot_workspace/data_tools/download_manifest.py",
+      "size": 8584,
+      "sha256": "4bca2c42c9181399bba4bc6f69e8c70d70c28c4ad1693722312fe59e3a661e6c"
+    },
+    {
+      "source": "/root/groot_workspace/download_manifest.py",
+      "target_relative_path": "groot_workspace/download_manifest.py",
+      "size": 3024,
+      "sha256": "5917da9440f55a2866c95a435a5b9e8bc768f00753269b3595a034eb5fec4866"
+    },
+    {
+      "source": "/root/groot_workspace/filter_right_arm_trajectories.py",
+      "target_relative_path": "groot_workspace/filter_right_arm_trajectories.py",
+      "size": 19207,
+      "sha256": "6a898abeca81928e2f90b1453e1445bbffa60f3d1f7037481bb16097b4a3f381"
+    },
+    {
+      "source": "/root/groot_workspace/groot_n17_modality_config.py",
+      "target_relative_path": "groot_workspace/groot_n17_modality_config.py",
+      "size": 2009,
+      "sha256": "87c98d1d8118344178cc35935a3af729fcee54f3418c160b5985be85fadfeccc"
+    },
+    {
+      "source": "/root/groot_workspace/groot_n17_modality_config_3cam.py",
+      "target_relative_path": "groot_workspace/groot_n17_modality_config_3cam.py",
+      "size": 1366,
+      "sha256": "6d6bda4fd063acb91e32749c24dcf0aeaef3b082f3bb6aa7d908441adc95f39c"
+    },
+    {
+      "source": "/root/groot_workspace/groot_n17_modality_config_3cam_right_arm_only.py",
+      "target_relative_path": "groot_workspace/groot_n17_modality_config_3cam_right_arm_only.py",
+      "size": 1164,
+      "sha256": "f550ebb5c4062a011d1ed00aaf6d351ed01e7b8c1273896de8297885704753e7"
+    },
+    {
+      "source": "/root/groot_workspace/left_arm_fixed_pose.json",
+      "target_relative_path": "groot_workspace/left_arm_fixed_pose.json",
+      "size": 1259,
+      "sha256": "e99790f385c30aa6e50f018f5cc8d3ce42d7e4fcd43c4ed570e469145d7054f9"
+    },
+    {
+      "source": "/root/groot_workspace/merge_371_372_orange_datasets.py",
+      "target_relative_path": "groot_workspace/merge_371_372_orange_datasets.py",
+      "size": 6672,
+      "sha256": "9ce83f1af72717cbe254b9441c15a9c02dad2622585605b61d871b8583400755"
+    },
+    {
+      "source": "/root/groot_workspace/merge_730_732_733_datasets.py",
+      "target_relative_path": "groot_workspace/merge_730_732_733_datasets.py",
+      "size": 6242,
+      "sha256": "188a217234b06e8c9a20b30798f64ec153c9153a2fc8c9d593271c3b2dea7f35"
+    },
+    {
+      "source": "/root/groot_workspace/merge_five_trash_datasets.py",
+      "target_relative_path": "groot_workspace/merge_five_trash_datasets.py",
+      "size": 9859,
+      "sha256": "c438a655c59909a457c62de7983e4308f391bf5a1ca09266cf226b3e4ef9b0c5"
+    },
+    {
+      "source": "/root/groot_workspace/merge_four_coffee_can_datasets.py",
+      "target_relative_path": "groot_workspace/merge_four_coffee_can_datasets.py",
+      "size": 7078,
+      "sha256": "3716f01582a3737475cba675e83d64e108aae8ff9c35cfcff11b846f48cfaf67"
+    },
+    {
+      "source": "/root/groot_workspace/merge_lerobot_datasets.py",
+      "target_relative_path": "groot_workspace/merge_lerobot_datasets.py",
+      "size": 6167,
+      "sha256": "c064d36711ccfa6ead3abf25d1767e87499e9092498c9d29c5b563c961c5ec9c"
+    },
+    {
+      "source": "/root/groot_workspace/modality.json",
+      "target_relative_path": "groot_workspace/modality.json",
+      "size": 1071,
+      "sha256": "a537b02a54138ea1e64001085172cfa03812b23074b37bd57db51c3fffb724b0"
+    },
+    {
+      "source": "/root/groot_workspace/modality_3cam.json",
+      "target_relative_path": "groot_workspace/modality_3cam.json",
+      "size": 824,
+      "sha256": "629ef91b2af00a1fa7559cef50e27fd32887d939dc78097aa46b39d7f742350e"
+    },
+    {
+      "source": "/root/groot_workspace/modality_3cam_right_arm_only.json",
+      "target_relative_path": "groot_workspace/modality_3cam_right_arm_only.json",
+      "size": 746,
+      "sha256": "2b2718548abe059c9d641c682f5b0993c20407d7b7ddfc9cfd01788de4338f84"
+    },
+    {
+      "source": "/root/groot_workspace/package_upload_step4000.py",
+      "target_relative_path": "groot_workspace/package_upload_step4000.py",
+      "size": 5494,
+      "sha256": "2735e6e52ef9896e41355a953d049a3a991c3e7937e75a0eac1fcfba6a26b230"
+    },
+    {
+      "source": "/root/groot_workspace/patch_qwen3_vl_b300.py",
+      "target_relative_path": "groot_workspace/patch_qwen3_vl_b300.py",
+      "size": 3358,
+      "sha256": "ed5c028635dacaf2ed162c36ce36f245998bad6eacb93c5109345ce503ec80bb"
+    },
+    {
+      "source": "/root/groot_workspace/prepare_groot_n17_dataset.py",
+      "target_relative_path": "groot_workspace/prepare_groot_n17_dataset.py",
+      "size": 5125,
+      "sha256": "46d5c7c44b0e57ab6980fa2af06bbb15470e173c3e08d73b021bd1ea2b615457"
+    },
+    {
+      "source": "/root/groot_workspace/queue_groot_n17_726_729_after_current.sh",
+      "target_relative_path": "groot_workspace/queue_groot_n17_726_729_after_current.sh",
+      "size": 14459,
+      "sha256": "0c846a97f521fa6fc20ecbea702a979497298e531865241904113530adde7c67"
+    },
+    {
+      "source": "/root/groot_workspace/recover_to_step4000.sh",
+      "target_relative_path": "groot_workspace/recover_to_step4000.sh",
+      "size": 1893,
+      "sha256": "409a9630625574e88e8eab5b766d1966478f5b2a14a327d245847ae894353759"
+    },
+    {
+      "source": "/root/groot_workspace/resume_4000/RESUME.md",
+      "target_relative_path": "groot_workspace/resume_4000/RESUME.md",
+      "size": 5579,
+      "sha256": "d1b52fbd0b31795ea993d7ab8949954b212414cab64050c1b6bbb54a7e21c281"
+    },
+    {
+      "source": "/root/groot_workspace/resume_4000/dataset_manifest.json",
+      "target_relative_path": "groot_workspace/resume_4000/dataset_manifest.json",
+      "size": 406808,
+      "sha256": "e32b0e33f140ec4255d1f06e53173aa43e14d9bf9586be43a0bc5a71b8cf3953"
+    },
+    {
+      "source": "/root/groot_workspace/resume_4000/groot_n17_modality_config_3cam_right_arm_only.py",
+      "target_relative_path": "groot_workspace/resume_4000/groot_n17_modality_config_3cam_right_arm_only.py",
+      "size": 1164,
+      "sha256": "f550ebb5c4062a011d1ed00aaf6d351ed01e7b8c1273896de8297885704753e7"
+    },
+    {
+      "source": "/root/groot_workspace/resume_4000/left_arm_fixed_pose.json",
+      "target_relative_path": "groot_workspace/resume_4000/left_arm_fixed_pose.json",
+      "size": 1259,
+      "sha256": "e99790f385c30aa6e50f018f5cc8d3ce42d7e4fcd43c4ed570e469145d7054f9"
+    },
+    {
+      "source": "/root/groot_workspace/resume_4000/modality_3cam_right_arm_only.json",
+      "target_relative_path": "groot_workspace/resume_4000/modality_3cam_right_arm_only.json",
+      "size": 746,
+      "sha256": "2b2718548abe059c9d641c682f5b0993c20407d7b7ddfc9cfd01788de4338f84"
+    },
+    {
+      "source": "/root/groot_workspace/resume_4000/patch_qwen3_vl_b300.py",
+      "target_relative_path": "groot_workspace/resume_4000/patch_qwen3_vl_b300.py",
+      "size": 3358,
+      "sha256": "ed5c028635dacaf2ed162c36ce36f245998bad6eacb93c5109345ce503ec80bb"
+    },
+    {
+      "source": "/root/groot_workspace/resume_4000/recovery_context.json",
+      "target_relative_path": "groot_workspace/resume_4000/recovery_context.json",
+      "size": 604,
+      "sha256": "a279ce5b9de6d0b3fb0f12d3cecb0acd5928f04cc331b4ec3fc02a44d2d04b9c"
+    },
+    {
+      "source": "/root/groot_workspace/resume_4000/requirements_snapshot.txt",
+      "target_relative_path": "groot_workspace/resume_4000/requirements_snapshot.txt",
+      "size": 2824,
+      "sha256": "08c0a481816f5693a7ea2bf2d093925c83e3b4b1b34e73e83eb6711ba40a722b"
+    },
+    {
+      "source": "/root/groot_workspace/resume_4000/resume_training.sh",
+      "target_relative_path": "groot_workspace/resume_4000/resume_training.sh",
+      "size": 2900,
+      "sha256": "c6457d40a9c285c0734d75144238a01ed68c3822ebca7ccb56428523e29a2f8a"
+    },
+    {
+      "source": "/root/groot_workspace/resume_4000/setup_environment.sh",
+      "target_relative_path": "groot_workspace/resume_4000/setup_environment.sh",
+      "size": 1060,
+      "sha256": "c2fb488a7fec54ce72db95d911a6969142723b754a7b9254b517fc8694525bb0"
+    },
+    {
+      "source": "/root/groot_workspace/resume_4000/validate_resume_checkpoint.py",
+      "target_relative_path": "groot_workspace/resume_4000/validate_resume_checkpoint.py",
+      "size": 2620,
+      "sha256": "c83548427147adf02a213cb8571b98facb4ff1226b3ba42c8081fce6bb131937"
+    },
+    {
+      "source": "/root/groot_workspace/retain_recovery_checkpoints.py",
+      "target_relative_path": "groot_workspace/retain_recovery_checkpoints.py",
+      "size": 1377,
+      "sha256": "d9fca4bfcfbb08599be17914494ca3a3325f5a30528aac56023917623fd5ab0b"
+    },
+    {
+      "source": "/root/groot_workspace/run.sh",
+      "target_relative_path": "groot_workspace/run.sh",
+      "size": 922,
+      "sha256": "4fdd9416af828d0b9477e86c8b4f95d69fab7d59c9892df28edc48374c87cb4e"
+    },
+    {
+      "source": "/root/groot_workspace/smoke_native_resume.py",
+      "target_relative_path": "groot_workspace/smoke_native_resume.py",
+      "size": 4381,
+      "sha256": "f53722e113ebd0be5e33ff93a7f1788882909f3b96d0b006aa04b713ee152944"
+    },
+    {
+      "source": "/root/groot_workspace/train_groot_n17.sh",
+      "target_relative_path": "groot_workspace/train_groot_n17.sh",
+      "size": 9132,
+      "sha256": "b0122a29627a93f981385ab9088f5ff84617c8a90ea36dd0735c483a91a38f4d"
+    },
+    {
+      "source": "/root/groot_workspace/train_groot_n17_3cam_mask_vlm.sh",
+      "target_relative_path": "groot_workspace/train_groot_n17_3cam_mask_vlm.sh",
+      "size": 9487,
+      "sha256": "cb912bce40318f4a86d6e3f19623b5cbd486365805a310f8509b01f036622226"
+    },
+    {
+      "source": "/root/groot_workspace/train_groot_n17_726_729_right_arm_only.sh",
+      "target_relative_path": "groot_workspace/train_groot_n17_726_729_right_arm_only.sh",
+      "size": 9511,
+      "sha256": "4d8ac1ff7daa3e64229d736af142585b2b0ec6b93582eb218a84c0608d8b14d7"
+    },
+    {
+      "source": "/root/groot_workspace/train_with_step_stop.py",
+      "target_relative_path": "groot_workspace/train_with_step_stop.py",
+      "size": 1786,
+      "sha256": "df6106e80d6aaff05886491f8f3416fb93fb12e074d518a2240c558381265bed"
+    },
+    {
+      "source": "/root/groot_workspace/trim_static_lerobot_dataset.py",
+      "target_relative_path": "groot_workspace/trim_static_lerobot_dataset.py",
+      "size": 14300,
+      "sha256": "423c8d8abb109e16fa590f4c83c2f0b0cc7494513e98613c9f772136c4af9a65"
+    },
+    {
+      "source": "/root/groot_workspace/upload_groot_checkpoint_to_hf.py",
+      "target_relative_path": "groot_workspace/upload_groot_checkpoint_to_hf.py",
+      "size": 8832,
+      "sha256": "abe2997c10198138fe429f2ebcd69f5fc0970d687e7c0b35d8ad9584f7ea4e8c"
+    },
+    {
+      "source": "/root/grootn1.7_tune/README_TRAINING.md",
+      "target_relative_path": "grootn1.7_tune/README_TRAINING.md",
+      "size": 2175,
+      "sha256": "0b4686acf222bf43c47b061ab41f51bb74dc63c2b7ed1cc038fe21666011f1b6"
+    },
+    {
+      "source": "/root/grootn1.7_tune/checkpoints/Groot-n17-pickup-trash-3cam-arms16-h20-basevision/experiment_cfg/conf.yaml",
+      "target_relative_path": "grootn1.7_tune/training_config_snapshots/Groot-n17-pickup-trash-3cam-arms16-h20-basevision/conf.yaml",
+      "size": 5196,
+      "sha256": "204ff9b1c49b048c73da4d01be75b7fb226e494f791f9c9f8db3865a3f1a84be"
+    },
+    {
+      "source": "/root/grootn1.7_tune/checkpoints/Groot-n17-pickup-trash-3cam-arms16-h20-basevision/experiment_cfg/config.yaml",
+      "target_relative_path": "grootn1.7_tune/training_config_snapshots/Groot-n17-pickup-trash-3cam-arms16-h20-basevision/config.yaml",
+      "size": 6437,
+      "sha256": "4c627787e9f5665d5e793e04fbc1f3d02914dd7e172ecde7578a902b2a294728"
+    },
+    {
+      "source": "/root/grootn1.7_tune/checkpoints/Groot-n17-pickup-trash-3cam-arms16-h20-stage1vision/experiment_cfg/conf.yaml",
+      "target_relative_path": "grootn1.7_tune/training_config_snapshots/Groot-n17-pickup-trash-3cam-arms16-h20-stage1vision/conf.yaml",
+      "size": 5256,
+      "sha256": "5b98c8545c9bfc502f12ea2608afd73be16ab298e442d31c35efe9d1ae35be26"
+    },
+    {
+      "source": "/root/grootn1.7_tune/checkpoints/Groot-n17-pickup-trash-3cam-arms16-h20-stage1vision/experiment_cfg/config.yaml",
+      "target_relative_path": "grootn1.7_tune/training_config_snapshots/Groot-n17-pickup-trash-3cam-arms16-h20-stage1vision/config.yaml",
+      "size": 6497,
+      "sha256": "e4a5e3d48b634d5b8a6f0eb383b564048a51a7528d750214cce0d57b5f6061b4"
+    },
+    {
+      "source": "/root/grootn1.7_tune/configs/groot_n17_3cam_arms16_h20_config.py",
+      "target_relative_path": "grootn1.7_tune/configs/groot_n17_3cam_arms16_h20_config.py",
+      "size": 1317,
+      "sha256": "5c56bd5fd8e7031bbe3e8d3cde978972c524b6ae7e54618b7f3cf76f35eb845c"
+    },
+    {
+      "source": "/root/grootn1.7_tune/configs/groot_n17_3cam_arms16_h40_config.py",
+      "target_relative_path": "grootn1.7_tune/configs/groot_n17_3cam_arms16_h40_config.py",
+      "size": 1435,
+      "sha256": "4c34aa16487ee77f19b88213b94cf4b94ca69c40adc2af31bdda0090c19593c0"
+    },
+    {
+      "source": "/root/grootn1.7_tune/configs/modality_3cam_arms16.json",
+      "target_relative_path": "grootn1.7_tune/configs/modality_3cam_arms16.json",
+      "size": 823,
+      "sha256": "1a8051dd066ebed982be97e51b49c0e4faf8ab1f85443f78a6512fa35da6a99a"
+    },
+    {
+      "source": "/root/grootn1.7_tune/scripts/verify_stage1_checkpoint.py",
+      "target_relative_path": "grootn1.7_tune/scripts/verify_stage1_checkpoint.py",
+      "size": 4120,
+      "sha256": "0df029243062b341a683538c5e2cd394e7ed4b879975975f8f077155486031bd"
+    },
+    {
+      "source": "/root/grootn1.7_tune/train_groot_n17_3cam_arms16_h20_basevision.sh",
+      "target_relative_path": "grootn1.7_tune/train_groot_n17_3cam_arms16_h20_basevision.sh",
+      "size": 580,
+      "sha256": "e48edff3f96601462cc9a47f5aa885536b2d31aeb44113c5b87897a331b36bfd"
+    },
+    {
+      "source": "/root/grootn1.7_tune/train_groot_n17_3cam_arms16_h20_stage1vision.sh",
+      "target_relative_path": "grootn1.7_tune/train_groot_n17_3cam_arms16_h20_stage1vision.sh",
+      "size": 588,
+      "sha256": "44345672c77aa26a5fcba81dac946efc712eb2cc7c21899b261fe2a0f7bae48a"
+    },
+    {
+      "source": "/root/grootn1.7_tune/train_groot_n17_3cam_arms16_h40_stage1vision.sh",
+      "target_relative_path": "grootn1.7_tune/train_groot_n17_3cam_arms16_h40_stage1vision.sh",
+      "size": 11649,
+      "sha256": "46da2a0074f5761ee6cd9f753cd93dd49eeda8ecd206631b133e575b275aebb2"
+    }
+  ],
+  "source_overrides_manifest": "transfer_manifest.json:public_source_local_overrides",
+  "package_patches_manifest": "environment_rebuild_manifest.json:must_transfer_local_patches",
+  "source_archive_check": {
+    "source": "/root/groot_workspace/resume_4000/gr00t_training_source.tar.gz",
+    "file_count": 79,
+    "dataset_or_weight_payloads": 0,
+    "direct_transfer": false,
+    "reconstruction": "public_source_audit.json:resume_source_archive"
+  },
+  "retained_symlinks": [],
+  "validation": "Required files exist and current hashes recorded. Inventory does not claim destination runnable training or successful full checkpoint resume.",
+  "tune_source_override_manifest": "transfer_manifest.json:tune_source_local_overrides"
+}

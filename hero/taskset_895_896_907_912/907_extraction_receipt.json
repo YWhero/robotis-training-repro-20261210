@@ -1,0 +1,9 @@
+{
+  "task": "907",
+  "dataset_id": "Task_000907_Pick_New_PaperTowelRoll_From_Basket_KJM_PTH_MCAP",
+  "archive_sha256": "5d07698cd23f7f63a3236d5c12fbf2be86822831c7bb64eb82e3ab8ca86f7784",
+  "archive_bytes": 2061431155,
+  "uncompressed_bytes": 2061121719,
+  "member_count": 2101,
+  "destination": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/data/taskset_895_896_907_912/raw/907"
+}

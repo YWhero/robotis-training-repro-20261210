@@ -1,0 +1,89 @@
+{
+  "run": "whitepad_relative_2d_mi01_35k_20261203",
+  "created_at_kst": "2026-12-03T16:52:44.888915+09:00",
+  "archive": {
+    "repo_id": "Dongkkka/Task905-943-GR00T-WhitePad-Direct-AdaLN-MI01-35k-20261203",
+    "visibility": "public",
+    "validation_and_latest_steps": 5000,
+    "milestone_steps": 10000,
+    "final_step": 35000,
+    "cleanup": "Remove local checkpoint only after remote file size and SHA-256 verification",
+    "checkpoint_prefix": "train_relative_2d",
+    "index_path": "train_relative_2d/checkpoint_index.json"
+  },
+  "training": {
+    "source_commit": "a58fb48d005d0a8a35d652a88f1d25239db66dc2",
+    "base_model": "nvidia/GR00T-N1.7-3B",
+    "base_revision": "2fc962b973bccdd5d8ce4f67cc63b264d6886495",
+    "pad_only_vlm_overlay_sha256": "ac67b2d60f9584191f029e06175e65986970051a36307dfe0598ffb1613f657a",
+    "tasks": [
+      905,
+      943
+    ],
+    "train_episodes": 156,
+    "validation_episodes": 18,
+    "rgb": "cam_left_head, 256x256, no letterbox",
+    "attention_grounding": {
+      "llm_layer_index": 15,
+      "mlp_dims": [
+        4,
+        256,
+        1536
+      ],
+      "fallback_mlp_dims": [
+        2,
+        256,
+        1536
+      ],
+      "mlp_input": [
+        "pad_x",
+        "pad_y",
+        "pad_x-hand_x",
+        "pad_y-hand_y"
+      ],
+      "fallback_blend": "shared projections; smoothstep on Euclidean distance beyond the image",
+      "outside_margin_px_at_256": 16,
+      "hand_pixel_convention": "normalized -1 to 1 image edges",
+      "max_joint_bracket_ms": 30,
+      "joint_availability_cutoff": "recorded RGB receipt"
+    },
+    "loss": "action FM + 0.1 TTG Huber + 0.1 latent recovery NLL",
+    "batch": 128,
+    "steps": 35000,
+    "learning_rate": 2e-05,
+    "warmup_steps": 1000,
+    "initialization": "fresh optimizer at step 0 from the pinned GR00T base and pad-only VLM overlay"
+  },
+  "sources_sha256": {
+    "gr00t/configs/data/data_config.py": "145993c4dbeb7e20506bc596cdf65e4bd3776e1a926fee6fbd3745833828fd3d",
+    "gr00t/configs/model/gr00t_n1d7.py": "bc8a0e4c4a0f21e554363f0c218c932f93540ce44f81f507e0e617c1df409ea0",
+    "gr00t/data/dataset/factory.py": "c7c192ec15895a5225f6d256f1ad253a614d7f45559723182e49d82b573685bb",
+    "gr00t/data/dataset/lerobot_episode_loader.py": "34f0796ceea5ea1378ff0f7980e39621803b524878dab6ac00020149107ec6c6",
+    "gr00t/data/dataset/sharded_single_step_dataset.py": "58afbf8d6411fd2f1ba03491b156bdacdc44ca9a08d5e73c13a86800f8fa11b3",
+    "gr00t/model/gr00t_n1d7/gr00t_n1d7.py": "c306a2e32b83870e16d75c5a2b0ef374e3be217f81b66a925b95a53fc0a1702e",
+    "gr00t/model/gr00t_n1d7/processing_gr00t_n1d7.py": "0e7ffdb0e65d7e216679b8ccdf3804b4b2665fc9bb4060087659b71f694103f8",
+    "gr00t/model/gr00t_n1d7/setup.py": "d218ec381d37fc441d7bbbe7ddf0d492784aa67229acf1e4005a4bfe0ecd0540",
+    "gr00t/model/modules/attention_grounding.py": "a51f403e987ff97fd86876da5ca91d1d142d5c34d9e73d9772849b9859a9b156",
+    "gr00t/model/modules/dit.py": "a5f20ce97deb5fcfe29206b7b3d90cd33731dffb555bb12851485948e993e907",
+    "gr00t/model/modules/qwen3_backbone.py": "782e08685e79772ab11412556ad8bd7f17c1608ecdd414face6b83f910256a4a",
+    "gr00t/policy/gr00t_policy.py": "180a7212f3f3ec477fd6b46837304124bfd24c0522355e80e375f0e505f78874",
+    "scripts/masked_sequence/action.py": "bcf7c513b044653adfead881501eaa939dcd50fa235a6ef18f35c9f96ac53529",
+    "scripts/masked_sequence/archive_index.py": "3c9bd18510bc7b71018a86fb8e608fc9391fc3ae656438797acc145111dee3d1",
+    "scripts/masked_sequence/attention.py": "b6f86df3dab0b0692df7cc195354f528c38475d7b96043ccd6619f55051c0f07",
+    "scripts/masked_sequence/local_retention.py": "e74c7e0846c5fa964d15e84f5e9afc9d7fb6a5cbaa78372e9a5381c24d803da1",
+    "scripts/train_task905_ttg.py": "67ad31c11cb61bab342b44b3e4e3fcd26ea85d1cd606ca0cbeb9fb4a57ca34b2",
+    "scripts/ttg_env.sh": "245b07f349b6f6ddb9229b1f2d17e222ad922412e17aff5193fe872d28938746",
+    "tests/gr00t/model/test_relative_grounding.py": "212fd72f2cf326acf0b9f465b9e6efa6630b3b118381bd4dc6118d78430146b5"
+  },
+  "launcher_sha256": "477de605e0587576d7eafd84cbb61805480361caecd80c34aaa6c1ab2a8f3ace",
+  "workspace_sha256": {
+    "prepare_hand_points.py": "23ba9a48c688e9eaf633728dd3735a16601a5a05509259a96998a1dcf42be729",
+    "switch_to_relative_action.py": "b5307c3b3f6de78d35b244f90829e66224ee8826fc00948dd84456c0ff6acc7d",
+    "launch_relative_action.sh": "477de605e0587576d7eafd84cbb61805480361caecd80c34aaa6c1ab2a8f3ace"
+  },
+  "hand_points_sha256": {
+    "train.npz": "5618533f086d686e536005fe125c132557aca96e6436057a499d6442929a04dc",
+    "validation.npz": "6bb239a318d189f0ee61d21f6cb3aaeb2c53cdc4a0844209ad544acb9a5a2df8",
+    "receipt.json": "483c755e4fe4df9e07ab9b6f05588a9595b42e40e44603b74b0ffbcb3dc4f899"
+  }
+}

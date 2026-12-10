@@ -1,0 +1,13 @@
+{
+  "wandb": {
+    "state": "running",
+    "url": "https://wandb.ai/youngwoong95-hanyang-university/hero-groot-paper-towel/runs/53ebfec511da",
+    "global_step": 290
+  },
+  "huggingface": {
+    "repo": "Dongkkka/GR00T-N1.7-PaperTowelBasket-895-896-907-912-RightArm8-150k-20261105",
+    "public": true,
+    "revision": "11e7f3c1e245a4e60671bbb20090dc4aca900563",
+    "files": 23
+  }
+}

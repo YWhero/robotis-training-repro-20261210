@@ -1,0 +1,10 @@
+{
+  "checked_at_kst": "2026-10-15T12:30:43.791386+09:00",
+  "dataset_id": "Task_000809_Place_PaperTowelRoll_On_Holder_KJM_lerobot",
+  "manifest_generated_at_utc": "2026-10-15T03:27:39.882Z",
+  "size_bytes": 719089547,
+  "sha256": "17a8bda22b08d47c71400c6c2aa3d9535d4cd911bc531381711b0e79d95fc3e9",
+  "same_payload_as_previously_verified_download": true,
+  "verification_method": "Compare newly fetched manifest SHA256 and size with original manifest for the previously downloaded and checksum-verified archive. No redundant payload download.",
+  "training_action": "Continue existing run unchanged with Task809 raw episodes0-19 and all four other sources. Task809 raw episodes20-98 remain excluded due to unresolved video/numeric identity mismatch."
+}

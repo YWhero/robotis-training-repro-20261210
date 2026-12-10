@@ -1,0 +1,14 @@
+{
+  "mode": "off",
+  "frame": 220,
+  "task": 905,
+  "episode": 5,
+  "checkpoint": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/Isaac-GR00T-ttg/outputs/visionkl_ttg_20261125/resume_staging/checkpoint-20000",
+  "seed": 905943,
+  "swap_xy": null,
+  "plan": {},
+  "action_units": "normalized 54 SH5 joint channels",
+  "mae_vs_target": {
+    "target": 0.0
+  }
+}

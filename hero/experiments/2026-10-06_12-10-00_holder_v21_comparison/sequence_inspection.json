@@ -1,0 +1,206 @@
+[
+  {
+    "dataset": "726_729",
+    "episode": 0,
+    "frames": [
+      45,
+      114,
+      178,
+      193,
+      228
+    ],
+    "image": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_12-10-00_holder_v21_comparison/frames/sequence_726_729_ep000.jpg"
+  },
+  {
+    "dataset": "726_729",
+    "episode": 48,
+    "frames": [
+      33,
+      83,
+      121,
+      136,
+      165
+    ],
+    "image": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_12-10-00_holder_v21_comparison/frames/sequence_726_729_ep048.jpg"
+  },
+  {
+    "dataset": "726_729",
+    "episode": 96,
+    "frames": [
+      44,
+      111,
+      178,
+      193,
+      221
+    ],
+    "image": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_12-10-00_holder_v21_comparison/frames/sequence_726_729_ep096.jpg"
+  },
+  {
+    "dataset": "726_729",
+    "episode": 143,
+    "frames": [
+      38,
+      97,
+      152,
+      167,
+      193
+    ],
+    "image": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_12-10-00_holder_v21_comparison/frames/sequence_726_729_ep143.jpg"
+  },
+  {
+    "dataset": "726_729",
+    "episode": 191,
+    "frames": [
+      46,
+      117,
+      179,
+      194,
+      233
+    ],
+    "image": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_12-10-00_holder_v21_comparison/frames/sequence_726_729_ep191.jpg"
+  },
+  {
+    "dataset": "726_729",
+    "episode": 240,
+    "frames": [
+      57,
+      143,
+      247,
+      262,
+      285
+    ],
+    "image": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_12-10-00_holder_v21_comparison/frames/sequence_726_729_ep240.jpg"
+  },
+  {
+    "dataset": "726_729",
+    "episode": 290,
+    "frames": [
+      39,
+      99,
+      152,
+      167,
+      198
+    ],
+    "image": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_12-10-00_holder_v21_comparison/frames/sequence_726_729_ep290.jpg"
+  },
+  {
+    "dataset": "726_729",
+    "episode": 338,
+    "frames": [
+      42,
+      107,
+      172,
+      187,
+      213
+    ],
+    "image": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_12-10-00_holder_v21_comparison/frames/sequence_726_729_ep338.jpg"
+  },
+  {
+    "dataset": "730_732_733",
+    "episode": 0,
+    "frames": [
+      38,
+      96,
+      130,
+      145,
+      192
+    ],
+    "image": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_12-10-00_holder_v21_comparison/frames/sequence_730_732_733_ep000.jpg"
+  },
+  {
+    "dataset": "730_732_733",
+    "episode": 51,
+    "frames": [
+      34,
+      85,
+      112,
+      127,
+      170
+    ],
+    "image": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_12-10-00_holder_v21_comparison/frames/sequence_730_732_733_ep051.jpg"
+  },
+  {
+    "dataset": "730_732_733",
+    "episode": 103,
+    "frames": [
+      35,
+      89,
+      117,
+      132,
+      177
+    ],
+    "image": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_12-10-00_holder_v21_comparison/frames/sequence_730_732_733_ep103.jpg"
+  },
+  {
+    "dataset": "730_732_733",
+    "episode": 154,
+    "frames": [
+      30,
+      76,
+      102,
+      117,
+      151
+    ],
+    "image": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_12-10-00_holder_v21_comparison/frames/sequence_730_732_733_ep154.jpg"
+  },
+  {
+    "dataset": "730_732_733",
+    "episode": 205,
+    "frames": [
+      36,
+      90,
+      120,
+      135,
+      180
+    ],
+    "image": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_12-10-00_holder_v21_comparison/frames/sequence_730_732_733_ep205.jpg"
+  },
+  {
+    "dataset": "730_732_733",
+    "episode": 264,
+    "frames": [
+      33,
+      83,
+      107,
+      122,
+      165
+    ],
+    "image": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_12-10-00_holder_v21_comparison/frames/sequence_730_732_733_ep264.jpg"
+  },
+  {
+    "dataset": "726_729",
+    "episode": 117,
+    "frames": [
+      46,
+      115,
+      172,
+      187,
+      229
+    ],
+    "image": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_12-10-00_holder_v21_comparison/frames/sequence_726_729_ep117.jpg"
+  },
+  {
+    "dataset": "726_729",
+    "episode": 136,
+    "frames": [
+      39,
+      97,
+      146,
+      161,
+      194
+    ],
+    "image": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_12-10-00_holder_v21_comparison/frames/sequence_726_729_ep136.jpg"
+  },
+  {
+    "dataset": "726_729",
+    "episode": 274,
+    "frames": [
+      48,
+      120,
+      188,
+      203,
+      239
+    ],
+    "image": "/NHNHOME/WORKSPACE/26motir001_D/intern_team/hero/experiments/2026-10-06_12-10-00_holder_v21_comparison/frames/sequence_726_729_ep274.jpg"
+  }
+]

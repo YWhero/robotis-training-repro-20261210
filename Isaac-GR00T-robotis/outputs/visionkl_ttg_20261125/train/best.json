@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "criterion": "min held-out mean(action flow MSE + 0.1 * normalized TTG SmoothL1)",
+  "evaluation_anchors": 54,
+  "evaluation_seed": 20261120,
+  "evaluation_steps": 2000,
+  "frozen_vlm_step": 1000,
+  "local_removed": true,
+  "path_in_repo": "best/checkpoint-10000",
+  "repo_id": "RobotisSW/Task905-943-GR00T-VisionKL-TTG-20261125",
+  "revision": "22fcf10df16b61a740a969eb9693d1a263199ec0",
+  "source_path_in_repo": "train/checkpoint-10000",
+  "source_revision": "cebfcbaeb1cfe7ac710b93bdc1833710e76146b5",
+  "step": 10000,
+  "validation_loss": 0.013676838845842414,
+  "weight_tensors": 1043
+}

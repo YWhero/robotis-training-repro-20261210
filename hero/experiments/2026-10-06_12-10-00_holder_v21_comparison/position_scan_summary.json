@@ -1,0 +1,149 @@
+{
+  "Task_000726_Place_PaperTowelRoll_On_Holder_KJM_WJW_lerobot": {
+    "episodes": 96,
+    "decoded": 96,
+    "unambiguous_detections": 96,
+    "tip_mean_px": [
+      347.5818291951685,
+      157.2246997995194
+    ],
+    "tip_std_px": [
+      2.4044210554406877,
+      3.7337521235356275
+    ],
+    "tip_range_px": [
+      10.21523178807945,
+      21.105876507520662
+    ],
+    "table_relative_std_hole_width": [
+      0.12675243392664334,
+      0.24469367535669853
+    ]
+  },
+  "Task_000727_Place_PaperTowelRoll_On_Holder_KJM_WJW_lerobot": {
+    "episodes": 95,
+    "decoded": 95,
+    "unambiguous_detections": 91,
+    "tip_mean_px": [
+      354.33520387353605,
+      143.6017276433598
+    ],
+    "tip_std_px": [
+      14.169694802336487,
+      9.048046998973174
+    ],
+    "tip_range_px": [
+      67.57176506344501,
+      46.36851851851853
+    ],
+    "table_relative_std_hole_width": [
+      0.4492093294975944,
+      0.39869225473660824
+    ]
+  },
+  "Task_000728_Place_PaperTowelRoll_On_Holder_KJM_WJW_lerobot": {
+    "episodes": 97,
+    "decoded": 97,
+    "unambiguous_detections": 97,
+    "tip_mean_px": [
+      357.9821641692824,
+      172.4440660597242
+    ],
+    "tip_std_px": [
+      4.020855575423418,
+      2.724866115129363
+    ],
+    "tip_range_px": [
+      35.944929084327384,
+      11.187121118396618
+    ],
+    "table_relative_std_hole_width": [
+      0.10134622459433988,
+      0.11147747948768448
+    ]
+  },
+  "Task_000729_Place_PaperTowelRoll_On_Holder_KJM_WJW_lerobot": {
+    "episodes": 99,
+    "decoded": 99,
+    "unambiguous_detections": 94,
+    "tip_mean_px": [
+      337.18761483108494,
+      146.44041233669546
+    ],
+    "tip_std_px": [
+      10.609950242549935,
+      4.437174168746968
+    ],
+    "tip_range_px": [
+      31.80420091324197,
+      25.42328042328043
+    ],
+    "table_relative_std_hole_width": [
+      0.09764262277445246,
+      0.28918727157419627
+    ]
+  },
+  "Task_000730_Place_PaperTowelRoll_On_Holder_KJM_WJW_lerobot": {
+    "episodes": 103,
+    "decoded": 103,
+    "unambiguous_detections": 103,
+    "tip_mean_px": [
+      332.55950399239254,
+      154.17350437158444
+    ],
+    "tip_std_px": [
+      1.6839509512538855,
+      5.008299432279704
+    ],
+    "tip_range_px": [
+      5.405851284790231,
+      12.109778121775037
+    ],
+    "table_relative_std_hole_width": [
+      0.09894523063075754,
+      0.16002497345771866
+    ]
+  },
+  "Task_000732_Place_PaperTowelRoll_On_Holder_KJM_WJW_lerobot": {
+    "episodes": 102,
+    "decoded": 102,
+    "unambiguous_detections": 102,
+    "tip_mean_px": [
+      351.6304444650839,
+      154.3879658184976
+    ],
+    "tip_std_px": [
+      10.772830698391877,
+      1.503071695909964
+    ],
+    "tip_range_px": [
+      27.077031068790802,
+      6.376190476190459
+    ],
+    "table_relative_std_hole_width": [
+      0.1485694685089509,
+      0.1324651210770014
+    ]
+  },
+  "Task_000733_Place_PaperTowelRoll_On_Holder_KJM_WJW_lerobot": {
+    "episodes": 118,
+    "decoded": 118,
+    "unambiguous_detections": 102,
+    "tip_mean_px": [
+      352.95839151362253,
+      97.19696351676211
+    ],
+    "tip_std_px": [
+      8.649088651207231,
+      8.366513931685638
+    ],
+    "tip_range_px": [
+      39.76467958271235,
+      41.33515731874145
+    ],
+    "table_relative_std_hole_width": [
+      0.07017779585559843,
+      0.2300095391904948
+    ]
+  }
+}
