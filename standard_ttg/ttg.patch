@@ -1,0 +1,154 @@
+diff --git a/gr00t/configs/model/gr00t_n1d7.py b/gr00t/configs/model/gr00t_n1d7.py
+index f781578..6cc7b39 100644
+--- a/gr00t/configs/model/gr00t_n1d7.py
++++ b/gr00t/configs/model/gr00t_n1d7.py
+@@ -69,6 +69,8 @@ class Gr00tN1d7Config(PretrainedConfig):
+     use_percentiles: bool = True
+     use_relative_action: bool = False
+
++    use_ttg: bool = False
++
+     # Action head configuration parameters
+     max_state_dim: int = 132  # Default from state_shape
+     max_action_dim: int = 132  # Default from action_shape
+diff --git a/gr00t/data/dataset/sharded_single_step_dataset.py b/gr00t/data/dataset/sharded_single_step_dataset.py
+index a67ddef..e35ba06 100644
+--- a/gr00t/data/dataset/sharded_single_step_dataset.py
++++ b/gr00t/data/dataset/sharded_single_step_dataset.py
+@@ -236,6 +236,8 @@ class ShardedSingleStepDataset(ShardedDataset):
+     def get_effective_episode_length(self, episode_index: int) -> int:
+         """Get the effective episode length accounting for action horizon."""
+         original_length = self.episode_loader.get_episode_length(episode_index)
++        if self.allow_padding:
++            return original_length
+         return max(0, original_length - self.action_horizon + 1)
+
+     def __len__(self):
+@@ -269,7 +271,11 @@ class ShardedSingleStepDataset(ShardedDataset):
+         )
+         # Apply processor to convert to model inputs
+         messages = [{"type": MessageType.EPISODE_STEP.value, "content": vla_step_data}]
+-        return self.processor(messages)
++        sample = self.processor(messages)
++        remaining = len(episode_data) - 1 - step_index
++        sample["time_to_goal"] = np.array([remaining], dtype=np.int64)
++        sample["action_mask"][remaining + 1:] = 0
++        return sample
+
+     def get_shard_length(self, idx: int) -> int:
+         """Get the number of timesteps in a specific shard."""
+diff --git a/gr00t/experiment/launch_finetune.py b/gr00t/experiment/launch_finetune.py
+index e4ea372..6f980cb 100644
+--- a/gr00t/experiment/launch_finetune.py
++++ b/gr00t/experiment/launch_finetune.py
+@@ -117,4 +117,5 @@ if __name__ == "__main__":
+     config.training.save_only_model = ft_config.save_only_model
+     config.training.skip_weight_loading = ft_config.skip_weight_loading
+
++    config.data.allow_padding = True
+     run(config)
+diff --git a/gr00t/model/gr00t_n1d7/gr00t_n1d7.py b/gr00t/model/gr00t_n1d7/gr00t_n1d7.py
+index 16c8916..a73179a 100644
+--- a/gr00t/model/gr00t_n1d7/gr00t_n1d7.py
++++ b/gr00t/model/gr00t_n1d7/gr00t_n1d7.py
+@@ -104,6 +104,15 @@ class Gr00tN1d7ActionHead(nn.Module):
+             config.tune_projector, config.tune_diffusion_model, config.tune_vlln
+         )
+
++        if config.use_ttg:
++            self.enable_ttg()
++
++    def enable_ttg(self):
++        self.config.use_ttg = True
++        self.ttg_token = nn.Parameter(torch.empty(1, 1, self.input_embedding_dim))
++        nn.init.normal_(self.ttg_token, std=0.02)
++        self.ttg_decoder = nn.Sequential(nn.LayerNorm(self.hidden_size), nn.Linear(self.hidden_size, 1))
++
+     def set_trainable_parameters(
+         self, tune_projector: bool, tune_diffusion_model: bool, tune_vlln: bool
+     ):
+@@ -232,6 +241,10 @@ class Gr00tN1d7ActionHead(nn.Module):
+
+         # Join vision, language, state and action embedding along sequence dimension.
+         sa_embs = torch.cat((state_features, action_features), dim=1)
++        if self.config.use_ttg:
++            query = self.ttg_token.to(sa_embs).expand(sa_embs.size(0), -1, -1)
++            sa_embs = torch.cat((query, sa_embs), dim=1)
++
+         vl_attn_mask = backbone_output.backbone_attention_mask
+
+         if self.config.use_alternate_vl_dit:
+@@ -263,6 +276,11 @@ class Gr00tN1d7ActionHead(nn.Module):
+         action_loss = F.mse_loss(pred_actions, velocity, reduction="none") * action_mask
+         loss = action_loss.sum() / (action_mask.sum() + 1e-6)
+
++        if self.config.use_ttg:
++            pred_ttg = self.ttg_decoder(model_output[:, 0]).float()
++            target = action_input["time_to_goal"].float() / 1000.0
++            loss = loss + 0.1 * F.smooth_l1_loss(pred_ttg, target, beta=0.1)
++
+         return {
+             "loss": loss,
+             "action_loss": action_loss,
+@@ -397,6 +415,10 @@ class Gr00tN1d7ActionHead(nn.Module):
+
+             # Join vision, language, state and action embedding along sequence dimension.
+             sa_embs = torch.cat((state_features, action_features), dim=1)
++            if self.config.use_ttg:
++                query = self.ttg_token.to(sa_embs).expand(sa_embs.size(0), -1, -1)
++                sa_embs = torch.cat((query, sa_embs), dim=1)
++
+
+             # Run model forward.
+             if self.config.use_alternate_vl_dit:
+@@ -420,7 +442,7 @@ class Gr00tN1d7ActionHead(nn.Module):
+             # Update actions using euler integration.
+             actions = actions + dt * pred_velocity * vel_strength
+
+-        return BatchFeature(
++        result = BatchFeature(
+             data={
+                 "action_pred": actions,
+                 "backbone_features": vl_embeds,
+@@ -428,6 +450,11 @@ class Gr00tN1d7ActionHead(nn.Module):
+             }
+         )
+
++        if self.config.use_ttg:
++            pred_ttg = self.ttg_decoder(model_output[:, 0]).float()
++            result["ttg_pred"] = (pred_ttg * 1000.0).clamp_min(0)
++        return result
++
+     @torch.no_grad()
+     def get_action(
+         self,
+diff --git a/gr00t/model/gr00t_n1d7/setup.py b/gr00t/model/gr00t_n1d7/setup.py
+index a5ce2c9..0134d42 100644
+--- a/gr00t/model/gr00t_n1d7/setup.py
++++ b/gr00t/model/gr00t_n1d7/setup.py
+@@ -125,6 +125,8 @@ class Gr00tN1d7Pipeline(ModelPipeline):
+                 transformers_loading_kwargs=self.transformers_loading_kwargs,
+             )
+
++        if not model.config.use_ttg:
++            model.action_head.enable_ttg()
+         logging.debug(f"Model Config: {model.config}")
+         if get_rank() == 0:
+             with open(self.save_cfg_dir / "final_model_config.json", "w") as f:
+diff --git a/gr00t/policy/gr00t_policy.py b/gr00t/policy/gr00t_policy.py
+index 0abb10e..75af395 100644
+--- a/gr00t/policy/gr00t_policy.py
++++ b/gr00t/policy/gr00t_policy.py
+@@ -420,7 +420,11 @@ class Gr00tPolicy(BasePolicy):
+         casted_action = {
+             key: value.astype(np.float32) for key, value in unnormalized_action.items()
+         }
+-        return casted_action, {}
++        info = {}
++        if "ttg_pred" in model_pred:
++            info["time_to_goal"] = model_pred["ttg_pred"].float().cpu().numpy()
++            info["time_to_goal_unit"] = "frames"
++        return casted_action, info
+
+     def check_action(self, action: dict[str, Any]) -> None:
+         """Validate that the action has the correct structure and types.

@@ -1,0 +1,32 @@
+{
+  "905": [
+    "right seventh pad",
+    "right nineth pad",
+    "right eleventh pad"
+  ],
+  "943": [
+    "left eight pad",
+    "left tenth pad",
+    "left twelveth pad"
+  ],
+  "1059": [
+    "right first tape",
+    "right third tape",
+    "right fifth tape"
+  ],
+  "1060": [
+    "left second tape",
+    "left fourth tape",
+    "left sixth tape"
+  ],
+  "1071": [
+    "right first peanut",
+    "right third peanut",
+    "right sixth peanut"
+  ],
+  "1072": [
+    "left second peanut",
+    "left fourth peanut",
+    "left sixth peanut"
+  ]
+}
