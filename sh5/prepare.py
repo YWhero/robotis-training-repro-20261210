@@ -39,6 +39,13 @@ DATA = Path(os.environ["SH5_DATA"])
 ''' + text[text.index("def write("):]).encode()
     action = "scripts/masked_sequence/action.py"
     files[action] = files[action].replace(b"TTG_USE_WANDB='0' if args.probe else '1'", b"TTG_USE_WANDB='0'")
+    # A one-step probe must update the action weights on its only optimizer step.
+    warmup = b"cfg.training.warmup_ratio=min(0.05,1000/args.steps)"
+    if files[action].count(warmup) != 1:
+        raise ValueError(f"Expected one warmup assignment in {action}")
+    files[action] = files[action].replace(
+        warmup, b"cfg.training.warmup_ratio = 0.0 if args.probe else min(0.05, 1000 / args.steps)"
+    )
     destination.mkdir(parents=True, exist_ok=False)
     for name, payload in files.items():
         if name.endswith(".py"):
