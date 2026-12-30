@@ -2,6 +2,8 @@
 
 이 문서는 통합 학습을 실행하기 위한 구성이다. 6개 작업 전체에 대한 학습 완료나 실기 성능을 주장하지 않는다.
 
+[모델 구조와 설계 배경](model_architecture.md)에서 Vision Tuning으로 학습한 정보가 행동에 전달되는 경로, TTG 토큰과 Latent MI의 역할, 학습과 추론의 차이를 설명한다.
+
 ```mermaid
 flowchart TD
     H["Head RGB · 지시문 · 프레임 마스크"] --> K["Vision tower · 15번 층 attention KL"]
