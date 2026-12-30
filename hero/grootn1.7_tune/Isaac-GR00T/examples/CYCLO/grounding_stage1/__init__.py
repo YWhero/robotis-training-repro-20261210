@@ -1,1 +1,0 @@
-"""CYCLO GR00T N1.7 Stage-1 visual grounding tools."""
